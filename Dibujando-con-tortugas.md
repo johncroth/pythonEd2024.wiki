@@ -43,5 +43,8 @@ Save and run the program again. You should see the pointer move and turn as it d
 3. In "tortuga_3.py", copy the program that draws a square. Then change it the program to draw a rectangle where the
 top and bottom are 3 times longer than the sides. 
 
-3. In "tortuga_4.py", draw a parallelogram as below. 
+4. In "tortuga_4.py", draw a parallelogram with sides of length 100 and 30, and with an interior angle of 55 degrees
+in the top right corner.
+
+
 
