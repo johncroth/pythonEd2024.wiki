@@ -29,5 +29,5 @@ print()
 print "Ten una buena tarde"
 print( "Terminado." )
 ```
-Save the file and run the program. Correct the error one at a time. Explain what the third line does.
+Save the file and run the program. Notice what the error message say. Try to correct the errors one line at a time, looking carefully. When you have finished, explain what the third line `print()` does.
  
