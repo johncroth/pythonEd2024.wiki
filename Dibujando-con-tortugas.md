@@ -2,7 +2,7 @@
 
 In the last lesson, we used `print( "Hola mundo")` to write a message to the "console," the window at the bottom of our editor. We call `print` a "function" or and "operator." In this lesson, we introduce some more operators that do different things.
 
-In particular, a "turtle" is a pointer that can rotate and move, drawing a line as it does. Here is a small program that draws two line segments. 
+In particular, we will learn operators to make an imaginary "turtle" (really a pointer) rotate and move, drawing a line as it goes. Here is a small program that draws two line segments at a right angle.
 
 ```python
 from turtle import *
@@ -39,6 +39,9 @@ Save and run the program again. You should see the pointer move and turn as it d
 1. In "tortuga_1.py", write a program that draws an octagon. You will move 80 dots forward, then turn right 45 degrees, and then repeat this 8 times.
 
 2. In "tortuga_2.py", write a program the draws a hexagon. How many degrees do you need to turn at each step?
+
+3. In "tortuga_3.py", copy the program that draws a square. Then change it the program to draw a rectangle where the
+top and bottom are 3 times longer than the sides. 
 
 3. In "tortuga_3.py", draw a parallelogram as below. 
 
