@@ -50,4 +50,7 @@ This is a simple program; as you proceed with the course, your errors will get h
 
 1. Copy the following program into the file "errors_1.py". Run it, then find and fix the errors in each line, one by one. Run the program again after each line.
 
+TODO the program.
+TODO decide place in the lesson plan first.
+
 2. Copy the following program into the file "errors_2.py". Run it, then find and fix the errors in each line. 
