@@ -75,10 +75,10 @@ El valor real devuelto por `time()` es el número de segundos transcurridos desd
        Los números 5, 8, 11, 14, y (3) 49, 56, 63,... terminando en un número menor a 100.
 
 1. La precisión de `time()`
-    A. Escriba un programa `tiempo_2.py` utilizando un ciclo `for` que imprima `time()` 10 veces seguidas, sin pausas entre ellas. ¿El
+    A. Escriba un programa `tiempo_2.py` utilizando un bucle `for` que imprima `time()` 10 veces seguidas, sin pausas entre ellas. ¿El
 cambio de valor cada vez? ¿Por qué no?
 
-    B. Agrega un `sleep(.01)` dentro del ciclo. ¿Exactamente 10 milisegundos separan los diferentes tiempos?
+    B. Agrega un `sleep(.01)` dentro del bucle. ¿Exactamente 10 milisegundos separan los diferentes tiempos?
 
     C. Repita con `sleep(.1)` en su lugar. ¿Están siempre separados por 100 milisegundos?
     
@@ -108,6 +108,8 @@ cambio de valor cada vez? ¿Por qué no?
     Linea 8: 88, 89, 
     Linea 9: 99, 
     ```
+    (El truco es que el rango del bucle interno comenzará en un lugar determinado por "i", la variable del bucle externo.)
+
     
 1. Sueño inquieto.
 
