@@ -15,6 +15,10 @@ Notice how I use the `print` function with 3 arguments instead of 1, and how it 
 2. (a) A game that asks the user to wait 5 seconds and evaluates.
    (b) The rhythm game from the old repetition and time.
 
+TODO introduce the string type, storing strings in variables, and concatenation of strings. Maybe len, maybe .upper, .lower, ...
+
+
+
 
 
 
