@@ -1,6 +1,9 @@
-Dealing with mistakes is the main problem of writing code. It maybe that when writing code, professionals make 2 corrections in every line of code they write. Even when they think they are done, professional coders generally submit code to their teams with 7 errors in every 100 lines. About 5 or 6 of these errors are discovered in testing, leaving the client to ultimately deal with 1 or 2 errors for every 100 lines of code. That's a lot of mistakes. This rate of errors has been fairly constant through the history of programming.
+Dealing with mistakes is the main problem of writing code. 
 
-Clearly, finding and correcting errors is a key activity for a programmer.
+* Approximately, when writing code, professionals make 2 corrections in every line of code they write. 
+* Code that programmers submit to their teams for approval generally 7 errors in every 100 lines. About 5 or 6 of these errors are discovered in testing, leaving the client to ultimately deal with 1 or 2 errors for every 100 lines of code. That's still a lot of mistakes. This rate of errors has been more or less constant over the history of programming. (Fortunately, 100 line of code can do much more than they used to, so there is hope.)
+
+Clearly, finding and correcting errors is a key activity for any programmer. Fortunately, Python helps us.
 
 Copy and paste this simple program into a file "errors_a.py":
 ```python
@@ -38,8 +41,7 @@ We know the problem is in line 3, and near the end. We notice that we started th
 message with a single quote; that doesn't work. So change the `'` to a `"` and run the program again. You should see
 the three lines printed out.
 
-This is a simple program, and errors will get harder and harder to fine. But always look for the line number(s) and other
-hints in the error message.
+This is a simple program; as you proceed with the course, your errors will get harder and harder to fine. The first step is always to read the error message and look for the line number(s) and other hints in the error message.
 
 # Exercises
 
