@@ -1,6 +1,6 @@
 # Dibujando con tortugas
 
-In the last lesson, we used `print( "Hola mundo")` to write a message to the "console," the window at the bottom of our editor. We call `print` a "function" or and "operator." In this lesson, we introduce some more operators that do different things.
+In the last lesson, we used `print("Hola mundo")` to write a message to the "console," the window at the bottom of our editor. We call `print` a "function" or and "operator." In this lesson, we introduce some more operators that do different things.
 
 In particular, we will learn operators to make an imaginary "turtle" (really a pointer) rotate and move, drawing a line as it goes. Here is a small program that draws two line segments at a right angle.
 
@@ -13,7 +13,7 @@ forward(80)
 input("Enter para continuar")
 ```
 
-Create a new file "tortugas_uno.py", use "copy" and "paste" to put the program above into the file, save it, and run it. Press enter when you want the program to stop.
+Create a new file "tortuga_a.py", use "copy" and "paste" to put the program above into the file, save it, and run it. Press enter when you want the program to stop.
 
 It maybe a bit hard to read the program at first if you don't know English, so lets explain everything. 
 
