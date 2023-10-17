@@ -1,7 +1,7 @@
 Dealing with mistakes is the main problem when writing code. 
 
 * Approximately, when writing code, professionals make 2 corrections in every line of code they write. 
-* On average, code that programmers submit to their teams for approval has 7 errors in every 100 lines codes. About 5 or 6 of these errors are discovered before delivery, leaving the customer to ultimately deal with 1 or 2 errors for every 100 lines of code. That's frightening. This rate of errors has been more or less constant over the history of programming. (Fortunately, 100 line of code can do much more than they used to, so there is hope.)
+* On average, code that programmers submit to their teams for approval has approximately 7 errors in every 100 lines of code. About 5 or 6 of these errors are then discovered in testing. This leaves the customer to ultimately deal with 1 or 2 errors for every 100 lines of code. That's a lot. Sadly, this rate of errors has been more or less constant over the history of programming. (But, fortunately, 100 line of code can do much more than they used to, so there is hope.)
 
 Clearly, finding and correcting errors is a key activity for any programmer. Fortunately, Python helps us. Let's see how.
 
