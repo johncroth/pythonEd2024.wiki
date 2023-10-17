@@ -10,9 +10,10 @@ Notice how I use the `print` function with 3 arguments instead of 1, and how it 
 
 # Ejercicios
 
-1. Input last and first names, then display the hello message.
+1. Input last and first names, then display the hello message, or the declaration jurada.
 
-2. The rhythm game from the old repetition and time.
+2. (a) A game that asks the user to wait 5 seconds and evaluates.
+   (b) The rhythm game from the old repetition and time.
 
 
 
