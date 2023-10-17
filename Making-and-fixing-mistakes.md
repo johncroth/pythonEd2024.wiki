@@ -1,4 +1,4 @@
-Dealing with mistakes is the main problem of writing code. 
+Dealing with mistakes is the main problem when writing code. 
 
 * Approximately, when writing code, professionals make 2 corrections in every line of code they write. 
 * Code that programmers submit to their teams for approval generally 7 errors in every 100 lines. About 5 or 6 of these errors are discovered in testing, leaving the client to ultimately deal with 1 or 2 errors for every 100 lines of code. That's still a lot of mistakes. This rate of errors has been more or less constant over the history of programming. (Fortunately, 100 line of code can do much more than they used to, so there is hope.)
