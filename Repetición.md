@@ -26,8 +26,12 @@ Entonces, puede leer la línea diciendo "Para cada valor de i en el rango de 0 a
 
 ## Ejercicios
 
+1. Draw regular 4, 8, 6, and 3 gons given the angle. Then a program that will draw an n-gon for value of n stored in a variable. Try with 3, 5, 9, 18, 100
+
+1. Draw 3 squares in different locations, using penup.
+
 1. 
-    A. Ejecute estos ejemplos copiando en un archivo `tiempo_1.py`
+    A. Ejecute estos ejemplos copiando en un archivo `tiempo_2.py`
     ```python
     for i in range( 110, 113 ):
         print( "Ela valor de i ahora es", i )
@@ -36,13 +40,13 @@ Entonces, puede leer la línea diciendo "Para cada valor de i en el rango de 0 a
         print( "El valor de i ahora es", i )
     ```
     
-    B. Agregue código a "tiempo_1.py" con bucles for que imprimen (1) Números impares entre 17 y 24, (2)
+    B. Agregue código a "tiempo_2.py" con bucles for que imprimen (1) Números impares entre 17 y 24, (2)
        Los números 5, 8, 11, 14, y (3) 49, 56, 63,... terminando en un número menor a 100.
 
 1. Declaraciones `for` anidadas
 
     A. ¿Qué hará el siguiente programa? Más precisamente, (1) ¿Cuántas líneas imprimirá? (2) ¿Qué
-    ¿Se verán esas líneas? Intente resolverlo usted mismo y luego ejecútelo (`tiempo_4.py`) y compruébelo.
+    ¿Se verán esas líneas? Intente resolverlo usted mismo y luego ejecútelo (`tiempo_3.py`) y compruébelo.
     (Nota: `str` simplemente convierte el valor entero en un valor de cadena, por lo que podemos combinarlo con la línea).
     ```python
     for i in range(10):
