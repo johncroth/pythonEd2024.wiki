@@ -34,12 +34,24 @@ El valor real devuelto por `time()` es el número de segundos transcurridos desd
 ## Ejercicios
 
 1. La precisión de `time()`
-    A. Escriba un programa `tiempo_2.py` utilizando un bucle `for` que imprima `time()` 10 veces seguidas, sin pausas entre ellas. ¿El
+    A. Escriba un programa `tiempo_1.py` utilizando un bucle `for` que imprima `time()` 10 veces seguidas, sin pausas entre ellas. ¿El
 cambio de valor cada vez? ¿Por qué no?
 
     B. Agrega un `sleep(.01)` dentro del bucle. ¿Exactamente 10 milisegundos separan los diferentes tiempos?
 
     C. Repita con `sleep(.1)` en su lugar. ¿Están siempre separados por 100 milisegundos?
+
+1. Escribe un juego realmente simple, en el archivo `tiempo_2.py`. Pídele al usuario que presione enter 3 veces en un tempo constante, 
+usando 3 instrucciones `input()`. Mantener seguimiento del tiempo transcurrido. Después de la tercera pulsación, 
+y muestre cuánto tiempo tardó el usuario entre cada par de pulsaciones. Vea el resultado a continuación para ver un 
+ejemplo.
+    ```
+    Toca Enter 3 veces en tiempo constanta
+    Otra vez
+    Una vez mas
+    0.8378393650054932 vs 0.7104668617248535
+    ```
+
     
 1. Sueño inquieto.
 
