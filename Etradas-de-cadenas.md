@@ -8,8 +8,6 @@ print( "Buenas tardes" )
 ```
 Copy, paste, save and run this program in `entrada_a.py`. (You will have to click in the console box to type in your name.)
 
-Notice how I use the `print` function with 3 arguments instead of 1, and how it works.
-
 The variable `nombre` will contains a "string," that is to say a list of characters. In fact, we have been using string constants with our `print` statements, and I didn't need to explaining anything. Such "strings" can be manipulated in various ways, which we will learn about soon enough. For now, we need to note that we can create another string by appending strings together with the `+` sign.
 
 ```python
@@ -26,7 +24,15 @@ Save this program above in `entradas_b.py` and run it to see `Hola [la entrada],
 2. (a) A game that asks the user to wait 5 seconds and evaluates.
    (b) The rhythm game from the old repetition and time.
 
-3. A program that appears to add numbers but does not.
+3. Print statement with 3 arguments instead of string concatenation by changing the first program.
+
+4. The program below might be a little confusing. Save this program as `entrada_4.py` and run it a few times with different inputs, Explain what is happening what is a possible source of the confusion.
+```python
+numero_a = input( "Entra un numero: " )
+numero_b = input( "Entra un otra numero: " )
+total = numero_a + numero_b
+print( "a + b es", total )
+```
 
 
 
