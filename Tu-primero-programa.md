@@ -25,13 +25,3 @@ Run the program again and be sure that you see the change.
 2. Create a new file named "prim_2.py" that prints out the message "This program was written by Juan Rojo," except
 with your name. Save the program, and run it, checking that it works correctly.
 
-3. Create a new file named "prim_3.py" and use the copy/paste function to copy the program into it exactly.
-```
-print("Empezando" )
-print(Buenas dias)
-print()
-print "Ten una buena tarde"
-print( "Terminado." )
-```
-Save the file and run the program. You will see an error message; take some time to read it. Notice what it says. Try to correct the errors one line at a time, looking carefully. When you have finished, explain what the third line `print()` does.
- 
