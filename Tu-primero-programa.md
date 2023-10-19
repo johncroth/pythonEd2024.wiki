@@ -1,6 +1,4 @@
-# Tu primero programa
-
-In this lesson we will be writing and running this simplest possible program. The point is not the program, but the process of created and editing a file containing the code, and then executing (or running) the code.
+We get started by writing and running this simplest possible program. The point here is not the program, but the process of creating and editing a file containing the code, and then executing (or running) the code.
 
 The program consists of one line of code in a file called "hola_mundo.py"
 
@@ -18,8 +16,11 @@ There are a couple important things to remember.
 
 # Exercises
 
-1. Add a second line to the program in "hola_mundo.py" consisting of `print("Benvenidos!")`. Run the program again and
-be sure that your see it.
+1. Save a copy of "hola_mundo.py" in "prim_1.py." Add a second line to the program consisting of 
+```python
+print("Benvenidos!")
+```
+Run the program again and be sure that you see the change.
 
 2. Create a new file named "prim_2.py" that prints out the message "This program was written by Juan Rojo," except
 with your name. Save the program, and run it, checking that it works correctly.
@@ -32,5 +33,5 @@ print()
 print "Ten una buena tarde"
 print( "Terminado." )
 ```
-Save the file and run the program; expect an error message, and notice what it says. Try to correct the errors one line at a time, looking carefully. When you have finished, explain what the third line `print()` does.
+Save the file and run the program. You will see an error message; take some time to read it. Notice what it says. Try to correct the errors one line at a time, looking carefully. When you have finished, explain what the third line `print()` does.
  
