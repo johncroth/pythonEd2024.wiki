@@ -1,5 +1,3 @@
-# Repetición
-
 Los programas de Python parecen una secuencia de instrucciones. Python proporciona una construcción para hacerlo fácil
 repetir un conjunto de instrucciones un cierto número de veces.
 
