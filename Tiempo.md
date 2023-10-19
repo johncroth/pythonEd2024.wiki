@@ -41,6 +41,8 @@ cambio de valor cada vez? ¿Por qué no?
 
     C. Repita con `sleep(.1)` en su lugar. ¿Están siempre separados por 100 milisegundos?
 
+1. Write a program that asks the user to time out 5 seconds in their head, measuring. 
+
 1. Escribe un juego realmente simple, en el archivo `tiempo_2.py`. Pídele al usuario que presione enter 3 veces en un tempo constante, 
 usando 3 instrucciones `input()`. Mantener seguimiento del tiempo transcurrido. Después de la tercera pulsación, 
 y muestre cuánto tiempo tardó el usuario entre cada par de pulsaciones. Vea el resultado a continuación para ver un 
