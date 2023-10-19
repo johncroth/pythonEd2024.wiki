@@ -17,10 +17,10 @@ There are a couple important things to remember.
 # Exercises
 
 1. Save a copy of "hola_mundo.py" in "prim_1.py." Add a second line to the program consisting of 
-```python
-print("Benvenidos!")
-```
-Run the program again and be sure that you see the change.
+    ```python
+    print("Benvenidos!")
+    ```
+    Run the program again and be sure that you see the change.
 
 2. Create a new file named "prim_2.py" that prints out the message "This program was written by Juan Rojo," except
 with your name. Save the program, and run it, checking that it works correctly.
