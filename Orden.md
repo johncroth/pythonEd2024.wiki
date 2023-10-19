@@ -52,6 +52,8 @@ Como puede ver, los elementos de la lista están numerados a partir de `0`, lo q
 `longitud - 1` el índice del último elemento de la lista. Y `cosas[2]` es el tercero
 elemento de la lista original, después de `cosas[0]` y `cosas[1]`.
 
+# Ejercicios
+
 1. En el archivo "kaos2.py", escriba un "juego" que mida la capacidad del usuario para presionar la tecla 
 Intro en ritmo, pero que ahora le pide al usuario que presione la tecla Intro 10 veces a un ritmo 
 constante. Almacene el tiempo transcurrido entre cada par de pulsaciones de teclas en una lista. Cuando termine, 
