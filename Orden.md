@@ -1,0 +1,98 @@
+## Recopilación de listas de números
+
+Puede crear y almacenar una lista de números aleatorios como esta:
+```python
+from random import randint
+
+diez_numeros = []
+for i in range(10):
+    numeros.append(randint(0,100))
+    
+print(diez_numeros)
+```
+El `[]` crea una lista sin nada en ella; en cada una de las 10 veces a través del bucle,
+añadimos un nuevo número aleatorio. (En inglés, "append" indica una acción que se suma al final de
+algo.)
+
+Por supuesto, los números en una lista no tienen que ser aleatorios:
+```python
+veinte_numeros = []
+for i in range( 20 ):
+    veinte_numeros.append(100 - 5 * i)
+    
+print(veinte_numeros)
+```
+Muy a menudo, la lista representará datos recopilados de alguna fuente y querrá analizar estos datos.
+Para hacerlo, a menudo necesitamos ordenar los elementos de la lista.
+
+## Listas ordenadas
+
+La función `sorted` ("ordenado") crea una nueva lista con los mismos elementos en un orden diferente:
+```python
+cosas = [2,8,3.5,14,2]
+cosas_en_orden = sorted(cosas)
+print("Original", cosas)
+print("Ordenado", cosas_en_orden)
+```
+
+## Extraer datos de una lista.
+
+Para averiguar el número de elementos en una lista, use la función `len` (`len` es corto
+para el inglés "length", que significa "longitud" en español) Y, para hallar el valor de un elemento de
+lista, utilice las siguientes expresiones:
+```python
+cosas = [2,8,3.5,14,2]
+cosas_en_orden = sorted(cosas)
+longitud = len(cosas_en_orden)
+print("El mas pequeno es", cosas_en_orden[0]) # primero elemento 
+print("El mas grande es", cosas_en_orden[longitud - 1]) # ultimo elemento
+print("El tercero numero en las lista original era", cosas[2])
+```
+Como puede ver, los elementos de la lista están numerados a partir de `0`, lo que hace que
+`longitud - 1` el índice del último elemento de la lista. Y `cosas[2]` es el tercero
+elemento de la lista original, después de `cosas[0]` y `cosas[1]`.
+
+1. En el archivo "kaos2.py", escriba un "juego" que mida la capacidad del usuario para presionar la tecla 
+Intro en ritmo, pero que ahora le pide al usuario que presione la tecla Intro 10 veces a un ritmo 
+constante. Almacene el tiempo transcurrido entre cada par de pulsaciones de teclas en una lista. Cuando termine, 
+muestre la lista de tiempos entre pulsaciones, y luego también el menor y el mayor de estos valores. 
+Mas o menos como esto:
+    ```
+    Empujar <Enter> para empezar, y presionane en ritmo 10 veces mas.
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Empujar <Enter> otra vez
+    Tus intervales: [0.67185378074646, 0.7783703804016113, 0.8117647171020508, 0.7129857540130615, 0.6942079067230225, 0.6790716648101807,  0.6637749671936035, 0.7210545539855957, 0.7009344100952148, 0.7096066474914551]
+    El mas corto era  0.6637749671936035
+    El mas largo era  0.8117647171020508
+    ```
+(¡Qué genial, eres un generador de números aleatorios!)
+
+1. En "kaos3.py", escriba un programa que calcule el promedio (también conocido como "media aritmética") de 10 números 
+aleatorios entre 0 y 100. Pero primero, escribe cuál esperas que sea el valor de este promedio, aproximadamente.
+
+
+1. Más bucles anidados. Utilice el archivo "kaos5.py".
+    
+    A. Escriba un programa que cree una lista con 100 elementos, cada uno de los cuales es el valor promedio de 5 números aleatorios entre 0 y 100. Imprime la lista.
+    
+    B. Extienda el programa para calcular y mostrar el promedio de estos 100 elementos. El valor debe ser algo
+     cerca de 50.
+    
+    C. Extienda el programa para imprimir el más grande y el más pequeño de estos 100 elementos. ¿Qué tan lejos están de
+     el valor que esperas?
+    
+    D. Debido a que tenemos una lista de 100 números, el "quinto percentil" de la lista es el quinto valor más grande,
+     y el "percentil 95" es el valor 95 más grande. Amplíe su programa para imprimir los días 5, 33,
+     percentil 67 y 95.
+    
+    E. Cambie el programa para promediar 20 números aleatorios en cada paso, en lugar de 5. ¿Alguno de los valores
+     por encima de cambiar significativamente? Pruébalo y descúbrelo.
+    
