@@ -1,28 +1,28 @@
-We get started by writing and running this simplest possible program. The point here is not the program, but the process of creating and editing a file containing the code, and then executing (or running) the code in that file.
+Comenzamos escribiendo y ejecutando este programa lo más simple posible. El punto aquí no es el programa, sino el proceso de crear y editar un archivo que contiene el código y luego ejecutar (o ejecutar) el código en ese archivo.
 
-The program consists of one line of code in a file called "hola_mundo.py"
+El programa consta de una línea de código en un archivo llamado "hola_mundo.py"
 
-* In your editor, create a new file.
-* Copy and paste the following line into the file: 
-```print("Hola mundo!")```
-* "Save" the file, using "hola_mundo.py" as the file name.
-* "Run" the program.  The message "Hola mundo!" will be printed at the bottom of the screen. ("Print" means "imprime", in English.)
-
+* En tu editor, crea un nuevo archivo.
+* Copie y pegue la siguiente línea en el archivo:
+```imprimir("¡Hola mundo!")```
+* "Guardar" el archivo, usando "hola_mundo.py" como nombre del archivo.
+* "Ejecuta el programa. El mensaje "¡Hola mundo!" se imprimirá en la parte inferior de la pantalla. ("Print" significa "imprime", en inglés).
 If this happens, congratulations! If this did not happen, or you see an error message or something else, check your code over once. Ask for help if it is still unclear.
 
-There are a couple important things to remember.
-* The name of a Python file must end in `.py`
-* The name of a Python file must start with a lower case letter, and then contain only lower case letters, numbers, and the underscore `_` symbol. Nothing else.
-* In this course, we ask you to use certain file names in the examples in the exercises. Please do, so we can evaluate your work quickly and correctly.
+Hay un par de cosas importantes que recordar.
+* El nombre de un archivo Python debe terminar en `.py`
+* El nombre de un archivo Python debe comenzar con una letra minúscula y luego contener solo letras minúsculas, números y el símbolo de guión bajo `_`. Nada más.
+* En este curso, te pedimos que utilices ciertos nombres de archivos en los ejemplos de los ejercicios. Por favor, hazlo para que podamos evaluar tu trabajo de forma rápida y correcta.
 
-# Exercises
-
-1. Save a copy of `hola_mundo.py` in `prim_1.py`. Add a second line to the program consisting of 
+# Ejercicios
+1. Guarde una copia de `hola_mundo.py` en `prim_1.py`. En `prim_1.py`, agregue una segunda línea al programa que consta de
     ```python
     print("Benvenidos!")
     ```
-    Run the program again and be sure that you see the change.
+    Ejecute el programa nuevamente y asegúrese de ver el cambio.
 
-2. Create a new file named `prim_2.py` that prints out the message "This program was written by Juan Rojo," except
-with your name instead of "Juan Rojo." Save the program and run it, checking that the output is correct.
+2. Cree un nuevo archivo llamado `prim_2.py` que imprima el mensaje "Este programa fue escrito por Juan Rojo", excepto
+con tu nombre en lugar de "Juan Rojo". Guarde el programa y ejecútelo, comprobando que el resultado sea correcto.
+
+3. Ejecute el programa en prim_1.py nuevamente. (El objetivo de este ejercicio es asegurarse de que está ejecutando el programa que cree que está ejecutando.)
 
