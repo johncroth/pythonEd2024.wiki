@@ -5,18 +5,18 @@ Here's a calculation in Python; copy and save it to "calc_a.py", then run it.
 total = 15 + 13 + (20 * 2.5 + 40 + .5 * 60 + 3 * 10 ) * .9 
 print(total)
 ```
-In this program we have a *variable* `total` which stores the result of the calculation. We the use `print(total)` to print the result to the console, which is `163.0`
+En este programa tenemos una variable total que almacena el resultado del cálculo. Usamos print(total) para imprimir el resultado en la consola, que es 163.0
 
-Variables with good names are really helpful in getting a calculation right. The calculation above is actually what I spent on a party:
-* 15 soles for a table cloth and banners
-* 13 soles to rent tables and chairs.
-* 20 ice cream bars for 2.5 soles each
-* A pack of gaseosas for 40 soles.
-* 60 packages of comote chips, 50c each.
-* 3 large bags of mana.
-* And, I received a 10 percent discount on the food. 
+Las variables con nombres informativos pueden resultar útiles para realizar un cálculo correcto. El cálculo anterior es en realidad lo que gasté en una fiesta:
+* 15 soles por mantel y pancartas.
+* 13 soles alquiler de mesas y sillas.
+* 20 barras de helado a 2.5 soles cada una
+*Un paquete de gaseosas por 40 soles.
+* 60 paquetes de chips comote de 50c cada uno.
+* 3 bolsas grandes de maná.
+* Y recibí un 10 por ciento de descuento en la comida.
 
-It can be useful to store all these things in a variable. The program can look like this:
+Puede resultar útil almacenar todas estas cosas en variables. El programa podría verse así:
 ```python
 mantel_y_banderas = 15
 mesas_y_sillas = 13
@@ -34,14 +34,14 @@ total = mantel_y_banderas + mesas_y_sillas + total_comida
 
 print( total )
 ```
-The results is the same, `163`. However this is better. For example, if the price of ice cream is actually 3 soles instead of 2.5, it is clear what I need to change. Equally, it is clear where I am applying the discount I receive for my large purchase of sugary snacks.
+El resultado es el mismo, "163". Sin embargo esto es mejor. Por ejemplo, si en realidad el precio del helado es de 3 soles en lugar de 2,5, está claro lo que necesito cambiar. Igualmente, queda claro dónde aplico el descuento que recibo por mi gran compra de snacks azucarados.
 
-Notice the line where I change the value of `total_comida` when applying the discount. The old value gets replaced by the new one at this moment. 
+Observe la línea donde cambio el valor de `total_comida` al aplicar el descuento. El valor anterior será reemplazado por el nuevo en este momento.
 
-Python lets you use whole numbers or decimals, addition and subtraction (`+` and `-`), 
-multiplication and division (`*` and `/`), and parentheses for indicating what operations come first.
+Python te permite usar números enteros o decimales, sumas y restas (`+` y `-`),
+multiplicación y división (`*` y `/`), y paréntesis para indicar qué operaciones vienen primero.
 
-Python lets you use just about group of characters that starts with a letter for a variable name. However, you should try to make your names sensible to the reader of the program, only use lower case letters, and use `_` if you want to use a name with more than one word, as above. Your editor will gently point out when you fail to follow this convention. Points of style like this (and using file names like that) are very important when you are working with other people.
+Python lets you use just about any group of characters for a variable name, as long as it starts with a letter. However, good Python style requires that your names signify something, only use lower case letters, and use `_` between words, if you want to use more than one (like `total_comida` in the example above.) Your editor will gently point out when you fail to follow this convention. Points of style like this (and using file names like that) are very important when you are working with other people.
 
 # Ejercicios
 
