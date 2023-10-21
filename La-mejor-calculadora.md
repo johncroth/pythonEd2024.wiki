@@ -1,11 +1,11 @@
-If I am dealing with more than 2 or 3 numbers, I prefer to use Python (or something similar) rather than a calculator.
+Si estoy tratando con más de 2 o 3 números, prefiero usar Python (o algo similar) en lugar de una calculadora.
 
-Here's a calculation in Python; copy and save it to "calc_a.py", then run it.
+Aquí hay un cálculo en Python; cópielo y guárdelo en "calc_a.py", luego ejecútelo.
 ```python
 total = 15 + 13 + (20 * 2.5 + 40 + .5 * 60 + 3 * 10 ) * .9 
 print(total)
 ```
-En este programa tenemos una variable total que almacena el resultado del cálculo. Usamos print(total) para imprimir el resultado en la consola, que es 163.0
+En este programa tenemos una variable `total` que almacena el resultado del cálculo. Usamos `print(total)` para imprimir el resultado en la consola, que es `163.0`.
 
 Las variables con nombres informativos pueden resultar útiles para realizar un cálculo correcto. El cálculo anterior es en realidad lo que gasté en una fiesta:
 * 15 soles por mantel y pancartas.
@@ -34,14 +34,14 @@ total = mantel_y_banderas + mesas_y_sillas + total_comida
 
 print( total )
 ```
-El resultado es el mismo, "163". Sin embargo esto es mejor. Por ejemplo, si en realidad el precio del helado es de 3 soles en lugar de 2,5, está claro lo que necesito cambiar. Igualmente, queda claro dónde aplico el descuento que recibo por mi gran compra de snacks azucarados.
+El resultado es el mismo, `163.0`. Sin embargo esto es mejor. Por ejemplo, si en realidad el precio del helado es de 3 soles en lugar de 2,5, está claro lo que necesito cambiar. Igualmente, queda claro dónde aplico el descuento que recibo por mi gran compra de snacks azucarados.
 
 Observe la línea donde cambio el valor de `total_comida` al aplicar el descuento. El valor anterior será reemplazado por el nuevo en este momento.
 
 Python te permite usar números enteros o decimales, sumas y restas (`+` y `-`),
 multiplicación y división (`*` y `/`), y paréntesis para indicar qué operaciones vienen primero.
 
-Python lets you use just about any group of characters for a variable name, as long as it starts with a letter. However, good Python style requires that your names signify something, only use lower case letters, and use `_` between words, if you want to use more than one (like `total_comida` in the example above.) Your editor will gently point out when you fail to follow this convention. Points of style like this (and using file names like that) are very important when you are working with other people.
+Python te permite usar casi cualquier grupo de caracteres para el nombre de una variable, siempre que comience con una letra. Sin embargo, un buen estilo de Python requiere que sus nombres signifiquen algo, solo use letras minúsculas y use `_` entre palabras, si desea usar más de una (como `total_comida` en el ejemplo anterior). Su editor quizas señalará suavemente cuando no sigues esta convención. Puntos de estilo como este (y el uso de nombres de archivos como ese) son muy importantes cuando trabajas con otras personas.
 
 # Ejercicios
 
