@@ -1,8 +1,6 @@
 # Dibujando con tortugas
 
-In the last lesson, we used `print("Hola mundo")` to write a message to the "console," the window at the bottom of our editor. We call `print` a "function" or and "operator." In this lesson, we introduce some more operators that do different things.
-
-In particular, we will learn operators to make an imaginary "turtle" (really a pointer) rotate and move, drawing a line as it goes. Here is a small program that draws two line segments at a right angle.
+En la última lección, usamos `print("Hola mundo")` para escribir un mensaje en la "consola", la ventana en la parte inferior de nuestro editor. Llamamos a "imprimir" una "función" o un "operador". En esta lección, presentamos algunos operadores más que hacen cosas diferentes. En particular, aprenderemos operadores para hacer que una "tortuga" imaginaria (en realidad un puntero) gire y se mueva, dibujando una línea a medida que avanza. Aquí hay un pequeño programa que dibuja dos segmentos de línea en ángulo recto.
 
 ```python
 from turtle import *
@@ -13,17 +11,17 @@ forward(80)
 input("Enter para continuar")
 ```
 
-Create a new file "tortuga_a.py", use "copy" and "paste" to put the program above into the file, save it, and run it. Press enter when you want the program to stop.
+Cree un nuevo archivo "tortuga_a.py", use "copiar" y "pegar" para colocar el programa anterior en el archivo, guardarlo y ejecutarlo. Presione enter cuando desee que se detenga el programa.
 
-It maybe a bit hard to read the program at first if you don't know English, so lets explain everything. 
+Quizás te resulte un poco difícil leer el programa al principio si no sabes inglés, así que vamos a explicarlo todo.
 
-In the first line says we have the word "from" (which is "de") and "import" which is the verb "importar". The meaning of the line is to declare that our program will use any operation defined in the "turtle" package. These operations are not built into python like the `print` operation, so we have to indicate in this manner if we want to use these operations.
+En la primera línea dice que tenemos la palabra "from" (que es "de") e "import" que es el verbo "importar". El significado de la línea es declarar que nuestro programa utilizará cualquier operación definida en el paquete "tortuga". Estas operaciones no están integradas en Python como la operación "imprimir", por lo que tenemos que indicar de esta manera si queremos utilizar estas operaciones.
 
-Next, we have "forward" which means "adelante." This function moves the turtle forward by 80 dots, drawing as it goes. Then we have "right" which means "derecha." So `right(90)` causes the turtle to turn 90 degrees to the right. And then we move `forward` adelante another 80 dots. 
+A continuación tenemos "forward", que significa "adelante". Esta función mueve la tortuga hacia adelante 80 puntos, dibujando a medida que avanza. Luego tenemos "derecha" que significa "derecha". Entonces "derecha (90)" hace que la tortuga gire 90 grados hacia la derecha. Y luego avanzamos otros 80 puntos.
 
-Finally, we have an operation that makes the program wait until you press enter. We'll learn more later.
+Finalmente, tenemos una operación que hace que el programa espere hasta que presiones enter. Aprenderemos más más adelante.
 
-We can do any combination of turns and forward movements. Let's finish drawing a square by adding some more steps. Insert the lines below into the program, all above the line with `input`.
+Podemos hacer cualquier combinación de giros y movimientos hacia adelante. Terminemos de dibujar un cuadrado agregando algunos pasos más. Inserte las líneas siguientes en el programa, todas encima de la línea con "entrada".
 ```
 right(90)
 forward(80)
@@ -31,20 +29,20 @@ right(90)
 forward(80)
 right(90)
 forward(80)
+right(90)
 ```
-Save and run the program again. You should see the pointer move and turn as it draws a square.
+Guarde y ejecute el programa nuevamente. Deberías ver el puntero moverse y girar mientras dibuja un cuadrado.
 
-# Ejercicios
+## Ejercicios
 
-1. In "tortuga_1.py", write a program that draws an octagon. You will move 80 dots forward, then turn right 45 degrees, and then repeat this 8 times.
+1. En "tortuga_1.py", escribe un programa que dibuje un octágono. Avanzará 80 puntos, luego girará a la derecha 45 grados y luego repetirá esto 8 veces.
 
-2. In "tortuga_2.py", write a program the draws a hexagon. How many degrees do you need to turn at each step?
+2. En "tortuga_2.py", escribe un programa que dibuje un hexágono. ¿Cuántos grados necesitas girar en cada paso? Mas que 90 or menos? Mas que 45 or menos?
 
-3. In "tortuga_3.py", copy the program that draws a square. Then change it the program to draw a rectangle where the
-top and bottom are 3 times longer than the sides. 
+3. En "tortuga_3.py", copia el programa que dibuja un cuadrado. Luego cámbielo el programa para dibujar un rectángulo donde
+la parte superior e inferior son 3 veces más largas que los lados.
 
-4. In "tortuga_4.py", draw a parallelogram with sides of length 100 and 30, and with an interior angle of 55 degrees
-in the top right corner.
-
+4. En "tortuga_4.py", dibuja un paralelogramo con lados de longitud 100 y 30, y con un ángulo interior de 55 grados.
+en la esquina superior derecha.
 
 
