@@ -45,17 +45,17 @@ Python te permite usar casi cualquier grupo de caracteres para el nombre de una 
 
 # Ejercicios
 
-1. Another shopping cart to build a table, with incremental changes.
+1. Copy the program above into `calc_1.py` and run it to ensure it still works. As it happens, each packet of chips will cost .75 soles, and each bag of mana will cost 12 soles. Change the program to calculate the new cost.
 
-* Door for table top, 200 soles
-* 2 2x6 rails, 6 feet long. 
-* 4 2x6 side rails, 2 feet long
-* 4 2x4 legs, 3 feet long.
-* 6 screws to attach legs to rails.
-* 4 dowels and 4 screws per leg to attach to side rails.
+2. I want to build a table out of some pieces of wood. Here are the parts I need:
+* A door for table top, which costs 200 soles
+* Two frames for the legs. Each frame needs a pair of "2x6" rails that are 66 cm long, and a pair of "2x4" legs, 1m long. Also
+4 screws and 4 dowels. 
+* Two long rails to attach these frames together; each is a "2x6" that is 2m long. Also, we need 12 screws for each rail.
+* "2x6" boards costs 15 soles per meter, and "2x4" boards costs 12 soles per meter. Screws cost .1 sole, and dowels are 1 sole each.
+In the file `calc_2.py` write code that does this calculation, in the style of the example above.
 
-
-2. Squares and square roots, pythag.
+2. The operator `**` does "exponentiation." That is to say, for example `7 ** 2` stands for `7 * 7` is 49 and `5 ** 3` stands for `5 * 5 * 5` which is 125. To take the square root of a number, we can use a fractional exponent: `36 ** .5` is 6 (because `6 ** 2` is 36) and `2 ** .5` is the number that, when multiplied by itself is 2, approximately 1.41. TODO
 
 
 
