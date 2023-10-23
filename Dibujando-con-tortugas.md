@@ -1,5 +1,3 @@
-# Dibujando con tortugas
-
 En la última lección, usamos `print("Hola mundo")` para escribir un mensaje en la "consola", la ventana en la parte inferior de nuestro editor. Llamamos a "imprimir" una "función" o un "operador". En esta lección, presentamos algunos operadores más que hacen cosas diferentes. En particular, aprenderemos operadores para hacer que una "tortuga" imaginaria (en realidad un puntero) gire y se mueva, dibujando una línea a medida que avanza. Aquí hay un pequeño programa que dibuja dos segmentos de línea en ángulo recto.
 
 ```python
