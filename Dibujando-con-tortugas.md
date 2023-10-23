@@ -40,7 +40,17 @@ Guarde y ejecute el programa nuevamente. Deberías ver el puntero moverse y gira
 3. En "tortuga_3.py", copia el programa que dibuja un cuadrado. Luego cámbielo el programa para dibujar un rectángulo donde
 la parte superior e inferior son 3 veces más largas que los lados.
 
-4. En "tortuga_4.py", dibuja un paralelogramo con lados de longitud 100 y 30, y con un ángulo interior de 55 grados.
+4. En "tortuga_4.py", escribe un programa que dibuja un paralelogramo con lados de longitud 100 y 30, y con un ángulo interior de 55 grados.
 en la esquina superior derecha.
+
+5. Las funciones `penup()` y `pendown()` hacen que la tortuga deje de dibujar (por lo que solo cambian las posiciones) y reanude el dibujo.
+
+    A. En `tortuga_5.py` use estas funciones para dibujar dos segmentos de línea horizontales de longitud 40 con un espacio de 10 unidades entre ellos.
+
+    B. Amplíe este programa para dibujar un solo segmento de línea horizontal de longitud 90 directemente debajo de los dos segmentos de línea.
+
+    C. Amplíe este programa para dibujar dos cuadrados de 40 por 40 que se superponen en un cuadrado de 10 por 10 en una esquina.
+
+
 
 
