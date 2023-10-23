@@ -43,7 +43,7 @@ la parte superior e inferior son 3 veces más largas que los lados.
 4. En "tortuga_4.py", escribe un programa que dibuja un paralelogramo con lados de longitud 100 y 30, y con un ángulo interior de 55 grados.
 en la esquina superior derecha.
 
-5. Las funciones `penup()` y `pendown()` hacen que la tortuga deje de dibujar (por lo que solo cambian las posiciones) y reanude el dibujo.
+5. Las funciones `penup()` y `pendown()` ("levanta la pluma" y "baja la pluma") hacen que la tortuga deje de dibujar (por lo que solo cambian las posiciones) y reanude el dibujo.
 
     A. En `tortuga_5.py` use estas funciones para dibujar dos segmentos de línea horizontales de longitud 40 con un espacio de 10 unidades entre ellos.
 
