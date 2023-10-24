@@ -1,5 +1,3 @@
-
-<img width="341" alt="shape_for_area" src="https://github.com/johncroth/pythonEd2024/assets/122372203/dc57d580-a966-41a9-8a79-2ab319919e6b">
 Si estoy tratando con más de 2 o 3 números, prefiero usar Python (o algo similar) en lugar de una calculadora.
 
 Aquí hay un cálculo en Python; cópielo y guárdelo en "calc_a.py", luego ejecútelo.
@@ -56,7 +54,8 @@ Python te permite usar casi cualquier grupo de caracteres para el nombre de una 
     * Also, we need 12 screws for each rail, .1 sole each.
     In the file `calc_2.py` write code that calculates the cost of materials, in the style of the example above.
 
-3. In the python expression 
+3. We have a metal plate as shown below. It is made from a 300 by 120 mm rectangle, but two circular holes and two corners cut out at 45 degree angles, as shown. The metal weighs 3.2g per square centimeter. Write a python program that calculates the weight of the plate. Use constants with names that make sense.
+<img width="341" alt="shape_for_area" src="https://github.com/johncroth/pythonEd2024/assets/122372203/832ed735-6580-4fdd-bdb0-d307927f5cc4">
 
 4. The operator `**` does "exponentiation." That is to say, for example `7 ** 2` stands for `7 * 7` is 49 and `5 ** 3` stands for `5 * 5 * 5` which is 125. To take the square root of a number, we can use a fractional exponent: `36 ** .5` is 6 (because `6 ** 2` is 36) and `2 ** .5` is the number that, when multiplied by itself is 2, approximately 1.41. TODO Binary search for roots?
 
