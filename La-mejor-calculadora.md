@@ -43,12 +43,12 @@ multiplicación y división (`*` y `/`), y paréntesis para indicar qué operaci
 
 Python te permite usar casi cualquier grupo de caracteres para el nombre de una variable, siempre que comience con una letra. Sin embargo, un buen estilo de Python requiere que sus nombres signifiquen algo, solo use letras minúsculas y use `_` entre palabras, si desea usar más de una (como `total_comida` en el ejemplo anterior). Su editor quizas señalará suavemente cuando no sigues esta convención. Puntos de estilo como este (y el uso de nombres de archivos como ese) son muy importantes cuando trabajas con otras personas.
 
-# Ejercicios
+## Ejercicios
 
-1. Copy the example program above into the file `calc_1.py` and then run it to ensure it still works. As it happens, each packet of chips will cost .75 soles, and each bag of mana will cost 12 soles. Change `calc_1.py` to calculate the new cost, and run it.
+1. Copie el programa de ejemplo anterior en el archivo `calc_1.py` y luego ejecútelo para asegurarse de que aún funcione. Da la casualidad de que cada paquete de fichas costará .75 soles y cada bolsa de maná costará 12 soles. Cambie `calc_1.py` para calcular el nuevo costo y ejecútelo.
 
-2. In the file `calc_2.py` do the follwing: We have a metal plate as shown below. It is made from a 300 by 120 mm rectangle, but two circular holes and two corners are removed, as shown. The metal weighs 3.2g per square centimeter. Write a python program that calculates the weight of the plate. Use constants with names that make sense. (Hint: To compute the area, subtract the area of the parts removed from the area of the enclosing rectangle.)
+2. En el archivo `calc_2.py` hacemos lo siguiente: Tenemos una placa de metal como se muestra a continuación. Está hecho de un rectángulo de 300 por 120 mm, pero se eliminan dos agujeros circulares y dos esquinas, como se muestra. El metal pesa 3,2 g por centímetro cuadrado. Escribe un programa en Python que calcule el peso del plato. Utilice constantes con nombres que tengan sentido. (Sugerencia: para calcular el área, reste el área de las partes eliminadas del área del rectángulo circundante).
 <img width="298" alt="shape_for_area" src="https://github.com/johncroth/pythonEd2024/assets/122372203/4a5291c3-337b-46bf-90a5-f3f8bee036d8">
 
-4. The operator `**` does "exponentiation." That is to say, for example `7 ** 2` stands for `7 * 7` is 49 and `5 ** 3` stands for `5 * 5 * 5` which is 125. To take the square root of a number, we can use a fractional exponent: `36 ** .5` is 6 (because `6 ** 2` is 36) and `2 ** .5` is the number that, when multiplied by itself is 2, approximately 1.41. TODO Binary search for roots?
+3. The operator `**` does "exponentiation." That is to say, for example `7 ** 2` stands for `7 * 7` is 49 and `5 ** 3` stands for `5 * 5 * 5` which is 125. To take the square root of a number, we can use a fractional exponent: `36 ** .5` is 6 (because `6 ** 2` is 36) and `2 ** .5` is the number that, when multiplied by itself is 2, approximately 1.41. TODO Binary search for roots?
 
