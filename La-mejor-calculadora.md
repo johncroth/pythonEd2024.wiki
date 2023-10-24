@@ -1,3 +1,5 @@
+
+<img width="341" alt="shape_for_area" src="https://github.com/johncroth/pythonEd2024/assets/122372203/dc57d580-a966-41a9-8a79-2ab319919e6b">
 Si estoy tratando con más de 2 o 3 números, prefiero usar Python (o algo similar) en lugar de una calculadora.
 
 Aquí hay un cálculo en Python; cópielo y guárdelo en "calc_a.py", luego ejecútelo.
