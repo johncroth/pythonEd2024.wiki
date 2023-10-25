@@ -1,23 +1,31 @@
-The `input()` function will display a message, and then wait until the `Enter` key is pressed. It will then *return* what the user typed, so we can store it in a variable to use later. This is called the *return value* of the function.
+Python includes a simple function `input()` that will display a message, and then record what the user types, until the `Enter` key is pressed. It will then *return* what the user typed, so we can store it in a variable to use later. This is called the *return value* of the function.
 
 ```python
-nombre = input("Entra tu nombre:")
+nombre_entrado = input("Entra tu nombre: ")
 print( "Hola" )
-print( nombre )
+print( nombre_entrado )
 print( "Buenas tardes" )
 ```
-Copy, paste, save and run this program in `entrada_a.py`. (You will have to click in the console box to type in your name.)
+Copy, paste, save and run this program in `entrada_a.py`. Click in the console box, type your name, and press enter, and notice the 3 lines printed out afterward. Try typing other things beside your name.
 
-The variable `nombre` will contains a "string," that is to say a list of characters. In fact, we have been using string constants with our `print` statements, and I didn't need to explaining anything. Such "strings" can be manipulated in various ways, which we will learn about soon enough. For now, we need to note that we can create another string by appending strings together with the `+` sign.
+The first line of the program tells the Python to gather a line of input, and store that line in a *variable* called `nombre_entrado`. I chose that name because it makes sense, but any name for the variable would do. We can use the name we chose to refer to whatever value the use entered. 
 
+What will be stored in `nombre_entrado` is a "string," that is to say a sequence of individual letters, numbers, or symbols from the keybord. In fact, we have been using "strings" all along with our `print` statements, without me explaining anything. These "strings" can be manipulated and combined in various ways, which we will learn about soon enough. For now, we need to note that we can create another string by appending strings together with the `+` sign. Change the program above to the following
 ```python
 nombre = input( "Entra tu nombre" )
 mensaje = "Hola " + nombre + ", buenas tardes."
 print( mensaje )
 ```
-Save this program above in `entradas_b.py` and run it to see `Hola [la entrada], buenas tardes` printed in the console after you enter your name. Note that I put the spaces and punctuation marks just so, nothing happened automatically.
+Save the program above in the file `entradas_b.py` and run it to see a single line with the name you entered printed in the console, after you have entered your name. What's going on? The first line gathers input and stores the string in the variable `nombre` so we can refer to it later. The second line constructs a new string by combining 3 other strings together ("Hola", the value of `nombre_entrado`, and "buenas tardes") together and stores the result in a variable called `mensaje`. The next line prints out that thing we stored in the variable `mensaje`.
 
-# Ejercicios
+Add these lines to `entradas_b.py`.
+```python
+segundo_mensaje = "Hasta luego, " + nombre
+print( segundo_mensaje )
+```
+What do you think will happen? Decide for yourself, the run the program and find out.
+
+## Ejercicios
 
 1. Input last and first names, then display the hello message, or the declaration jurada.
 
