@@ -1,7 +1,7 @@
 Cada computadora que se me ocurre tiene un reloj en su centro. (En realidad, varios relojes.) En python, podemos usar el modulo `time` (del inglés palabra para `tiempo') para ciertas cosas relacionadas con el tiempo.
 
 Primero, la función `sleep(n)` ("dormir") le dice a la computadora que haga una pausa por `n` segundos; `n` puede ser una valor decimal.
-Guarde este programa en `tiempo_ejemplo2.py` y ejecútelo.
+Guarde este programa en `tiempo_a.py` y ejecútelo.
 
 ```python
 from time import sleep, time
@@ -13,7 +13,7 @@ sleep( .5 )
 print( "Listo, gracias." )
 ```
 
-Segundo, la función `time()` devuelve un número que representa cuántos segundos han transcurrido.
+Segundo, la función `time()` devuelve un número que representa cuántos segundos han transcurrido. Guarde este programa en `tiempo_b.py` y ejecútelo.
 
 ```python
 from time import time, sleep
@@ -29,7 +29,7 @@ print( diff, "segundos transcurridos" )
 
 El valor real devuelto por `time()` es el número de segundos transcurridos desde un cierto punto de tiempo en el pasado. (Sucede que es la medianoche del 1 de enero de 1970 en Greenwich, Inglaterra). También depende de cómo se configuró el reloj de la computadora en primer lugar. Entonces no es muy confiable. Sin embargo, las *diferencias* en este valor en dos puntos de su programa pueden usarse para mostrar cuanto tiempo ha pasado entre esos dos puntos.
 
-The program above records the current time in a *variable* named `antes`. After printing a message and waiting approximates 2 seconds, it records the time again in a different variable named `despues`. We store the difference of the two values in the variable `diff` and print it out in a message. It should be approximately 2 seconds, probably a little more.
+The program calls the function `time()` (in line 3) to get the current time, and then stores it in a *variable* named `antes`. After printing a message and waiting approximately 2 seconds (lines 4 and 5), it records the time again in a different variable named `despues` (line 6). We compute the difference of these two large numbers and store that in the variable `diff` (line 7). Finally, we print out the value of `diff` in a message in line 8. Of course, the difference should be approximately 2 seconds, because we sleep for 2 seconds.
 
 ## Ejercicios
 
