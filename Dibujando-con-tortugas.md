@@ -47,7 +47,7 @@ en la esquina superior derecha.
 
     A. En `tortuga_5.py` use estas funciones para dibujar dos segmentos de línea horizontales de longitud 40 con un espacio de 10 unidades entre ellos.
 
-    B. Amplíe este programa para dibujar un solo segmento de línea horizontal de longitud 90 directemente debajo de los dos segmentos de línea.
+    B. Amplíe este programa para dibujar un solo segmento de línea horizontal de longitud 90 que es 10 puntos directemente debajo de los dos segmentos de línea.
 
     C. Amplíe este programa para dibujar dos cuadrados de 40 por 40 que se superponen en un cuadrado de 10 por 10 en una esquina.
 
