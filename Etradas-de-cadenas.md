@@ -27,12 +27,7 @@ What do you think will happen? Decide for yourself, the run the program and find
 
 ## Ejercicios
 
-1. Input last and first names, then display the hello message, or the declaration jurada.
-
-2. (a) A game that asks the user to wait 5 seconds and evaluates.
-   (b) The rhythm game from the old repetition and time.
-
-3. Print statement with 3 arguments instead of string concatenation by changing the first program.
+1. Write a program that first asks the user to enter their nombres, and then asks the users to enter the number of their DNI. With this, the program should print out the following: "I, Juan Rojo, identified by DNI 000000000 of Peru, do solemnly declare that I am up to no good. Sincerely, Juan Rojo." (Of course, the names and number will be what was entered by the user.)
 
 4. The program below might be a little confusing. Save this program as `entrada_4.py` and run it a few times with different inputs, Explain what is happening what is a possible source of the confusion.
 ```python
