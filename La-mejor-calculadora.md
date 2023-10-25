@@ -75,5 +75,3 @@ Python te permite usar casi cualquier grupo de caracteres para el nombre de una 
 3. En el archivo `calc_3.py` hacemos lo siguiente: Tenemos una placa de metal como se muestra a continuación. Está hecho de un rectángulo de 300 por 120 mm, pero se eliminan dos agujeros circulares y dos esquinas, como se muestra. El metal pesa 3,2 g por centímetro cuadrado. Escribe un programa en Python que calcule el peso del plato. Utilice constantes con nombres que tengan sentido. (Sugerencia: para calcular el área, reste el área de las partes eliminadas del área del rectángulo circundante).
 <img width="298" alt="shape_for_area" src="https://github.com/johncroth/pythonEd2024/assets/122372203/4a5291c3-337b-46bf-90a5-f3f8bee036d8">
 
-3. The operator `**` does "exponentiation." That is to say, for example `7 ** 2` stands for `7 * 7` is 49 and `5 ** 3` stands for `5 * 5 * 5` which is 125. To take the square root of a number, we can use a fractional exponent: `36 ** .5` is 6 (because `6 ** 2` is 36) and `2 ** .5` is the number that, when multiplied by itself is 2, approximately 1.41. TODO Binary search for roots?
-
