@@ -51,7 +51,7 @@ Python te permite usar casi cualquier grupo de caracteres para el nombre de una 
 
 1. Copie el programa `calc_b.py` anterior en el archivo neuvo `calc_1.py` y luego ejecútelo para asegurarse de que aún funcione. Da la casualidad de que cada paquete de fichas costará .75 soles y cada bolsa de maná costará 12 soles. Cambie `calc_1.py` para calcular el nuevo costo y ejecútelo.
 
-2. Guarde y ejecute el siguiente programa, que calcula el costo de pintar un lado de una casa. 
+2. Guarde y ejecute el siguiente programa `calc_2.py`, que calcula el costo de pintar un lado de una casa. 
 ```python
 area_de_tapa = (1/2) * 5 * 40
 area_de_cuerpa = 30 * 25
@@ -70,9 +70,7 @@ cuesta = total_area / area_per_litre * dolares_per_liter
 print( cuesta )
 ```
 
-A. What does it cost to paint the house?
-B. What does it cost to paint the house if the windows are actually 10 x 6?
-C. What does it cost to paint the house if, additionally, the door is actually 6 feet wide. (And the semicircle too!) 
+(A) ¿Cuánto cuesta pintar la casa? (B) Ajuste el programa como si las ventanas fueran en realidad 10 x 6 en lugar de 7,5 x 5. (C) Ajuste el programa como si la puerta tuviera en realidad 6 unidades de ancho en lugar de 5, y el semicírculo de la misma manera.
 
 
 3. En el archivo `calc_3.py` hacemos lo siguiente: Tenemos una placa de metal como se muestra a continuación. Está hecho de un rectángulo de 300 por 120 mm, pero se eliminan dos agujeros circulares y dos esquinas, como se muestra. El metal pesa 3,2 g por centímetro cuadrado. Escribe un programa en Python que calcule el peso del plato. Utilice constantes con nombres que tengan sentido. (Sugerencia: para calcular el área, reste el área de las partes eliminadas del área del rectángulo circundante).
