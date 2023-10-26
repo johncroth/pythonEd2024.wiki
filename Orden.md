@@ -10,12 +10,12 @@ for i in range(10):
     
 print(numeros)
 ```
-In this program:
+Save this program in `caos_a.py` and run it. In this program:
 * We assign `numeros` a new empty list (denoted `[]`) 
 * Then, 10 times, we `append` (add to the end) a random integer to this list. 
 * Finally, we print the list to the console.
 
-Of course, we can put any numbers we like in the list.
+Of course, we can put any numbers we like in the list. Add the following lines to `caos_a.py` and run it.
 ```python
 veinte_numeros = []
 for i in range( 20 ):
@@ -35,6 +35,7 @@ cosas_en_orden = sorted(cosas)
 print("Original", cosas)
 print("Ordenado", cosas_en_orden)
 ```
+Copy and save this program to `caos_b.py` and run it to see that it sorts the list of numbers.
 
 ## Extraer datos de una lista.
 
