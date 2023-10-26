@@ -2,7 +2,7 @@ Si estoy tratando con más de 2 o 3 números, prefiero usar Python (o algo simil
 
 Aquí hay un cálculo en Python; cópielo y guárdelo en "calc_a.py", luego ejecútelo.
 ```python
-total = 15 + 13 + (20 * 2.5 + 40 + .5 * 60 + 3 * 10 ) * .9 
+total = (15 + 13 + (20 * 2.5 + 40 + .5 * 60 + 3 * 10 ) * .9 ) / 3
 print(total)
 ```
 
@@ -11,14 +11,17 @@ multiplicación y división (`*` y `/`), y paréntesis para indicar qué operaci
 
 En este programa tenemos una *variable* `total` que almacena el resultado del cálculo. Usamos `print(total)` para imprimir el resultado en la consola, que es `163.0`. 
 
-Las variables con nombres informativos pueden resultar útiles para realizar un cálculo correcto. De hecho, el cálculo anterior es lo que gasté en una fiesta:
+It is easy to do a calucalation, but much harder to do the correct calculation in a manner that is easy to understand and believe is correct. Who can guess what I have in mind with the calculation above? Variables are a key tool in writing programs that make calculations that we can understand.
+
+De hecho, el cálculo anterior es lo que gasté en una fiesta:
 * 15 soles por mantel y pancartas.
 * 13 soles alquiler de mesas y sillas.
 * 20 barras de helado a 2.5 soles cada una
-*Un paquete de gaseosas por 40 soles.
+* Un paquete de gaseosas por 40 soles.
 * 60 paquetes de chips comote de 50c cada uno.
 * 3 bolsas grandes de maná.
 * Y recibí un 10 por ciento de descuento en la comida.
+* Finally, I split the cost with 3 friends, so we each need to pay the amount shown.
 
 Puede resultar útil almacenar todas estas cosas en variables. El programa podría verse así:
 ```python
@@ -39,7 +42,9 @@ comida = discuenta * comida
 
 total = comida + mantel_y_banderas + mesas_y_sillas
 
-print( TOTAL )
+total_per_persona = total / 3
+
+print(total_per_persona)
 ```
 Guarda este programa en un archivo nuevo `calc_b.py`. El resultado es el mismo, `163.0`. Sin embargo esta forma es mejor. Por ejemplo, si en realidad el precio del helado es de 3 soles en lugar de 2,5, está claro lo que necesitamos cambiar. Igualmente, queda claro dónde aplico el descuento que recibo por mi gran compra de snacks azucarados. En esta manera, escribimos las programas para otras, incluyéndonos a nosotros mismos en el futuro.
 
