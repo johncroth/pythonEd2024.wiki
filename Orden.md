@@ -56,7 +56,7 @@ elemento de la lista original, después de `cosas[0]` y `cosas[1]`.
 
 # Ejercicios
 
-1. En el archivo "kaos2.py", escriba un "juego" que mida la capacidad del usuario para presionar la tecla 
+1. En el archivo "caos1.py", escriba un "juego" que mida la capacidad del usuario para presionar la tecla 
 Intro en ritmo, pero que ahora le pide al usuario que presione la tecla Intro 10 veces a un ritmo 
 constante. Almacene el tiempo transcurrido entre cada par de pulsaciones de teclas en una lista. Cuando termine, 
 muestre la lista de tiempos entre pulsaciones, y luego también el menor y el mayor de estos valores. 
@@ -77,13 +77,12 @@ Mas o menos como esto:
     El mas corto era  0.6637749671936035
     El mas largo era  0.8117647171020508
     ```
-(¡Qué genial, eres un generador de números aleatorios!)
 
-1. En "kaos3.py", escriba un programa que calcule el promedio (también conocido como "media aritmética") de 10 números 
+2. En "kaos2.py", escriba un programa que calcule el promedio (también conocido como "media aritmética") de 10 números 
 aleatorios entre 0 y 100. Pero primero, escribe cuál esperas que sea el valor de este promedio, aproximadamente.
 
 
-1. Más bucles anidados. Utilice el archivo "kaos5.py".
+3. Más bucles anidados. Utilice el archivo "caos3.py".
     
     A. Escriba un programa que cree una lista con 100 elementos, cada uno de los cuales es el valor promedio de 5 números aleatorios entre 0 y 100. Imprime la lista.
     
