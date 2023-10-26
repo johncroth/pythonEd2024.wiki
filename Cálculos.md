@@ -11,7 +11,7 @@ multiplicación y división (`*` y `/`), y paréntesis para indicar qué operaci
 
 En este programa tenemos una *variable* `total` que almacena el resultado del cálculo. Usamos `print(total)` para imprimir el resultado en la consola, que es `163.0`. 
 
-It is easy to do a calucalation, but much harder to do the correct calculation in a manner that is easy to understand and believe is correct. Who can guess what I have in mind with the calculation above? Variables are a key tool in writing programs that make calculations that we can understand.
+Es fácil hacer un cálculo, pero mucho más difícil hacer el cálculo correcto de una manera que sea fácil de entender y creer que es correcta. ¿Quién puede adivinar lo que tengo en mente con el cálculo anterior? Las variables son una herramienta clave a la hora de escribir programas que realicen cálculos que podamos entender.
 
 De hecho, el cálculo anterior es lo que gasté en una fiesta:
 * 15 soles por mantel y pancartas.
@@ -21,7 +21,7 @@ De hecho, el cálculo anterior es lo que gasté en una fiesta:
 * 60 paquetes de chips comote de 50c cada uno.
 * 3 bolsas grandes de maná.
 * Y recibí un 10 por ciento de descuento en la comida.
-* Finally, I split the cost with 3 friends, so we each need to pay the amount shown.
+* Finalmente, dividí el costo con 3 amigos, por lo que cada uno debe pagar la cantidad que se muestra.
 
 Puede resultar útil almacenar todas estas cosas en variables. El programa podría verse así:
 ```python
