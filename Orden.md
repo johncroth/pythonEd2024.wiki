@@ -4,17 +4,18 @@ Puede crear y almacenar una lista de números aleatorios como esta:
 ```python
 from random import randint
 
-diez_numeros = []
+numeros = []
 for i in range(10):
     numeros.append(randint(0,100))
     
-print(diez_numeros)
+print(numeros)
 ```
-El `[]` crea una lista sin nada en ella; en cada una de las 10 veces a través del bucle,
-añadimos un nuevo número aleatorio. (En inglés, "append" indica una acción que se suma al final de
-algo.)
+In this program:
+* We assign `numeros` a new empty list (denoted `[]`) 
+* Then, 10 times, we `append` (add to the end) a random integer to this list. 
+* Finally, we print the list to the console.
 
-Por supuesto, los números en una lista no tienen que ser aleatorios:
+Of course, we can put any numbers we like in the list.
 ```python
 veinte_numeros = []
 for i in range( 20 ):
