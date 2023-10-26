@@ -1,4 +1,4 @@
-Python includes a simple function `input()` that will display a message, and then record what the user types, until the `Enter` key is pressed. It will then *return* what the user typed, so we can store it in a variable to use later.
+Python incluye una función simple `input()` que mostrará un mensaje y luego registrará lo que el usuario escribe, hasta que se presione la tecla `Enter`. Luego *devolverá* lo que el usuario escribió, para que podamos almacenarlo en una variable para usarlo más adelante.
 
 ```python
 nombre_entrado = input("Entra tu nombre: ")
@@ -6,26 +6,26 @@ print( "Hola" )
 print( nombre_entrado )
 print( "Buenas tardes" )
 ```
-Copy, paste, save and run this program in `entrada_a.py`. Click in the console box, type your name, and press enter, and notice the 3 lines printed out afterward. Try typing other things beside your name.
+Copie, pegue, guarde y ejecute este programa en `entrada_a.py`. Haga clic en el cuadro de la consola, escriba su nombre, presione Intro y observe las 3 líneas impresas después. Intente escribir otras cosas al lado de su nombre.
 
-The first line of the program tells the Python to gather a line of input, and store that line in the variable called `nombre_entrado`. I chose that name because it makes sense, but any name for the variable would do. We can use the name we chose to refer to whatever value the use entered. 
+La primera línea del programa le dice a Python que recopile una línea de entrada y la almacene en la variable llamada `nombre_entrado`. Elegí ese nombre porque tiene sentido, pero cualquier nombre para la variable serviría. Podemos usar el nombre que elegimos para referirnos a cualquier valor que el uso haya ingresado.
 
-What will be stored in `nombre_entrado` is a "string," that is to say a sequence of individual letters, numbers, or symbols from the keybord. In fact, we have been using "strings" all along with our `print` statements, without me explaining anything. 
+Lo que se almacenará en `nombre_entrado` es una "cadena", es decir una secuencia de letras, números o símbolos individuales del teclado. De hecho, hemos estado usando "cadenas" todo el tiempo con nuestras declaraciones "imprimir", sin que yo explique nada.
 
-These "strings" can be manipulated and combined in various ways which we encounter little by little. For now, we need to note that we can create another string by appending strings together with the `+` sign. Change the program above to the following
+Estas "cadenas" pueden manipularse y combinarse de diversas formas que vamos encontrando poco a poco. Por ahora, debemos tener en cuenta que podemos crear otra cadena agregando cadenas junto con el signo `+`. Cambie el programa anterior al siguiente.
 ```python
 nombre = input( "Entra tu nombre" )
 mensaje = "Hola " + nombre + ", buenas tardes."
 print( mensaje )
 ```
-Save the program above in the file `entradas_b.py` and run it to see a single line with the name you entered printed in the console, after you have entered your name. What's going on? The first line gathers input and stores the string in the variable `nombre` so we can refer to it later. The second line constructs a new string by combining 3 other strings together ("Hola", the value of `nombre_entrado`, and "buenas tardes") together and stores the result in a variable called `mensaje`. The next line prints out that thing we stored in the variable `mensaje`.
+Guarde el programa anterior en el archivo `entradas_b.py` y ejecútelo para ver una sola línea con el nombre que ingresó impreso en la consola, después de haber ingresado su nombre. ¿Qué está sucediendo? La primera línea recopila la entrada y almacena la cadena en la variable `nombre` para que podamos consultarla más tarde. La segunda línea construye una nueva cadena combinando otras 3 cadenas ("Hola", el valor de `nombre_entrado` y "buenas tardes") y almacena el resultado en una variable llamada `mensaje`. La siguiente línea imprime lo que almacenamos en la variable `mensaje`.
 
-Add these lines to `entradas_b.py`.
+Añade estas líneas a `entradas_b.py`.
 ```python
 segundo_mensaje = "Hasta luego, " + nombre
 print( segundo_mensaje )
 ```
-What do you think will happen? Decide for yourself, the run the program and find out.
+¿Qué piensas tú que sucederá? Decide por ti mismo, ejecuta el programa y descúbrelo.
 
 ## Ejercicios
 
