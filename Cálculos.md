@@ -58,22 +58,22 @@ Python te permite usar casi cualquier grupo de caracteres para el nombre de una 
 
 2. Guarde y ejecute el siguiente programa en `calc_2.py`, que calcula el costo de pintar un lado de una casa. Por supuesto, no necesitamos pintar las ventanas y la puerta. <img width="348" alt="Screenshot 2023-10-25 182339" src="https://github.com/johncroth/pythonEd2024/assets/122372203/f17949fa-2850-4871-9757-b83398aa1018">
    ```python
-    area_de_tapa = (1/2) * 5 * 40
-    area_de_cuerpa = 30 * 25
+   area_de_tapa = (1/2) * 5 * 40
+   area_de_cuerpa = 30 * 25
     
-    area_de_ventana = 7.5 * 5
-    area_de_puerta = 5 * 10
-    area_de_semicirculo = (1/2) * 3.14 * 5 ** 2
+   area_de_ventana = 7.5 * 5
+   area_de_puerta = 5 * 10
+   area_de_semicirculo = (1/2) * 3.14 * 5 * 5
 
-    total_area = area_de_tapa + area_de_rect
-    total_area = total_area - 4 * area_de_ventana 
-    total_area = total_area - area_de_cuerpa - area_de_semicirculo
+   area_total = area_de_tapa + area_de_cuerpa
+   area_total = area_total - 4 * area_de_ventana 
+   area_total = area_total - area_de_puerta - area_de_semicirculo
 
-    area_per_litre = 90
-    dolares_per_liter = 10
-    cuesta = total_area / area_per_litre * dolares_per_liter
-    print( cuesta )
-    ```
+   area_per_litre = 90
+   dolares_per_liter = 10
+   cuesta = area_total / area_per_litre * dolares_per_liter
+   print( cuesta )
+   ```
    (A) ¿Cuánto cuesta pintar la casa? (B) Ajuste el programa como si las ventanas fueran en realidad 10 x 6 en lugar de 7,5 x 5. (C) Ajuste el programa como si la puerta tuviera en realidad 6 unidades de ancho en lugar de 5, y el semicírculo de la misma manera.
 
 
