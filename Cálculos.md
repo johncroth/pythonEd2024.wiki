@@ -9,7 +9,7 @@ print(total)
 Python te permite usar números enteros o decimales, mas y menos (`+` y `-`),
 multiplicación y división (`*` y `/`), y paréntesis para indicar qué operaciones vienen primero, cuando es necesario.
 
-En este programa tenemos una *variable* `total` que almacena el resultado del cálculo. Usamos `print(total)` para imprimir el resultado en la consola, que es `163.0`. 
+En este programa tenemos una *variable* `total` que almacena el resultado del cálculo. Usamos `print(total)` para imprimir el resultado en la consola, que es casi `54.33`. 
 
 Es fácil hacer un cálculo, pero mucho más difícil hacer el cálculo correcto de una manera que sea fácil de entender y creer que es correcta. ¿Quién puede adivinar lo que tengo en mente con el cálculo anterior? Las variables son una herramienta clave a la hora de escribir programas que realicen cálculos que podamos entender.
 
@@ -46,7 +46,7 @@ total_per_persona = total / 3
 
 print(total_per_persona)
 ```
-Guarda este programa en un archivo nuevo `calc_b.py`. El resultado es el mismo, `163.0`. Sin embargo esta forma es mejor. Por ejemplo, si en realidad el precio del helado es de 3 soles en lugar de 2,5, está claro lo que necesitamos cambiar. Igualmente, queda claro dónde aplico el descuento que recibo por mi gran compra de snacks azucarados. En esta manera, escribimos las programas para otras, incluyéndonos a nosotros mismos en el futuro.
+Guarda este programa en un archivo nuevo `calc_b.py`. El resultado es el mismo, `54.33`. Sin embargo esta forma es mejor. Por ejemplo, si en realidad el precio del helado es de 3 soles en lugar de 2,5, está claro lo que necesitamos cambiar. Igualmente, queda claro dónde aplico el descuento que recibo por mi gran compra de snacks azucarados. En esta manera, escribimos las programas para otras, incluyéndonos a nosotros mismos en el futuro.
 
 Observe en unas lineas cambiamos el valor de la variable `comida`; por ejemplo al aplicar el descuento. El valor anterior será reemplazado por el nuevo en este momento, pero podemos usar el valor anterior en la calculacion.
 
@@ -56,7 +56,7 @@ Python te permite usar casi cualquier grupo de caracteres para el nombre de una 
 
 1. Copie el programa `calc_b.py` anterior en el archivo neuvo `calc_1.py` y luego ejecútelo para asegurarse de que aún funcione. Da la casualidad de que cada paquete de fichas costará .75 soles y cada bolsa de maná costará 12 soles. Cambie `calc_1.py` para calcular el nuevo costo y ejecútelo.
 
-2. Guarde y ejecute el siguiente programa en `calc_2.py`, que calcula el costo de pintar un lado de una casa. <img width="348" alt="Screenshot 2023-10-25 182339" src="https://github.com/johncroth/pythonEd2024/assets/122372203/f17949fa-2850-4871-9757-b83398aa1018">
+2. Guarde y ejecute el siguiente programa en `calc_2.py`, que calcula el costo de pintar un lado de una casa. Por supuesto, no necesitamos pintar las ventanas y la puerta. <img width="348" alt="Screenshot 2023-10-25 182339" src="https://github.com/johncroth/pythonEd2024/assets/122372203/f17949fa-2850-4871-9757-b83398aa1018">
    ```python
     area_de_tapa = (1/2) * 5 * 40
     area_de_cuerpa = 30 * 25
