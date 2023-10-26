@@ -7,4 +7,4 @@ TODO:
 * Improve sidebar and footer
 * Add all the other stuff.
 * Revisit the last Caos exercise which is too complicated.
-
+* In Tiempo, a metronome application with a constant. First a math quetsion.
