@@ -4,3 +4,5 @@ TODO:
 * Errors translate to spanish
 * Errors problems
 * Calculation explain decomposition to understand and verify calculations
+* Improve sidebar and footer
+* Add all the other stuff.
