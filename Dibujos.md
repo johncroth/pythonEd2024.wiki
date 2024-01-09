@@ -51,9 +51,13 @@ en la esquina superior derecha.
 
 6. Escribe un programa `tortuga_6.py` que dibuje un cuadrado de 40 por 40, y luego un segundo cuadrado del mismo tamaño 10 unidades a la derecha de el primer cuadrado. Recuerda que puedes usar `penup()` y `pendown()`.
 
-7. A. Escribe un programa `tortuga_7.py` que dibuje un triángulo equilátero con la punta apuntando hacia abajo. (¿Hasta dónde necesitas girar?)
+7.  A. Escribe un programa `tortuga_7.py` que dibuje un triángulo equilátero con la punta apuntando hacia abajo. (¿Hasta dónde necesitas girar?)
 
-   B. Extiende el programa para dibujar un segundo triángulo equilátero a la izquierda del primero, pero esta vez con la punta apuntando hacia arriba.
+    B. Extiende el programa para dibujar un segundo triángulo equilátero a la izquierda del primero, pero esta vez con la punta apuntando hacia arriba.
+
+    C. Extiende el programa para dibujar un segundo triángulo a la izquierda del primero, con la punta apuntando hacia abajo.
+
+
 
 
 
