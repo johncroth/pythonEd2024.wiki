@@ -11,3 +11,11 @@
 1. Repetition
 1. Caos
 1. Order
+
+
+Mejor: Repetiticion despues errores, con dibujos. Quizas dos episodios de repeticion. Quizas Caos. Quizas listas?
+
+
+
+
+
