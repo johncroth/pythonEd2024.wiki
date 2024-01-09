@@ -49,12 +49,11 @@ en la esquina superior derecha.
 
     B. Amplíe este programa para dibujar un solo segmento de línea horizontal de longitud 90 que es 10 puntos directemente debajo de los dos segmentos de línea.
 
-6. Write a program `tortuga_6.py` that draws a square 40 by 40, and then a second square of the same size 10 units to the right of 
-the first square. Remember that you can use `penup()` and `pendown()`.
+6. Escribe un programa `tortuga_6.py` que dibuje un cuadrado de 40 por 40, y luego un segundo cuadrado del mismo tamaño 10 unidades a la derecha de el primer cuadrado. Recuerda que puedes usar `penup()` y `pendown()`.
 
-7. A. Write a program `tortuga_7.py` that draws an equilateral triangle with the tip pointing downward. (How far do you need to turn `right`?) 
+7. A. Escribe un programa `tortuga_7.py` que dibuje un triángulo equilátero con la punta apuntando hacia abajo. (¿Hasta dónde necesitas girar?)
 
-   B. Extend the program to draw a second equilateral triangle to the left of the first, but this time with the tip pointing upward.
+   B. Extiende el programa para dibujar un segundo triángulo equilátero a la izquierda del primero, pero esta vez con la punta apuntando hacia arriba.
 
 
 
