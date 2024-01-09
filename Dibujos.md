@@ -55,7 +55,7 @@ en la esquina superior derecha.
 
     B. Extiende el programa para dibujar un segundo triángulo equilátero a la izquierda del primero, pero esta vez con la punta apuntando hacia arriba.
 
-    C. Extiende el programa para dibujar un segundo triángulo a la izquierda del primero, con la punta apuntando hacia abajo.
+    C. Extiende el programa para dibujar un tercero triángulo a la izquierda del segundo, con la punta apuntando hacia abajo.
 
 
 
