@@ -19,9 +19,9 @@ Hay un par de cosas importantes que recordar.
 
 # Errores
 
-You will make a ton of mistakes writing programs. Even professional programmers submit code for review by their team with an average of one error in every 10 lines of code. So, don't worry about making mistakes, they don't cost anything. But make a point of finding and correcting them as quickly as possible. Python will help you with this.
+Cometerás un montón de errores al escribir programas. Incluso los programadores profesionales envían código para que su equipo lo revise con un promedio de un error por cada 10 líneas de código. Así que no te preocupes por cometer errores, no cuestan nada. Pero asegúrese de encontrarlos y corregirlos lo más rápido posible. Python te ayudará con esto.
 
-Add the following 3 lines to your working `hola_mundo.py` program, so it looks like this:
+Agregue las siguientes 3 líneas a su programa `hola_mundo.py` en funcionamiento, para que `hola_mundo.py` se vea así:
 ```
 print( "Hola mundo")
 print "algo mas"
@@ -35,14 +35,15 @@ And run the program. You'll see
           ^
 SyntaxError: Missing parentheses in call to 'print'. Did you mean print("algo mas")?
 ```
-Sad to say, this is in English and there is no prospect of seeing it in Spanish. Still, you can get some very good hints from this.
-First, the problem was in line 2 of the file `hola_mundo.py`, and at or near the point indicated by the `^` arrow. 
-Second, you can guess that "parentheses" refers to "paréntesis." And, third, the error message actually suggests a correction. 
+Lamentablemente, el mensaje que describe el error está en inglés y no hay posibilidad de verlo en español, aunque
+Tal vez pueda utilizar un traductor. Aun así, puedes obtener muy buenos consejos del mensaje.
+Primero, el problema estaba en la línea 2 del archivo `hola_mundo.py`, y en o cerca del punto indicado por la flecha `^`.
+En segundo lugar, puedes adivinar que "paréntesis" se refiere a "paréntesis". Y, en tercer lugar, el mensaje de error en realidad sugiere una corrección.
 
-Here, the problem is that when using `print`, the message to be printed needs to be in parentheses. Python, like almost all computer
-languages, needs us to use punctuation very precisely, we have to learn and follow its rules.
+Aquí, el problema es que cuando se usa "imprimir", el mensaje a imprimir debe estar entre paréntesis. Python, como casi todas las computadoras.
+idiomas, necesita que usemos la puntuación con mucha precisión, tenemos que aprender y seguir sus reglas.
 
-Now, correct the line to read `print( "algo mas")` and run the program again. This time we see 
+Ahora, corrija la línea para que diga `print( "algo mas")` y ejecute el programa nuevamente. Esta vez vemos:
 ```
 Hola mundo
 algo mas
@@ -51,21 +52,22 @@ Traceback (most recent call last):
     print( adios )
 NameError: name 'adios' is not defined
 ```
-It looks like the first two messages were printed, but then there was a problem in line 4. The message says, in English, that the name `adios` was not defined. What does that mean? The actual problem is a little more difficult to see here, but it is that we did not put our message "adios" in quotation marks. As a result, Python tried to interpret it in a different way--as a name for something else, which we will
-understand soon-- and failed. 
+Parece que se imprimieron los dos primeros mensajes, pero luego hubo un problema en la línea 4. El mensaje dice, en inglés, que el nombre `adios` no estaba definido. ¿Qué significa eso? El problema real es un poco más difícil de ver aquí, pero es que no pusimos nuestro mensaje "adiós" entre comillas. Como resultado, Python intentó interpretarlo de una manera diferente: como un nombre para otra cosa, que veremos
+entender pronto... y fracasó.
 
-The correction is simple: put quotation marks around the message. Run it again, and you should get the following output:
+La corrección es sencilla: poner entre comillas el mensaje. Ejecútelo nuevamente y debería obtener el siguiente resultado:
 ```
 hola
 algo mas
 adios
 ```
-Perfect! Except...what does the third line (`print` by itself) do? It looks like it was not run, or did nothing, and Python didn't complain. Well, Python will never find all your problems, and nothing else will either. This is code actually "correct" as far as Python is 
-concerned, it is just maybe not what we intended. What I wanted is to print a blank line between "algo mas" and "adios". Change the line from `print` to `print()` and run it again, and you will see the blank line.
+¡Perfecto! Excepto... ¿qué hace la tercera línea ("imprimir" por sí sola)? Parece que no se ejecutó o no hizo nada y Python no se quejó. Bueno, Python nunca encontrará todos tus problemas, y nada más tampoco lo hará. Este es un código realmente "correcto" en lo que respecta a Python.
+preocupados, tal vez no sea lo que pretendíamos. Lo que quería es imprimir una línea en blanco entre "algo más" y "adios". Cambie la línea de `print` a `print()` y ejecútela nuevamente y verá la línea en blanco.
 
-This process: writing a couple lines of code, running the program, looking for error messages, making corrections, and running the program again
-is the basic process of writing a program. I advise you to run your program after writing every one line, and at least run it
-after writing every three lines. It is a habit that takes getting used to, but will keep your work on solid ground.
+Este proceso: escribir un par de líneas de código, ejecutar el programa, buscar mensajes de error, 
+hacer correcciones y ejecutar el programa nuevamente,
+es el proceso básico de escribir un programa. Le aconsejo que ejecute su programa después de escribir cada línea, y al menos ejecutarlo
+después de escribir cada tres líneas. Es un hábito al que hay que acostumbrarse, pero que mantendrá tu trabajo en una base sólida.
 
 # Ejercicios
 1. Guarde una copia de `hola_mundo.py` en `prim_1.py`. En `prim_1.py`, agregue una segunda línea al programa que consta de
