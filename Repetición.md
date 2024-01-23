@@ -1,13 +1,14 @@
-Computers excel at doing the exact same thing over and over again. It's easy to do this in Python. 
+Las computadoras destacan por hacer exactamente lo mismo una y otra vez, y no es difícil
+para hacer esto en Python.
 
-Copy the program below into a new file `repeticion_a.py` and run it.
+Copie el siguiente programa en un nuevo archivo `repeticion_a.py` y ejecútelo.
 ```python
 print( "Hola mundo")
 for i in range(0,5):
     print( "Hola otra vez" )
 print( "Basta" )
 ```
-You should see the following in the console:
+Deberías ver lo siguiente en la "consola:"
 ```
 Hola mundo
 Hola otra vez
@@ -16,14 +17,13 @@ Hola otra vez
 Hola otra vez
 Hola otra vez
 Basta
-```
-What is going on here? The line `for i in range(0,5):` says to run the line below it 5 times before proceeding with the rest of the program. 
-* You can read the expression `for i in range(0,5)` as "for each value or i en the range from 0 to 5."
-* This construction is often called a "loop," because the program returns back to `for` statement. 
-* Of course I chose `5` for an example. We could do something 3 times with `for i in range(0,3):` or 700 times with 
-`for i in range(0,700):` 
+```¿Que esta pasando aqui? La línea `for i in range(0,5):` dice que se ejecute la línea debajo de ella 5 veces antes de continuar con el resto del programa.
+* Puedes leer la expresión `para i en el rango(0,5)` como "para cada valor o i en el rango de 0 a 5".
+* Esta construcción a menudo se denomina "bucle", porque el programa regresa a la declaración "for".
+* Por supuesto, elegí "5" como ejemplo. Podríamos hacer algo 3 veces con `for i in range(0,3):` o 700 veces con
+`para i en el rango(0,700):`
 
-Now, try adding a line to the program above, so it looks exactly like this:
+Ahora, intente agregar una línea al programa anterior, para que se vea exactamente así:
 ```python
 print( "Hola mundo")
 for i in range(0,5):
@@ -31,7 +31,7 @@ for i in range(0,5):
     print( "Salud" )
 print( "Basta" )
 ```
-The output now will be:
+La salida ahora será:
 ```
 Hola mundo
 Hola otra vez
@@ -46,30 +46,39 @@ Hola otra vez
 Salud
 Basta
 ```
-The key here is the level of indentation. Because the two lines below the `for i in range(0,5):` line are indented by the same amount,
-Python includes both in each iteration of the loop. On the other hand, because the line `print("basta")` is not indented, it marks the 
-end of the "loop," that is to say, the part the program which is meant to be repeated.
+La clave aquí es el nivel de sangría. Debido a que las dos líneas debajo de la línea `for i in range(0,5):` tienen la misma sangría,
+Python incluye ambos en cada iteración del ciclo. Por otro lado, debido a que la línea `print("basta")` no tiene sangría, marca el
+final del "bucle", es decir, la parte del programa que debe repetirse.
 
-We could add more lines inside the loop. They are inside the loop if they are in the indented block of code below the `for` line.
+Podríamos agregar más líneas dentro del bucle. Están dentro del bucle si están en el bloque de código sangrado debajo de la línea "for".
 
-### The counting variable
+I will explain a little more about this program in the next lesson or two, but it is time to do a couple basic exercises
+first.
 
-What is the role of the `i` in `for i in range(0,5):`? Well, it counts the number of times we have complete the loop. Try this in a new file `repeticion_b.py`:
+# Ejercicios
 
+1. Write a program in `repeticion_1.py` that prints your name 25 times and is only 2 lines long.
+
+2. The program below has 4 errors. Use Copy/Paste to save it in `repeticion_2.py` in this exact form. Then run it, and correct the problems 
+one by one until it produces reasonable output. Notice the error messages, and what the actual problem was. If you are confused, compare it to 
+one of the working programs above.
 ```python
-print( "Hola mundo")
-for i in range(0,5):
-    print( "Hola otra vez" )
-    print( "Vez numero: " )
-    print( i )   
-print( "Basta" )
+print "Empezando"
+for i in rango(0,7)
+    print( "Que tal?" )
+   print( "Hola" )
+print("Terminando")
 ```
 
-TODO:
-* Defer discussion of the iterator variable to another section?
-* Before or after turtle graphics?
-*
-* Exercise: Print your name 7 times, in a way ultimately involving a code block of 3 lines
-* Exercise: Explore indentation options and other errors like omitting the colon, parentheses, etc..
-* Exercise: explore iterator and different start/end for range. Catch is that we don't really print variables yet.
+3. A. Save the program below into `repetiticio_3.py` and run it. It has exactly one error for you to correct, although 
+there are couple of slightly unfamiliar things that are not errors.
+    ```python
+    for i in range(4,8)
+        print( "Vez: " )
+        print( i )
+    ```
 
+   B. The line `print( i )` is not an error, although it is new for this course. Describe in your own words what `i` 
+   signifies, and what `print( i )` does.
+
+   C. Change the program so that it prints value between 2 and 8 instead of between 4 and 7.
