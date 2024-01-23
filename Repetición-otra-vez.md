@@ -50,8 +50,31 @@ value.
 
 Exercises:
 
-* change of variable name
-* Nested loops 
-* ranges starting away from zero, and going backwards
-* practice printing readable lines with variables.
+1. Save the program below as `otra_vez_1.py` exactly as above. Run the program. Correct the 4 errors one by one, re-running the program after each correction.
+```python
+for num_concursante in range(1,4):
+    print( "Hola concursante numero", i )
+        print( "Como se llama?" )
+ 
+ print( "Bienvenidos a todos nuestros concursantes" )
+```
 
+2.  A. Copy the completed program above as `otra_vez_2.py` and change the name of the loop variable to `persona`. Make sure the program runs just as before!
+
+    B. Change the message from "Hola concursante numero X" to "Hola jugador X el execelente" where X is the value of the loop variable.
+
+3. Nested loops. One example where the name of the loop variable becomes important is when a loop is inside of another loop. Save the
+program below to `otra_vez_3.py` and run it.
+    ```python
+    for i in range( 10, 15 ):
+       print( "El valor exterior es", i )
+       for j in range( 0, 3 ):
+           print( "El valor exterior es", i, "y el interior es", j)
+    ```
+
+    A. How many lines does this program print out in total? How many lines of each type?
+
+    B. What happens if you change the name of the variable in the inner loop from `j` to `i`, in conflict with the outer loop? Remember, you 
+must replace `j` with `i` in  two places. Does the program run? Does it produce the same number of messages of each type? Is the output the same?
+
+    C. Why does almost every professional think it is bad to use the same loop variable in both loops, as in part B?
