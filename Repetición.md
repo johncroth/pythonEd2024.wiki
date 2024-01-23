@@ -17,7 +17,9 @@ Hola otra vez
 Hola otra vez
 Hola otra vez
 Basta
-```¿Que esta pasando aqui? La línea `for i in range(0,5):` dice que se ejecute la línea debajo de ella 5 veces antes de continuar con el resto del programa.
+```
+
+¿Que esta pasando aqui? La línea `for i in range(0,5):` dice que se ejecute la línea debajo de ella 5 veces antes de continuar con el resto del programa.
 * Puedes leer la expresión `para i en el rango(0,5)` como "para cada valor o i en el rango de 0 a 5".
 * Esta construcción a menudo se denomina "bucle", porque el programa regresa a la declaración "for".
 * Por supuesto, elegí "5" como ejemplo. Podríamos hacer algo 3 veces con `for i in range(0,3):` o 700 veces con
@@ -62,15 +64,15 @@ first.
 2. The program below has 4 errors. Use Copy/Paste to save it in `repeticion_2.py` in this exact form. Then run it, and correct the problems 
 one by one until it produces reasonable output. Notice the error messages, and what the actual problem was. If you are confused, compare it to 
 one of the working programs above.
-```python
-print "Empezando"
-for i in rango(0,7)
-    print( "Que tal?" )
-   print( "Hola" )
-print("Terminando")
-```
+    ```python
+    print "Empezando"
+    for i in rango(0,7)
+        print( "Que tal?" )
+       print( "Hola" )
+    print("Terminando")
+    ```
 
-3. A. Save the program below into `repetiticio_3.py` and run it. It has exactly one error for you to correct, although 
+3. A. Save the program below into `repeticion_3.py` and run it. It has exactly one error for you to correct, although 
 there are couple of slightly unfamiliar things that are not errors.
     ```python
     for i in range(4,8)
@@ -78,7 +80,7 @@ there are couple of slightly unfamiliar things that are not errors.
         print( i )
     ```
 
-   B. The line `print( i )` is not an error, although it is new for this course. Describe in your own words what `i` 
-   signifies, and what `print( i )` does.
+   B. The line `print( i )` is not an error, although I haven't explained it. Based on the output of the program, describe in a few words
+of your own what `i` signifies, and what the line `print(i)` shows.
 
-   C. Change the program so that it prints value between 2 and 8 instead of between 4 and 7.
+   C. Change the program so that it prints value between 2 and 8 instead of between 4 and 7 as it does in part A.
