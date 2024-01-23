@@ -4,7 +4,7 @@ El programa consta de una línea de código en un archivo llamado "hola_mundo.py
 
 * En tu editor, crea un nuevo archivo.
 * Copie y pegue la siguiente línea en el archivo:
-```imprimir("¡Hola mundo!")```
+```print("Hola mundo")```
 * "Guardar" el archivo, usando "hola_mundo.py" como nombre del archivo.
 * "Ejecuta el programa. El mensaje "¡Hola mundo!" se imprimirá en la parte inferior de la pantalla. ("Print" significa "imprime", en inglés).
 If this happens, congratulations! If this did not happen, or you see an error message or something else, check your code over once. Ask for help if it is still unclear.
