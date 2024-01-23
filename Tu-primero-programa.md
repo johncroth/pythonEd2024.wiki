@@ -21,8 +21,11 @@ Hay un par de cosas importantes que recordar.
     ```
     Ejecute el programa nuevamente y asegúrese de ver el cambio.
 
-2. Cree un nuevo archivo llamado `prim_2.py` que imprima el mensaje "Este programa fue escrito por Juan Rojo", excepto
+2. 
+    A. Cree un nuevo archivo llamado `prim_2.py` que imprima el mensaje "Este programa fue escrito por Juan Rojo", excepto
 con tu nombre en lugar de "Juan Rojo". Guarde el programa y ejecútelo, comprobando que el resultado sea correcto.
+
+    B. Cambie `prim_2.py` para que imprima esa línea 3 veces. (Solo necesita agregar `print` declaraciones. Aprenderemos otras formas más adelante.)
 
 3. Ejecute el programa en prim_1.py nuevamente. (El objetivo de este ejercicio es asegurarse de que está ejecutando el programa que cree que está ejecutando.)
 
