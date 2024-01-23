@@ -59,11 +59,11 @@ first.
 
 # Ejercicios
 
-1. Write a program in `repeticion_1.py` that prints your name 25 times and is only 2 lines long.
+1. Escribe un programa en el archivo `repeticion_1.py` que imprima tu nombre 25 veces y tenga solo 2 líneas.
 
-2. The program below has 4 errors. Use Copy/Paste to save it in `repeticion_2.py` in this exact form. Then run it, and correct the problems 
-one by one until it produces reasonable output. Notice the error messages, and what the actual problem was. If you are confused, compare it to 
-one of the working programs above.
+2. El siguiente programa tiene 4 errores. Utilice Copiar/Pegar para guardarlo en `repeticion_2.py` exactamente en esta forma. 
+Luego ejecútelo y corrija los problemas. uno por uno hasta que produzca un resultado razonable. Observe los mensajes de error 
+y cuál fue el problema real. Si estás confundido, compáralo con uno de los programas de trabajo anteriores.
     ```python
     print "Empezando"
     for i in rango(0,7)
@@ -72,15 +72,15 @@ one of the working programs above.
     print("Terminando")
     ```
 
-3. A. Save the program below into `repeticion_3.py` and run it. It has exactly one error for you to correct, although 
-there are couple of slightly unfamiliar things that are not errors.
+3. A. Guarde el programa a continuación en `repeticion_3.py` y ejecútelo. Tiene exactamente un error para que lo corrijas, aunque
+Hay un par de cosas un poco desconocidas que no son errores.
     ```python
     for i in range(4,8)
         print( "Vez: " )
         print( i )
     ```
 
-   B. The line `print( i )` is not an error, although I haven't explained it. Based on the output of the program, describe in a few words
-of your own what `i` signifies, and what the line `print(i)` shows.
+   B. La línea `print(i)` no es un error, aunque no lo he explicado. Según el resultado del programa, descríbalo en pocas palabras.
+usted mismo lo que significa "i" y lo que muestra la línea "print(i)".
 
-   C. Change the program so that it prints value between 2 and 8 instead of between 4 and 7 as it does in part A.
+   C. Cambie el programa para que imprima valores entre 2 y 8 en lugar de entre 4 y 7 como lo hace en la parte A.
