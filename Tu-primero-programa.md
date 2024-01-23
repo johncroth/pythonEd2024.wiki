@@ -70,7 +70,7 @@ es el proceso básico de escribir un programa. Le aconsejo que ejecute su progra
 después de escribir cada tres líneas. Es un hábito al que hay que acostumbrarse, pero que mantendrá tu trabajo en una base sólida.
 
 # Ejercicios
-1. Guarde una copia de `hola_mundo.py` en `prim_1.py`. En `prim_1.py`, agregue una segunda línea al programa que consta de
+1. Guarde una copia de `hola_mundo.py` en `prim_1.py`. En `prim_1.py`, agregue una linea mas al programa que consta de
     ```python
     print("Benvenidos!")
     ```
