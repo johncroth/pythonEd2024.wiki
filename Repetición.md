@@ -26,7 +26,7 @@ to be run 5 times before proceeding further. The expression `for i in range(0,5)
 
 This construction is often called a "loop," because the execution returns back to `for` statement. 
 
-You might imagine that `range(0,5)` would have 6 values: 0, 1, 2, 3, 4, and 5. But, for better or for worse, that is not so, and `range(0,5) does not include 5. Of course I chose `5` just for convenience; I could do something 3 times with `for i in range(0,3):` or 700 times with 
+You might imagine that `range(0,5)` would have 6 values: 0, 1, 2, 3, 4, and 5. But, for better or for worse, that is not so, and `range(0,5)` does not include 5. Of course I chose `5` just for convenience; we could do something 3 times with `for i in range(0,3):` or 700 times with 
 `for i in range(0,700):` 
 
 Now, try adding a line to the program above, so it looks exactly like this:
