@@ -17,14 +17,10 @@ Hola otra vez
 Hola otra vez
 Basta
 ```
-What is going on here? The magic is in the line `for i in range(0,5):`, which signifies that the line below is 
-to be run 5 times before proceeding further. The expression `for i in range(0,5)` in English reads like `para cada valor i en rango de 0 a 5.`
-
-
-
-This construction is often called a "loop," because the execution returns back to `for` statement. 
-
-You might imagine that `range(0,5)` would have 6 values: 0, 1, 2, 3, 4, and 5. But, for better or for worse, that is not so, and `range(0,5)` does not include 5. Of course I chose `5` just for convenience; we could do something 3 times with `for i in range(0,3):` or 700 times with 
+What is going on here? The line `for i in range(0,5):` says to run the line below it 5 times before proceeding with the rest of the program. 
+* You can read the expression `for i in range(0,5)` as "for each value or i en the range from 0 to 5."
+* This construction is often called a "loop," because the program returns back to `for` statement. 
+* Of course I chose `5` for an example. We could do something 3 times with `for i in range(0,3):` or 700 times with 
 `for i in range(0,700):` 
 
 Now, try adding a line to the program above, so it looks exactly like this:
@@ -54,7 +50,7 @@ The key here is the level of indentation. Because the two lines below the `for i
 Python includes both in each iteration of the loop. On the other hand, because the line `print("basta")` is not indented, it marks the 
 end of the "loop," that is to say, the part the program which is meant to be repeated.
 
-
+We could add more lines inside the loop. They are inside the loop if they are in the indented block of code below the `for` line.
 
 ### The counting variable
 
@@ -74,5 +70,6 @@ TODO:
 * Before or after turtle graphics?
 *
 * Exercise: Print your name 7 times, in a way ultimately involving a code block of 3 lines
-* Exercise: Explore indendation options and errors.
+* Exercise: Explore indentation options and other errors like omitting the colon, parentheses, etc..
 * Exercise: explore iterator and different start/end for range. Catch is that we don't really print variables yet.
+
