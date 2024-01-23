@@ -28,7 +28,7 @@ print "algo mas"
 print
 print( adios )
 ```
-And run the program. You'll see
+Y ejecuta el programa. Verás:
 ```
   File "c:\users\johnc\mu_code\hola_mundo.py", line 2
     print "algo mas"
