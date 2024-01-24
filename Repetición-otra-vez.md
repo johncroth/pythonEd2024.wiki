@@ -2,9 +2,9 @@ There are a couple of more things to discuss with the `for i in range(0,5):` con
 
 ## The loop variable
 
-What is the role of the `i` in `for i in range(0,5):`? You already explored this a little in the exercises. We call `i` the *loop variable.* The first time the program enters the loop, the computer stores first value in the `range` (that is, `0`) in...a place. Where? I don't know exactly, but `i` refers to the value stored in that place. The next time around the loop, Python puts the second value in the `range` (which is `1`) in the same place, so now `i` refers to that value. (To talk about this, we say things like "The value of `i` is (or is set to) 1".) And so on for the other loops through the loop.
+The `i` in `for i in range(0,5):` is called the *loop variable.* You already explored this a little in the exercises. It is a place where the Python stores the current value in the `range` for the loop. The first time the program enters the loop, the computer stores first value in the `range(0,5)` (that is, `0`) in...a place. A place called `i`. The next time around the loop, Python puts the second value in the `range` (which is `1`) in the same place, so now `i` refers to that value. (To talk about this, we say things like "The value of `i` is (or is set to) 1".) And so on for the other loops through the loop.
 
-This is only our first meeting with *variables* and we will use them in a different ways soon. The `print` function can show us the values of print use of variable, as well as the quoted messages we used earlier. Save the following program in `otra_vez_a.py` and run it and look at the output:
+This is only our first meeting with *variables* and soon we will be using them in other ways. The `print` function can show us the values of a variable, as well as the quoted messages we used earlier. Save the following program in `otra_vez_a.py` and run it and look at the output:
 
 ```python
 for i in range(0,5):
@@ -12,7 +12,7 @@ for i in range(0,5):
     print( i ) 
 ```
 
-In fact, the `print` function can take both messages and variables at the same time, like this:
+In fact, the `print` function can take both messages and variables and combine them on the same line, like this:
 ```python
 for i in range(0,5):
     print( "Vez numero", i, "en proceso" )
@@ -39,8 +39,8 @@ And even
 for numero_de_iteracion in range(0,5):
     print( "Vez numero", numero_de_iteracion, "en proceso" )
 ```
-But pay close attention: I choose the "loop variable" a name in the `for ... in` construct, and then that is the name that I must use inside
-it. It is very normal to use `i` or `j` or `k` as the name of the loop variable, but it is your choice. But then you must stick with your choice. 
+But pay close attention: I give the "loop variable" a name in the `for ... in` construct, and then that is the name that I must use inside
+the loop. It is very normal to use `i` or `j` or `k` as the name of the loop variable, but really you can choose any letter or combination of letters (but not spaces). It is up to you. But then you must stick with your choice. 
 
 ## Different ranges
 
@@ -78,3 +78,26 @@ program below to `otra_vez_3.py` and run it.
 must replace `j` with `i` in  two places. Does the program run? Does it produce the same number of messages of each type? Is the output the same?
 
     C. Why does almost every professional think it is bad to use the same loop variable in both loops, as in part B?
+
+4. Save and run the following program in `otra_vez_4.py`
+    ```python
+    for num in range(6, 11):
+        print( "Ahora la variable de bucle es", num )
+    ```
+    Now run it with the following ranges, read the output, and interpret what you see
+
+    A. `range(113, 119)`
+
+    B. `range(1000001, 1000005)`
+
+    C. `range(15, 5)`
+
+    D. `range(0, 13, 3)`
+
+    E. `range(20, 26, 2)`
+
+    F. `range(15, 5, -1)`
+
+    G. `range(5, 15, -1)`
+
+
