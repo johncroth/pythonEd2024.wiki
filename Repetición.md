@@ -53,9 +53,10 @@ Python incluye ambos en cada iteración del ciclo. Por otro lado, debido a que l
 final del "bucle", es decir, la parte del programa que debe repetirse.
 
 Podríamos agregar más líneas dentro del bucle. Están dentro del bucle si están en el bloque de código sangrado debajo de la línea "for".
+Decimos que la sangría define un *bloque de código.*
 
-I will explain a little more about this program in the next lesson or two, but it is time to do a couple basic exercises
-first.
+Explicaré un poco más sobre este programa en la próxima lección, pero es hora de hacer un par de ejercicios básicos.
+primero.
 
 # Ejercicios
 
