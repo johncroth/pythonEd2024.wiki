@@ -2,7 +2,7 @@ There are a couple of more things to discuss with the `for i in range(0,5):` con
 
 ## The loop variable
 
-The `i` in `for i in range(0,5):` is called the *loop variable.* You already explored this a little in the exercises. It is a place where the Python stores the current value in the `range` for the loop. The first time the program enters the loop, the computer stores first value in the `range(0,5)` (that is, `0`) in...a place. A place called `i`. The next time around the loop, Python puts the second value in the `range` (which is `1`) in the same place, so now `i` refers to that value. (To talk about this, we say things like "The value of `i` is (or is set to) 1".) And so on for the other loops through the loop.
+The `i` in `for i in range(0,5):` is called the *loop variable.* You already explored this a little in the exercises. Python stores the current value in the `range` in this *variable.* The first time the program enters the loop, the computer stores first value in the `range(0,5)` (which is `0`) in...a place in the computer's memory: the name `i` refers to that place. The next time around the loop, Python puts the second value in the `range` (which is `1`) in the same place, so now `i` refers to that value. (To talk about this, we say things like "The value of `i` is (or is set to) 1".) And so on for the other passes through the loop.
 
 This is only our first meeting with *variables* and soon we will be using them in other ways. The `print` function can show us the values of a variable, as well as the quoted messages we used earlier. Save the following program in `otra_vez_a.py` and run it and look at the output:
 
@@ -12,12 +12,13 @@ for i in range(0,5):
     print( i ) 
 ```
 
-In fact, the `print` function can take both messages and variables and combine them on the same line, like this:
+In fact, the `print` function can take both messages and variables and combine them on the same line, as long as we separate them
+with commas, like this:
 ```python
 for i in range(0,5):
     print( "Vez numero", i, "en proceso" )
 ```
-Change `otra_vez_a.py` to this form, and run it again, correcting any errors. You'll see:
+Now, change `otra_vez_a.py` to this form, and run it again, correcting any errors. You'll see:
 ```
 Vez numero 0 en processo
 Vez numero 1 en processo
@@ -28,8 +29,7 @@ Vez numero 4 en processo
 
 ## Variable names are your choice
 
-You might be surprised, or maybe not, that there is nothing special about the letter `i` there. You can try the following and see it works
-exactly the same:
+Why the letter `i` and not some other letter? Well, there is nothing special about the letter `i` except it is the one I chose. The following is works exactly the same?
  ```python
 for j in range(0,5):
     print( "Vez numero", j, "en proceso" )
@@ -39,8 +39,8 @@ And even
 for numero_de_iteracion in range(0,5):
     print( "Vez numero", numero_de_iteracion, "en proceso" )
 ```
-But pay close attention: I give the "loop variable" a name in the `for ... in` construct, and then that is the name that I must use inside
-the loop. It is very normal to use `i` or `j` or `k` as the name of the loop variable, but really you can choose any letter or combination of letters (but not spaces). It is up to you. But then you must stick with your choice. 
+I give the "loop variable" a name in the `for ... in` construct, and then that is the name that I must use inside
+the loop. It is very normal to use `i` or `j` or `k` as the name of the loop variable, but one can choose any letter or combination of letters and the underscore (`_`), but not other punctuation or spaces. It is up to you...but then you must stick with your choice. 
 
 ## Different ranges
 
@@ -84,7 +84,7 @@ must replace `j` with `i` in  two places. Does the program run? Does it produce 
     for num in range(6, 11):
         print( "Ahora la variable de bucle es", num )
     ```
-    Now run it with the following ranges, read the output, and interpret what you see
+    Now run it, replacing the range with the following ranges one by one. Each time, read the output, and interpret what you see.
 
     A. `range(113, 119)`
 
