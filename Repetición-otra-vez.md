@@ -2,7 +2,7 @@ There are a couple of more things to discuss with the `for i in range(0,5):` con
 
 ## The loop variable
 
-The `i` in `for i in range(0,5):` is called the *loop variable.* You already explored this a little in the exercises. Python stores the current value in the `range` in this *variable.* The first time the program enters the loop, the computer stores first value in the `range(0,5)` (which is `0`) in...a place in the computer's memory: the name `i` refers to that place. The next time around the loop, Python puts the second value in the `range` (which is `1`) in the same place, so now `i` refers to that value. (To talk about this, we say things like "The value of `i` is (or is set to) 1".) And so on for the other passes through the loop.
+The `i` in `for i in range(0,5):` is called the *loop variable.* You already explored this a little in the exercises. Python stores the current value in the `range` in this *variable.* The first time the program enters the loop, the computer stores first value in the `range(0,5)` (which is `0`) in a particular place in the computer's "memory:" the name `i` refers to that place. The next time around the loop, Python puts the second value in the `range` (which is `1`) in the same place, so the place that `i` points now contains that value. (A little more informally, we say tings like "We set the value of `i` is (or is set to) 1".) And so on for the other passes through the loop.
 
 This is only our first meeting with *variables* and soon we will be using them in other ways. The `print` function can show us the values of a variable, as well as the quoted messages we used earlier. Save the following program in `otra_vez_a.py` and run it and look at the output:
 
@@ -12,13 +12,12 @@ for i in range(0,5):
     print( i ) 
 ```
 
-In fact, the `print` function can take both messages and variables and combine them on the same line, as long as we separate them
-with commas, like this:
+We can neaten this up a little bit. The `print` function can take both messages and variables and combine them on the same line, as long as we separate the parts with commas, like this:
 ```python
 for i in range(0,5):
     print( "Vez numero", i, "en proceso" )
 ```
-Now, change `otra_vez_a.py` to this form, and run it again, correcting any errors. You'll see:
+Change `otra_vez_a.py` to this form (paying close attention to the punctuation) and run it again, correcting any errors. You'll see:
 ```
 Vez numero 0 en processo
 Vez numero 1 en processo
@@ -29,18 +28,18 @@ Vez numero 4 en processo
 
 ## Variable names are your choice
 
-Why the letter `i` and not some other letter? Well, there is nothing special about the letter `i` except it is the one I chose. The following is works exactly the same?
+Why the letter `i` in `for i in range(0,5):` and not some other letter? Well, there is nothing special about the letter `i` except it is the one I chose. The following is works exactly the same:
  ```python
 for j in range(0,5):
     print( "Vez numero", j, "en proceso" )
 ```
-And even
+And also equivalently:
 ```python
 for numero_de_iteracion in range(0,5):
     print( "Vez numero", numero_de_iteracion, "en proceso" )
 ```
-I give the "loop variable" a name in the `for ... in` construct, and then that is the name that I must use inside
-the loop. It is very normal to use `i` or `j` or `k` as the name of the loop variable, but one can choose any letter or combination of letters and the underscore (`_`), but not other punctuation or spaces. It is up to you...but then you must stick with your choice. 
+We give the "loop variable" its name in the `for ... in` construct, and then that is the name that we must use inside
+the loop. It is very normal to use `i` or `j` or `k` as the name of the loop variable, but one can choose any letter or combination of letters (including the underscore `_`), but not other punctuation or spaces. The name is up to you...but then you must stick with your choice. 
 
 ## Different ranges
 
@@ -53,7 +52,7 @@ Exercises:
 1. Save the program below as `otra_vez_1.py` exactly as above. Run the program. Correct the 4 errors one by one, re-running the program after each correction.
 ```python
 for num_concursante in range(1,4):
-    print( "Hola concursante numero", i )
+    print( "Hola concursante numero", num_concursante )
         print( "Como se llama?" )
  
  print( "Bienvenidos a todos nuestros concursantes" )
@@ -63,8 +62,7 @@ for num_concursante in range(1,4):
 
     B. Change the message from "Hola concursante numero X" to "Hola jugador X el execelente" where X is the value of the loop variable.
 
-3. Nested loops. One example where the name of the loop variable becomes important is when a loop is inside of another loop. Save the
-program below to `otra_vez_3.py` and run it.
+3. Nested loops. Usually we can choose the name of the loop variable freely, but when we have one loop inside of another, we should use different names, Save the program below to `otra_vez_3.py` and run it. (Notice our code block here includes another loop with its own code block. Not a problem; we call these the outer and inner loops in this case.)
     ```python
     for i in range( 10, 15 ):
        print( "El valor exterior es", i )
@@ -72,12 +70,11 @@ program below to `otra_vez_3.py` and run it.
            print( "El valor exterior es", i, "y el interior es", j)
     ```
 
-    A. How many lines does this program print out in total? How many lines of each type?
+    A. This program prints out two types of lines, one shorter than the other. How many lines of each type does the program print?
 
-    B. What happens if you change the name of the variable in the inner loop from `j` to `i`, in conflict with the outer loop? Remember, you 
-must replace `j` with `i` in  two places. Does the program run? Does it produce the same number of messages of each type? Is the output the same?
+    B. What happens if you change the name of the loop variable in the inner loop from `j` to `i`, in conflict with the outer loop? (Remember, you  must replace `j` with `i` in two places.) Does the program run? Does it produce the same number of messages of each type? Is the output the same?
 
-    C. Why does almost every professional think it is bad to use the same loop variable in both loops, as in part B?
+    C. Describe the disadvantage to using `i` in both loops?
 
 4. Save and run the following program in `otra_vez_4.py`
     ```python
