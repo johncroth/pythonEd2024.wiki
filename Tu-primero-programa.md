@@ -17,19 +17,18 @@ Hay un par de cosas importantes que recordar.
 * El nombre de un archivo Python debe comenzar con una letra minúscula y luego contener solo letras minúsculas, números y el símbolo de guión bajo `_`. Nada más.
 * En este curso, te pedimos que utilices ciertos nombres de archivos en los ejemplos de los ejercicios. Por favor, hazlo para que podamos evaluar tu trabajo de forma rápida y correcta.
 
-# Twice as complicated
+# El doble de complicado
 
-Type in another line to `hola_mundo.py` below the previous one.
+Escriba otra línea en`hola_mundo.py` debaja de la primera:
 ```python
 print("adios")
 ```
-And run the program again. Now two lines will be printed to the console.
+Y ejecute el programa nuevamente. Ahora se imprimirán dos líneas en la consola.
 ```
 Hola mundo
 adios
 ```
-So, not surprisingly, you can see Python interprets the file from top to bottom. This is true enough for now, although the reality is a bit
-more complicated. 
+Entonces, puede ver que Python interpreta el archivo de arriba a abajo. Esto es bastante cierto por ahora, aunque la realidad es un poco más complicado.
 
 # Errores
 
