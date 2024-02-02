@@ -1,23 +1,22 @@
-There are a couple of more things to discuss with the `for i in range(0,5):` construct.
+Hay unas cosas más que discutir con la línea "para i en rango (0,5):".
 
-## The loop variable
+## La variable de bucle
 
-The `i` in `for i in range(0,5):` is called the *loop variable.* You already explored this a little in the exercises. Python stores the current value in the `range` in this *variable.* The first time the program enters the loop, the computer stores first value in the `range(0,5)` (which is `0`) in a particular place in the computer's "memory:" the name `i` refers to that place. The next time around the loop, Python puts the second value in the `range` (which is `1`) in the same place, so the place that `i` points now contains that value. (A little more informally, we say tings like "We set the value of `i` is (or is set to) 1".) And so on for the other passes through the loop.
+La `i` en `for i in range(0,5):` se llama *variable de bucle.* Ya exploraste esto un poco en los ejercicios. Python almacena el valor actual en el `rango` en esta *variable.* La primera vez que el programa ingresa al ciclo, la computadora almacena el primer valor en el `rango(0,5)` (que es `0`) en un lugar en la "memoria" de la computadora: el nombre `i` se refiere a ese lugar. La próxima vez que realiza el ciclo, Python coloca el segundo valor en el "rango" (que es "1") en el mismo lugar, por lo que el lugar al que apunta "i" ahora contiene ese valor. (Un poco más informalmente, decimos cosas como "Establecemos el valor de `i` en 1".) Y así sucesivamente para los otros pasos a través del bucle.
 
-This is only our first meeting with a *variable* and soon we will be using them in other ways. The `print` function can show us the values of a variable, as well as the quoted messages we used earlier. Save the following program in `otra_vez_a.py` and run it and look at the output:
+Este es sólo nuestro primer encuentro con una *variable* y pronto las usaremos de otras maneras. La función `imprimir` puede mostrarnos los valores de una variable, así como los mensajes entrecomillados que usamos anteriormente. Guarde el siguiente programa en `otra_vez_a.py`, ejecútelo y observe el resultado:
 
 ```python
 for i in range(0,5):
     print( "Vez numero: " )
     print( i ) 
 ```
-
-We can neaten this up a little bit. The `print` function can take both messages and variables and combine them on the same line, as long as we separate the parts with commas, like this:
+Podemos arreglar esto un poco. La función `print` puede tomar tanto mensajes como variables y combinarlos en la misma línea, siempre y cuando separemos las partes con comas, así:
 ```python
 for i in range(0,5):
     print( "Vez numero", i, "en proceso" )
 ```
-Change `otra_vez_a.py` to this form (paying close attention to the punctuation) and run it again, correcting any errors. You'll see:
+Cambie `otra_vez_a.py` a este formulario (prestando mucha atención a la puntuación) y ejecútelo nuevamente, corrigiendo cualquier error. Verás:
 ```
 Vez numero 0 en processo
 Vez numero 1 en processo
@@ -26,30 +25,30 @@ Vez numero 3 en processo
 Vez numero 4 en processo
 ```
 
-## Variable names are your choice
+## Los nombres de las variables son tu elección.
 
-Why the letter `i` in `for i in range(0,5):` and not some other letter? Well, there is nothing special about the letter `i` except it is the one I chose. The following is works exactly the same:
+¿Por qué la letra `i` en `for i in range(0,5):` y no alguna otra letra? Bueno, no hay nada especial en la letra "i" excepto que es la que yo elegí. Lo siguiente funciona exactamente igual:
  ```python
 for j in range(0,5):
     print( "Vez numero", j, "en proceso" )
 ```
-And also equivalently:
+Y también lo mismo:
 ```python
 for numero_de_iteracion in range(0,5):
     print( "Vez numero", numero_de_iteracion, "en proceso" )
 ```
-We give the "loop variable" its name in the `for ... in` construct, and then that is the name that we must use inside
-the loop. It is very normal to use `i` or `j` or `k` as the name of the loop variable, but one can choose any letter or combination of letters (including the underscore `_`), but not other punctuation or spaces. The name is up to you...but then you must stick with your choice. 
+Le damos a la "variable de bucle" su nombre en la construcción `for... in`, y luego ese es el nombre que debemos usar dentro
+el lazo. Es muy normal usar `i` o `j` o `k` como nombre de la variable del bucle, pero se puede elegir cualquier letra o combinación de letras (incluido el guión bajo `_`), pero no otros signos de puntuación ni espacios. . El nombre depende de ti... pero luego debes ceñirte a tu elección.
 
-## Different ranges
+## Diferentes gamas
 
-As you have seen in an earlier exercise the `range` can be between any two integers, and the loop variable will take on the 
-respective values. The values start with the first value given to `range`, and continue to, but not including, the last 
-value.
+Como ha visto en un ejercicio anterior, el "rango" puede estar entre dos números enteros cualesquiera, y la variable del bucle asumirá el
+valores respectivos. Los valores comienzan con el primer valor dado a "rango" y continúan hasta el último, pero sin incluirlo.
+valor.
 
-Exercises:
+# Ejercicios:
 
-1. Save the program below as `otra_vez_1.py` exactly as above. Run the program. Correct the 4 errors one by one, re-running the program after each correction.
+1. Guarde el programa a continuación como `otra_vez_1.py` exactamente como se muestra arriba. Ejecuta el programa. Corrija los 4 errores uno por uno, volviendo a ejecutar el programa después de cada corrección.
 ```python
 for num_concursante in range(1,4):
     print( "Hola concursante numero", num_concursante )
@@ -58,12 +57,12 @@ for num_concursante in range(1,4):
  print( "Bienvenidos a todos nuestros concursantes" )
 ```
 
-2.  A. Copy the completed program above as `otra_vez_2.py` and change the name of the loop variable to `persona`. Make sure the program runs just as before!
+2. A. Copie el programa completo anterior como `otra_vez_2.py` y cambie el nombre de la variable del bucle a `persona`. ¡Asegúrese de que el programa se ejecute como antes!
 
-    B. Change the message from "Hola concursante numero X" to "Jugador X el execelente." (Of course, I use `X` to stand for the number
-of the player.
+     B. Cambiar el mensaje de "Hola concursante numero X" a "Jugador X el execelente". (Por supuesto, uso "X" para representar el número
+del jugador.
 
-3. Nested loops. Usually we can choose the name of the loop variable freely, but when we have one loop inside of another, we should use different names, Save the program below to `otra_vez_3.py` and run it. (Notice our code block here includes another loop with its own code block. Not a problem; we call these the outer and inner loops in this case.)
+3. Un bucle dentro de otro bucle. Por lo general, podemos elegir libremente el nombre de la variable del bucle, pero cuando tenemos un bucle dentro de otro, debemos usar nombres diferentes. Guarde el programa a continuación en `otra_vez_3.py` y ejecútelo. (Observe que nuestro bloque de código aquí incluye otro bucle con su propio bloque de código. No hay problema; en este caso los llamamos bucles externo e interno).
     ```python
     for i in range( 10, 15 ):
        print( "El valor exterior es", i )
@@ -71,18 +70,18 @@ of the player.
            print( "El valor exterior es", i, "y el interior es", j)
     ```
 
-    A. This program prints out two types of lines, one shorter than the other. How many lines of each type does the program print?
+    A. Este programa imprime dos tipos de líneas, una más corta que la otra. ¿Cuántas líneas de cada tipo imprime el programa?
 
-    B. What happens if you change the name of the loop variable in the inner loop from `j` to `i`, in conflict with the outer loop? (Remember, you  must replace `j` with `i` in two places.) Does the program run? Does it produce the same number of messages of each type? Is the output the same?
+    B. ¿Qué sucede si cambia el nombre de la variable del bucle en el bucle interno de `j` a `i`, en conflicto con el bucle externo? (Recuerde, debe reemplazar `j` con `i` en dos lugares). ¿Se ejecuta el programa? ¿Produce la misma cantidad de mensajes de cada tipo? ¿La salida es la misma?
 
-    C. Describe the disadvantage to using `i` in both loops?
+    C. Describa la desventaja de usar `i` en ambos bucles.
 
-4. Save and run the following program in `otra_vez_4.py`
+4. Guarde y ejecute el siguiente programa en `otra_vez_4.py`
     ```python
     for num in range(6, 11):
         print( "Ahora la variable de bucle es", num )
     ```
-    Now run it, replacing the range with the following ranges one by one. Each time, read the output, and interpret what you see.
+    Ahora ejecútelo, reemplazando el rango con los siguientes rangos uno por uno. Cada vez, lea el resultado e interprete lo que ve.
 
     A. `range(113, 119)`
 
