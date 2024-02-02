@@ -1,4 +1,4 @@
-Hay unas cosas más que discutir con la línea "para i en rango (0,5):".
+Hay unas cosas más que discutir con la línea `for i in range(0,5):`.
 
 ## La variable del bucle
 
@@ -25,7 +25,7 @@ Vez numero 3 en processo
 Vez numero 4 en processo
 ```
 
-## Los nombres de las variables son tu elección.
+## El nombre de la variable son tu elección.
 
 ¿Por qué la letra `i` en `for i in range(0,5):` y no alguna otra letra? Bueno, no hay nada especial en la letra "i" excepto que es la que yo elegí. Lo siguiente funciona exactamente igual:
  ```python
