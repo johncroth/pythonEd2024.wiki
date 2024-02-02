@@ -1,8 +1,8 @@
 Hay unas cosas más que discutir con la línea "para i en rango (0,5):".
 
-## La variable de bucle
+## La variable del bucle
 
-La `i` en `for i in range(0,5):` se llama *variable de bucle.* Ya exploraste esto un poco en los ejercicios. Python almacena el valor actual en el `rango` en esta *variable.* La primera vez que el programa ingresa al ciclo, la computadora almacena el primer valor en el `rango(0,5)` (que es `0`) en un lugar en la "memoria" de la computadora: el nombre `i` se refiere a ese lugar. La próxima vez que realiza el ciclo, Python coloca el segundo valor en el "rango" (que es "1") en el mismo lugar, por lo que el lugar al que apunta "i" ahora contiene ese valor. (Un poco más informalmente, decimos cosas como "Establecemos el valor de `i` en 1".) Y así sucesivamente para los otros pasos a través del bucle.
+La `i` en `for i in range(0,5):` se llama *variable del bucle.* Ya exploraste esto un poco en los ejercicios. Python almacena el valor actual en el `rango` en esta *variable.* La primera vez que el programa ingresa al ciclo, la computadora almacena el primer valor en el `rango(0,5)` (que es `0`) en un lugar en la "memoria" de la computadora: el nombre `i` se refiere a ese lugar. La próxima vez que realiza el ciclo, Python coloca el segundo valor en el "rango" (que es "1") en el mismo lugar, por lo que el lugar al que apunta "i" ahora contiene ese valor. (Un poco más informalmente, decimos cosas como "Establecemos el valor de `i` en 1".) Y así sucesivamente para los otros pasos a través del bucle.
 
 Este es sólo nuestro primer encuentro con una *variable* y pronto las usaremos de otras maneras. La función `imprimir` puede mostrarnos los valores de una variable, así como los mensajes entrecomillados que usamos anteriormente. Guarde el siguiente programa en `otra_vez_a.py`, ejecútelo y observe el resultado:
 
@@ -37,7 +37,7 @@ Y también lo mismo:
 for numero_de_iteracion in range(0,5):
     print( "Vez numero", numero_de_iteracion, "en proceso" )
 ```
-Le damos a la "variable de bucle" su nombre en la construcción `for... in`, y luego ese es el nombre que debemos usar dentro
+Le damos a la "variable del bucle" su nombre en la construcción `for... in`, y luego ese es el nombre que debemos usar dentro
 el lazo. Es muy normal usar `i` o `j` o `k` como nombre de la variable del bucle, pero se puede elegir cualquier letra o combinación de letras (incluido el guión bajo `_`), pero no otros signos de puntuación ni espacios. . El nombre depende de ti... pero luego debes ceñirte a tu elección.
 
 ## Diferentes gamas
@@ -79,7 +79,7 @@ del jugador.
 4. Guarde y ejecute el siguiente programa en `otra_vez_4.py`
     ```python
     for num in range(6, 11):
-        print( "Ahora la variable de bucle es", num )
+        print( "Ahora la variable del bucle es", num )
     ```
     Ahora ejecútelo, reemplazando el rango con los siguientes rangos uno por uno. Cada vez, lea el resultado e interprete lo que ve.
 
