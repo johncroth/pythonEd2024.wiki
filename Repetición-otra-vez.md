@@ -40,7 +40,7 @@ for numero_de_iteracion in range(0,5):
 Le damos a la "variable del bucle" su nombre en la construcción `for... in`, y luego ese es el nombre que debemos usar dentro
 el lazo. Es muy normal usar `i` o `j` o `k` como nombre de la variable del bucle, pero se puede elegir cualquier letra o combinación de letras (incluido el guión bajo `_`), pero no otros signos de puntuación ni espacios. . El nombre depende de ti... pero luego debes ceñirte a tu elección.
 
-## Diferentes gamas
+## Rangos diferentes
 
 Como ha visto en un ejercicio anterior, el "rango" puede estar entre dos números enteros cualesquiera, y la variable del bucle asumirá el
 valores respectivos. Los valores comienzan con el primer valor dado a "rango" y continúan hasta el último, pero sin incluirlo.
