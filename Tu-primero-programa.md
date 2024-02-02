@@ -21,7 +21,7 @@ Hay un par de cosas importantes que recordar.
 
 Type in another line to `hola_mundo.py` below the previous one.
 ```python
-print( "adios" )
+print("adios")
 ```
 And run the program again. Now two lines will be printed to the console.
 ```
@@ -41,7 +41,7 @@ print("Hola mundo")
 print("adios")
 print "algo mas"
 print
-print( chau )
+print(chau)
 ```
 Y ejecuta el programa. Verás:
 ```
@@ -58,14 +58,14 @@ En segundo lugar, puedes adivinar que "paréntesis" se refiere a "paréntesis". 
 Aquí, el problema es que cuando se usa "imprimir", el mensaje a imprimir debe estar entre paréntesis. Python, como casi todas las computadoras.
 idiomas, necesita que usemos la puntuación con mucha precisión, tenemos que aprender y seguir sus reglas.
 
-Ahora, corrija la línea para que diga `print( "algo mas")` y ejecute el programa nuevamente. Esta vez vemos:
+Ahora, corrija la línea para que diga `print("algo mas")` y ejecute el programa nuevamente. Esta vez vemos:
 ```
 Hola mundo
 adios
 algo mas
 Traceback (most recent call last):
   File "c:\users\johnc\mu_code\hola_mundo.py", line 5, in <module>
-    print( chau )
+    print(chau)
 NameError: name 'chau' is not defined
 ```
 Parece que se imprimieron los dos primeros mensajes, pero luego hubo un problema en la línea 4. El mensaje dice, en inglés, que el nombre `chau` no estaba definido. ¿Qué significa eso? El problema real es un poco más difícil de ver aquí, pero es que no pusimos nuestro mensaje "chau" entre comillas. Como resultado, Python intentó interpretarlo de una manera diferente: como un nombre para otra cosa, que veremos
