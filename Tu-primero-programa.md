@@ -17,20 +17,35 @@ Hay un par de cosas importantes que recordar.
 * El nombre de un archivo Python debe comenzar con una letra minúscula y luego contener solo letras minúsculas, números y el símbolo de guión bajo `_`. Nada más.
 * En este curso, te pedimos que utilices ciertos nombres de archivos en los ejemplos de los ejercicios. Por favor, hazlo para que podamos evaluar tu trabajo de forma rápida y correcta.
 
+# Twice as complicated
+
+Type in another line to `hola_mundo.py` below the previous one.
+```python
+print( "adios" )
+```
+And run the program again. Now two lines will be printed to the console.
+```
+Hola mundo
+adios
+```
+So, not surprisingly, you can see Python interprets the file from top to bottom. This is true enough for now, although the reality is a bit
+more complicated. 
+
 # Errores
 
 Cometerás un montón de errores al escribir programas. Incluso los programadores profesionales envían código para que su equipo lo revise con un promedio de un error por cada 10 líneas de código. Así que no te preocupes por cometer errores, no cuestan nada. Pero asegúrese de encontrarlos y corregirlos lo más rápido posible. Python te ayudará con esto.
 
 Agregue las siguientes 3 líneas a su programa `hola_mundo.py` en funcionamiento, para que `hola_mundo.py` se vea así:
 ```
-print( "Hola mundo")
+print("Hola mundo")
+print("adios")
 print "algo mas"
 print
-print( adios )
+print( chau )
 ```
 Y ejecuta el programa. Verás:
 ```
-  File "c:\users\johnc\mu_code\hola_mundo.py", line 2
+  File "c:\users\johnc\mu_code\hola_mundo.py", line 3
     print "algo mas"
           ^
 SyntaxError: Missing parentheses in call to 'print'. Did you mean print("algo mas")?
@@ -46,20 +61,22 @@ idiomas, necesita que usemos la puntuación con mucha precisión, tenemos que ap
 Ahora, corrija la línea para que diga `print( "algo mas")` y ejecute el programa nuevamente. Esta vez vemos:
 ```
 Hola mundo
+adios
 algo mas
 Traceback (most recent call last):
-  File "c:\users\johnc\mu_code\hola_mundo.py", line 4, in <module>
-    print( adios )
-NameError: name 'adios' is not defined
+  File "c:\users\johnc\mu_code\hola_mundo.py", line 5, in <module>
+    print( chau )
+NameError: name 'chau' is not defined
 ```
-Parece que se imprimieron los dos primeros mensajes, pero luego hubo un problema en la línea 4. El mensaje dice, en inglés, que el nombre `adios` no estaba definido. ¿Qué significa eso? El problema real es un poco más difícil de ver aquí, pero es que no pusimos nuestro mensaje "adiós" entre comillas. Como resultado, Python intentó interpretarlo de una manera diferente: como un nombre para otra cosa, que veremos
+Parece que se imprimieron los dos primeros mensajes, pero luego hubo un problema en la línea 4. El mensaje dice, en inglés, que el nombre `chau` no estaba definido. ¿Qué significa eso? El problema real es un poco más difícil de ver aquí, pero es que no pusimos nuestro mensaje "chau" entre comillas. Como resultado, Python intentó interpretarlo de una manera diferente: como un nombre para otra cosa, que veremos
 entender pronto... y fracasó.
 
 La corrección es sencilla: poner entre comillas el mensaje. Ejecútelo nuevamente y debería obtener el siguiente resultado:
 ```
-hola
-algo mas
+Hola mundo
 adios
+algo mas
+chau
 ```
 ¡Perfecto! Excepto... ¿qué hace la tercera línea ("imprimir" por sí sola)? Parece que no se ejecutó o no hizo nada y Python no se quejó. Bueno, Python nunca encontrará todos tus problemas, y nada más tampoco lo hará. Este es un código realmente "correcto" en lo que respecta a Python.
 preocupados, tal vez no sea lo que pretendíamos. Lo que quería es imprimir una línea en blanco entre "algo más" y "adios". Cambie la línea de `print` a `print()` y ejecútela nuevamente y verá la línea en blanco.
@@ -80,7 +97,7 @@ después de escribir cada tres líneas. Es un hábito al que hay que acostumbrar
     A. Cree un nuevo archivo llamado `prim_2.py` que imprima el mensaje "Este programa fue escrito por Juan Rojo", excepto
 con tu nombre en lugar de "Juan Rojo". Guarde el programa y ejecútelo, comprobando que el resultado sea correcto.
 
-    B. Agregue líneas adicionales con declaraciones `print` a `prim_2.py` para que imprima esa línea 4 veces.
+    B. Agregue líneas adicionales con declaraciones `print` a `prim_2.py` para que imprima esta misma línea 4 veces.
 
 3. Ejecute el programa en `prim_1.py` nuevamente. (El objetivo de este ejercicio es asegurarse de que está ejecutando el programa que cree que está ejecutando.) Y despues, ejecute `prim_2.py` una vez mas.
 
