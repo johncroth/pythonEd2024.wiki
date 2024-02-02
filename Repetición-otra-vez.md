@@ -79,7 +79,7 @@ del jugador.
 4. Guarde y ejecute el siguiente programa en `otra_vez_4.py`
     ```python
     for num in range(6, 11):
-        print( "Ahora la variable del bucle es", num )
+        print( "Ahora el valor de la variable del bucle es", num )
     ```
     Ahora ejecútelo, reemplazando el rango con los siguientes rangos uno por uno. Cada vez, lea el resultado e interprete lo que ve.
 
