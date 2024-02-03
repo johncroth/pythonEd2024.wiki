@@ -98,5 +98,8 @@ con tu nombre en lugar de "Juan Rojo". Guarde el programa y ejecútelo, comproba
 
     B. Agregue líneas adicionales con declaraciones `print` a `prim_2.py` para que imprima esta misma línea 4 veces.
 
+    C. Cambie el programa para imprimir la línea "Juan Rojo escribio este programa" 4 veces, pero con tu nombre en lugar
+de "Juan Rojo."
+
 3. Ejecute el programa en `prim_1.py` nuevamente. (El objetivo de este ejercicio es asegurarse de que está ejecutando el programa que cree que está ejecutando.) Y despues, ejecute `prim_2.py` una vez mas.
 
