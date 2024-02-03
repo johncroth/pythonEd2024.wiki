@@ -50,11 +50,11 @@ Y ejecuta el programa. Verás:
 SyntaxError: Missing parentheses in call to 'print'. Did you mean print("algo mas")?
 ```
 Lamentablemente, el mensaje que describe el error está en inglés y no hay posibilidad de verlo en español, aunque
-Tal vez pueda utilizar un traductor. Aun así, puedes obtener muy buenos consejos del mensaje.
-Primero, el problema estaba en la línea 2 del archivo `hola_mundo.py`, y en o cerca del punto indicado por la flecha `^`.
+tal vez pueda utilizar un traductor. Aun así, puedes obtener muy buenos consejos del mensaje.
+Primero, el problema estaba en la línea 3 del archivo `hola_mundo.py`, y en o cerca del punto indicado por la flecha `^`.
 En segundo lugar, puedes adivinar que "paréntesis" se refiere a "paréntesis". Y, en tercer lugar, el mensaje de error en realidad sugiere una corrección.
 
-Aquí, el problema es que cuando se usa "imprimir", el mensaje a imprimir debe estar entre paréntesis. Python, como casi todas las computadoras.
+Aquí, el problema es que cuando se usa `print`, el mensaje a imprimir debe estar entre paréntesis. Python, como casi todas las computadoras.
 idiomas, necesita que usemos la puntuación con mucha precisión, tenemos que aprender y seguir sus reglas.
 
 Ahora, corrija la línea para que diga `print("algo mas")` y ejecute el programa nuevamente. Esta vez vemos:
