@@ -62,7 +62,7 @@ for num_concursante in range(1,4):
      B. Cambiar el mensaje de "Hola concursante numero X" a "Jugador X el execelente". (Por supuesto, uso "X" para representar el número
 del jugador.
 
-3. Un bucle dentro de otro bucle. Por lo general, podemos elegir libremente el nombre de la variable del bucle, pero cuando tenemos un bucle dentro de otro, debemos usar nombres diferentes. Guarde el programa a continuación en `otra_vez_3.py` y ejecútelo. (Observe que nuestro bloque de código aquí incluye otro bucle con su propio bloque de código. No hay problema; en este caso los llamamos bucles externo e interno).
+3. Podemos poner un bucle dentro de otro bucle, si queremos. Pero, es importante dar nombres distintos a las variables de los bucles. Guarde el programa a continuación en `otra_vez_3.py` y ejecútelo. (Observe que nuestro bloque de código aquí incluye otro bucle con su propio bloque de código. No hay problema; en este caso los llamamos bucles externo e interno.)
     ```python
     for i in range( 10, 15 ):
        print( "El valor exterior es", i )
