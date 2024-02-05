@@ -103,3 +103,13 @@ de "Juan Rojo."
 
 3. Ejecute el programa en `prim_1.py` nuevamente. (El objetivo de este ejercicio es asegurarse de que está ejecutando el programa que cree que está ejecutando.) Y despues, ejecute `prim_2.py` una vez mas.
 
+4. Cree un nuevo archivo `prim_4.py`, copie y pegue el código siguiente, guarde y ejecute el programa. 
+¿Qué mensajes de error aparecen? Corrija los errores uno por uno, ejecutando el programa nuevamente cada vez.
+    ```python
+    print( "Y ahora, las noticias. )
+    (print "El presidente dijo que toda esta bien."
+    print "El partido de oposición no estuvo de acuerdo.")
+    ```
+
+
+
