@@ -107,7 +107,7 @@ de "Juan Rojo."
 ¿Qué mensajes de error aparecen? Corrija los errores uno por uno, ejecutando el programa nuevamente cada vez.
     ```python
     print( "Y ahora, las noticias. )
-    (print "El presidente dijo que toda esta bien."
+    (print "El presidente dijo que todo está bien."
     print "El partido de oposición no estuvo de acuerdo.")
     ```
 
