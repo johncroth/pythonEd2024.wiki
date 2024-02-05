@@ -1,4 +1,4 @@
-En la primera, usamos `print("Hola mundo")` para escribir un mensaje en la "consola", la ventana en la parte inferior de nuestro editor. Llamamos a `print` una "función" o un "operador". En esta lección, presentamos algunos operadores más que hacen dibujos. Vamos a controlar un "tortuga" imaginaria que puede gire y se mueva, dibujando una línea a medida que avanza. 
+En la primera lección, usamos `print("Hola mundo")` para escribir un mensaje en la "consola", la ventana en la parte inferior de nuestro editor. Llamamos a `print` una "función" o un "operador". En esta lección, presentamos algunos "funciónes" más que hacen dibujos. Vamos a controlar un "tortuga" imaginaria que puede gire y se mueva, dibujando una línea a medida que avanza. 
 
 Aquí hay un pequeño programa que dibuja dos segmentos de línea en ángulo recto. Cree un nuevo archivo "dibujos_a.py", use "copiar" y "pegar" para colocar el programa anterior en el archivo, guardarlo y ejecutarlo. Presione enter cuando desee que se detenga el programa.
 
@@ -75,6 +75,3 @@ de ingles en español?
     B. Extiende el programa para dibujar un segundo triángulo equilátero a la izquierda del primero, pero esta vez con la punta apuntando hacia arriba.
 
     C. Extiende el programa para dibujar un tercero triángulo a la izquierda del segundo, con la punta apuntando hacia abajo.
-
-
-
