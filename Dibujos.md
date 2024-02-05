@@ -56,7 +56,7 @@ en la esquina superior derecha.
 
 6. Escribe un programa `dibujos_6.py` que dibuje un cuadrado de 40 por 40, y luego un segundo cuadrado del mismo tamaño 10 unidades a la derecha de el primer cuadrado. Recuerda que puedes usar `penup()` y `pendown()`. Tambien, 
 
-7. En `dibujo_8.py`, guarde y ejecute el siguiente código. 
+7. En `dibujos_7.py`, guarde y ejecute el siguiente código. 
     ```python
     from turtle import *
     left(90)
@@ -70,7 +70,7 @@ en la esquina superior derecha.
     Deberías ver a la tortuga dibujar un cuadrado. ¿Cuál es la diferencia con el programa anterior? ¿Qué significa la palabra `left`
 de ingles en español?
 
-8.  A. Escribe un programa `dibujos_7.py` que dibuje un triángulo equilátero con la punta apuntando hacia abajo. (¿Hasta dónde necesitas girar?)
+8.  A. Escribe un programa `dibujos_8.py` que dibuje un triángulo equilátero con la punta apuntando hacia abajo. (¿Hasta dónde necesitas girar?)
 
     B. Extiende el programa para dibujar un segundo triángulo equilátero a la izquierda del primero, pero esta vez con la punta apuntando hacia arriba.
 
