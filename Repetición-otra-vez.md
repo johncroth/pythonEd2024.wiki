@@ -57,12 +57,45 @@ for num_concursante in range(1,4):
  print( "Bienvenidos a todos nuestros concursantes" )
 ```
 
-2. A. Copie el programa completo anterior como `otra_vez_2.py` y cambie el nombre de la variable del bucle a `persona`. ¡Asegúrese de que el programa se ejecute como antes!
+2.  A. Copie el programa completo anterior como `otra_vez_2.py` y el mensaje de "Hola concursante numero X" a "Jugador X, benvenido(a)". (Por supuesto, uso "X" para representar el número del jugador.
+     
+    B. Cambie el nombre de la variable del bucle de `num_concursante` a `persona`. ¡Asegúrese de que el programa se ejecute como antes!
 
-     B. Cambiar el mensaje de "Hola concursante numero X" a "Jugador X el execelente". (Por supuesto, uso "X" para representar el número
-del jugador.
+3. Guarde y ejecute el siguiente programa en `otra_vez_3.py`
+    ```python
+    for num in range(6, 11):
+        print( "Ahora el valor de la variable del bucle es", num )
+    ```
+    Ahora ejecútelo, y entonces reemplazando el rango con los siguientes rangos uno por uno. Cada vez, lea el resultado e interprete lo que ve.
 
-3. Podemos poner un bucle dentro de otro bucle, si queremos. Pero, es importante dar nombres distintos a las variables de los bucles. Guarde el programa a continuación en `otra_vez_3.py` y ejecútelo. (Observe que nuestro bloque de código aquí incluye otro bucle con su propio bloque de código. No hay problema; en este caso los llamamos bucles externo e interno.)
+    A. `range(113, 119)`
+
+    B. `range(1000001, 1000005)`
+
+    C. `range(-5, 2)`
+
+    D. `range(15, 5)`
+
+4. Copie y pegue el siguiente programa `otra_vez_4.py` y ejecútelo para ver cómo dibuja 2 líneas paralelas.
+    ```python
+    from turtle import *
+
+    forward( 100 )
+    penup()
+    right(180)
+    forward(100)
+    left(90)
+    forward(10)
+    left(90)
+    pendown()
+    forward(100)
+    ```
+
+    A. Extienda el programa para dibujar una línea paralela adicional.
+
+    B. Ahora, usa un bucle `for` para dibujar 5 líneas paralelas.
+
+5. Podemos poner un bucle dentro de otro bucle, si queremos. Pero, es importante dar nombres distintos a las variables de los bucles. Guarde el programa a continuación en `otra_vez_5.py` y ejecútelo. (Observe que nuestro bloque de código aquí incluye otro bucle con su propio bloque de código. No hay problema; en este caso los llamamos bucles externo e interno.)
     ```python
     for i in range( 10, 15 ):
        print( "El valor exterior es", i )
@@ -76,23 +109,4 @@ del jugador.
 
     C. Describa la desventaja de usar `i` en ambos bucles.
 
-4. Guarde y ejecute el siguiente programa en `otra_vez_4.py`
-    ```python
-    for num in range(6, 11):
-        print( "Ahora el valor de la variable del bucle es", num )
-    ```
-    Ahora ejecútelo, reemplazando el rango con los siguientes rangos uno por uno. Cada vez, lea el resultado e interprete lo que ve.
 
-    A. `range(113, 119)`
-
-    B. `range(1000001, 1000005)`
-
-    C. `range(15, 5)`
-
-    D. `range(0, 13, 3)`
-
-    E. `range(20, 26, 2)`
-
-    F. `range(15, 5, -1)`
-
-    G. `range(5, 15, -1)`
