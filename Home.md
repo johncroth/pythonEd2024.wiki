@@ -3,17 +3,12 @@
 ## Plane de Clase
 
 1. [Tu Primero Programa](Tu-Primero-Programa)
-1. [Dibujar con tortugas](Dibujando-con-tortugas)
-1. [Errores y reparaciones](Errores-y-reparaciones)
-1. Calculation
-1. Entradas
-1. Tiempo
-1. Repetition
-1. Caos
+1. [Repetición](Repetición)
+1. [Dibujos](Dibujos)
+1. [Repetición otra vez](Repetición-otra-vez)
+1. [Tiempo](Tiempo)
+1. [Caos](Caos)
 1. Order
-
-
-Mejor: Repetiticion despues errores, con dibujos. Quizas dos episodios de repeticion. Quizas Caos. Quizas listas?
 
 
 
