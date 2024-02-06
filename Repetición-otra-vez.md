@@ -76,24 +76,25 @@ for num_concursante in range(1,4):
 
     D. `range(15, 5)`
 
-4. Copie y pegue el siguiente programa `otra_vez_4.py` y ejecútelo para ver cómo dibuja 2 líneas paralelas.
+4. Copie y pegue el siguiente programa `otra_vez_4.py` y ejecútelo para ver cómo dibuja un hexágono.
     ```python
     from turtle import *
 
-    forward( 100 )
-    penup()
-    right(180)
     forward(100)
-    left(90)
-    forward(10)
-    left(90)
-    pendown()
+    right(60)
     forward(100)
+    right(60)
+    forward(100)
+    right(60)
+    forward(100)
+    right(60)
+    forward(100)
+    right(60)
+    forward(100)
+    right(60)
     ```
-
-    A. Extienda el programa para dibujar una línea paralela adicional.
-
-    B. Ahora, usa un bucle `for` para dibujar 5 líneas paralelas.
+    Ahora, observe que esto consta de los mismos dos comandos repetidos 6 veces. 
+    Vuelva a escribir este programa usando un bucle con `for i in range(0,6):`.
 
 5. Podemos poner un bucle dentro de otro bucle, si queremos. Pero, es importante dar nombres distintos a las variables de los bucles. Guarde el programa a continuación en `otra_vez_5.py` y ejecútelo. (Observe que nuestro bloque de código aquí incluye otro bucle con su propio bloque de código. No hay problema; en este caso los llamamos bucles externo e interno.)
     ```python
