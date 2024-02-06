@@ -40,23 +40,22 @@ Guarde y ejecute el programa nuevamente. Deberías ver el puntero moverse y gira
 
 1. En "dibujos_1.py", escribe un programa que dibuje un octágono. Avanzará 80 puntos, luego girará a la derecha 45 grados con `right(45)` en vez de `right(90)`, y luego repetirá esto 8 veces.
 
-2. En "dibujos_2.py", escribe un programa que dibuje un hexágono. ¿Cuántos grados necesitas girar en cada paso? Mas que 90 or menos? Mas que 45 or menos?
-
-3. En "dibujos_3.py", copia el programa que dibuja un cuadrado. Luego cámbielo el programa para dibujar un rectángulo donde
+2. En "dibujos_2.py", copia el programa que dibuja un cuadrado. Luego cámbielo el programa para dibujar un rectángulo donde
 la parte superior e inferior son 3 veces más largas que los lados.
 
-4. En "dibujos_4.py", escribe un programa que dibuja un paralelogramo con lados de longitud 100 y 30, y con un ángulo interior de 55 grados.
-en la esquina superior derecha.
+3. La "tortuga" incluye funciones `penup()` y `pendown()` ("levanta la pluma" y "baja la pluma") hacen que la tortuga deje de dibujar (por lo que solo cambian las posiciones) y reanude el dibujo.
 
-5. La "tortuga" incluye funciones `penup()` y `pendown()` ("levanta la pluma" y "baja la pluma") hacen que la tortuga deje de dibujar (por lo que solo cambian las posiciones) y reanude el dibujo.
-
-    A. En `dibujos_5.py` use estas funciones para dibujar dos segmentos de línea horizontales de longitud 40 con un espacio de 10 unidades entre ellos.
+    A. En `dibujos_3.py` use estas funciones para dibujar dos segmentos de línea horizontales de longitud 40 con un espacio de 10 unidades entre ellos.
 
     B. Amplíe este programa para dibujar un solo segmento de línea horizontal de longitud 90 que es 10 puntos directemente debajo de los dos segmentos de línea.
 
-6. Escribe un programa `dibujos_6.py` que dibuje un cuadrado de 40 por 40, y luego un segundo cuadrado del mismo tamaño 10 unidades a la derecha de el primer cuadrado. Recuerda que puedes usar `penup()` y `pendown()`. Tambien, 
+    C. Amplíe  este program para dibjar un otro segmento de linea horizontal de longitud 90 y 10 puntos debajo el anterior.
 
-7. En `dibujos_7.py`, guarde y ejecute el siguiente código. 
+4. Escribe un programa `dibujos_4.py` que dibuje un cuadrado de 40 por 40, y luego un segundo cuadrado del mismo tamaño 10 unidades a la derecha de el primer cuadrado. Recuerda que puedes usar `penup()` y `pendown()`. 
+
+5. Escribe un programa `dibujos_5.py` que dibuje un cuadrado de 40 por 40, y luego un segundo cuadrado del mismo tamaño 10 unidades abajo el otro.
+
+6. En `dibujos_6.py`, guarde y ejecute el siguiente código. 
     ```python
     from turtle import *
     left(90)
@@ -70,8 +69,3 @@ en la esquina superior derecha.
     Deberías ver a la tortuga dibujar un cuadrado. ¿Cuál es la diferencia con el programa anterior? ¿Qué significa la palabra `left`
 de ingles en español?
 
-8.  A. Escribe un programa `dibujos_8.py` que dibuje un triángulo equilátero con la punta apuntando hacia abajo. (¿Hasta dónde necesitas girar?)
-
-    B. Extiende el programa para dibujar un segundo triángulo equilátero a la izquierda del primero, pero esta vez con la punta apuntando hacia arriba.
-
-    C. Extiende el programa para dibujar un tercero triángulo a la izquierda del segundo, con la punta apuntando hacia abajo.
