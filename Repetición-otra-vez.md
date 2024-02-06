@@ -93,8 +93,10 @@ for num_concursante in range(1,4):
     forward(100)
     right(60)
     ```
-    Ahora, observe que esto consta de los mismos dos comandos repetidos 6 veces. 
+    A. Ahora, observe que esto consta de los mismos dos comandos repetidos 6 veces. 
     Vuelva a escribir este programa usando un bucle con `for i in range(0,6):`.
+
+    B. Una vez que tengas eso funcionando, cambia el rango de 0 a 8 y el ángulo de giro a 135. ¿Qué dibuja ahora?
 
 5. Podemos poner un bucle dentro de otro bucle, si queremos. Pero, es importante dar nombres distintos a las variables de los bucles. Guarde el programa a continuación en `otra_vez_5.py` y ejecútelo. (Observe que nuestro bloque de código aquí incluye otro bucle con su propio bloque de código. No hay problema; en este caso los llamamos bucles externo e interno.)
     ```python
