@@ -33,7 +33,7 @@ because the `print` statement looks up the values store in the computer's memory
 change the values of the variables--that is to say, they put new values in place of the old ones
 stored in those locations in memory.
 
-** Review of Loop Variables
+**Review of Loop Variables
 
 We've already seen one variable in earlier lessons: the *loop variable,* as in this program
 (save and run as `memoria_b.py`)
@@ -44,6 +44,19 @@ for i in range(0,5):
 As before, `i` refers to a certain unique location in memory, the `for` loop successively
 stores different values in this location every time it runs, and each time `print` statement reads
 the value store in location `i` and prints it out.
+
+Remember, the name of the loop variable is your choice. This is true of all variables! This program
+```python
+producto = "Mangos"
+costo = 10
+print( "El nombre del producto es", producto, "y el precio es", costo)
+```
+is really the same program as the first example above. The names have changed, but the output is
+the same because the role of the names is identical. 
+
+As your programs get more complicated, it is important to choose names that signifies the meaning 
+of the thing that you are storing in your program, like I have done in these examples. (For a 
+loop variable, it is not that important, as long as you are not using the variable outside the loop.)
 
 ** Calculations
 
