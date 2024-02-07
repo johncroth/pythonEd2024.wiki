@@ -106,3 +106,13 @@ print( "La suma es ", suma )
 ```
 
 # Exercises
+
+Topics
+* Errors in calculations
+* Order of operations and parentheses.
+* A basic multistep calculation, such as dividing party expenses 
+* String values and operations
+* Constants
+* Power operator.
+* Math package in basic way, such as PI, sqrt. Read math package documentation?
+
