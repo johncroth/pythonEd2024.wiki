@@ -58,9 +58,9 @@ As your programs get more complicated, it is important to choose names that sign
 of the thing that you are storing in your program, like I have done in these examples. (For a 
 loop variable, it is not that important, as long as you are not using the variable outside the loop.)
 
-** Calculations
+**Calculations
 
-Python makes basic math easy, and variables are a handy way to break down calculations. 
+Python makes basic math easy, and variables are a way to break down calculations in a clear way.
 For example, suppose we are buying 6 apples at 1.5 soles each, 8 oranges at 2 soles each, and 16 bananas at 1/2 sole
 each. We can calculate the total cost like this:
 ```python
@@ -107,7 +107,41 @@ print( "La suma es ", suma )
 
 # Exercises
 
-Topics
+1. You bought snacks for a meeting of 12 people: 2/3 kg of mana for 10 soles/kg, one package of chulpi for 11 soles, 3 cakes for 7 soles each,
+and 12 bottles of soda for 1.5 soles each. Write a program `memoria_1.py` that print calculates and prints out the total cost of the snacks and also the cost per person. You program must use meaningful variable names so it is easy to understand, and the messages that the program prints out must be easy to read, not just numbers with no context.
+
+2. Copy and paste the following code into a new file `memoria_2.py` (which is roughyl intended to convert an age in 
+years to an age in days) and run it.
+    ```python
+    nombres = "Lionel Andrés"
+    apellidos "Messi Cuccittini"
+    edad = 37
+
+    nombre_completo = nombres + " " + apellidos
+    edad_en_dias = 365 x edad
+
+    print( nombre_completo, "ha vivido mas que" edad_en_dias, "dias" )
+    ```
+    A. One-by-one, find and correct the 3 errors in the program.
+
+    B. By reading the program and the output, explain briefly what the line `nombre_completo = nombres + " " + apellidos` does. 
+
+3. Compound interest. If you put 10000 in a bank account that pays 4% simple interest, your balance at the end of one year
+will be 10400. 
+
+    A. What will the balance be after 2 years, assuming you neither add nor remove any money except for the interest
+that has accumulated. Just do this calculation on paper. (The answer is 10816. Why is is more than 10800?)
+
+    B. What will the balance be after 3 years? Again, just calculate on paper.
+
+    C. Write a Python program in `memoria_3.py` that calculates and prints the balance of the account after 1, 2, and 3 years.
+
+    D. Modify the program so it uses a `for i in range():` loop to print out the balance of the account in each of 5 years.
+
+    E. Modify the program to do this for 10 years instead of 5.
+
+
+
 * Errors in calculations
 * Order of operations and parentheses.
 * A basic multistep calculation, such as dividing party expenses 
