@@ -126,6 +126,46 @@ years to an age in days) and run it.
 
     B. By reading the program and the output, explain briefly what the line `nombre_completo = nombres + " " + apellidos` does. 
 
+3. Loan amortization. When someone borrows money (For example 100000 soles) there is an agreement that the lender will
+receive interest (for example 4% annualy, accruing every month) and the borrower will pay a fixed amount (for example,
+2000 soles) every month. Each month the balance of the loan decreases a certain amount. The following program does this 
+computation. Save it as `memoria_3.py` and run it, then answer the following questions and make the requested modifications.
+
+    ```python
+    prestado = 100000
+    pagado_mensual = 2000
+    tasa_anual = .04
+    tasa_mensual = tasa_anual / 12
+
+    saldo = prestado
+
+    for i in range(1,13):
+        saldo = saldo + saldo * tasa_mensual - pagado_mensual
+        print( "Despues mes", i, "el saldo es", saldo )
+    ```
+    A. Confirm by a direct calculation that the first 2 amounts of the output are correct. That is, from the original balance, add `.04 / 12 = .0033` percent of the balance and subtract the monthly payment of 2000 soles. Then, repeat this with the new balance.
+
+    B. What is the balance after 1 year (that is, 12 months)?
+
+    C. Modify the program to show the balance after 2 years. Is the loan completely paid off after 2 years?
+
+    D. Modify the program to show the balance after 5 years. Is the loan completely paid off after this amount to time? 
+
+    E. After exactly how many months is loan completely paid off? (The final payment is usually less than the monthly payment.)
+
+    F. Suppose the monthly payment was 2400 instead of 2000. Modify the program to reflect this difference, and run it. 
+After how many months is the loan paid off? 
+
+    G. Revise the program back to a monthly payment of 2000 soles. What if the rate of interest were 3 percent instead of 4 percent?
+After how many months is the load paid off?
+
+    H. What if there was no interest (that is, a rate of 0 percent.) After how many months is the loan paid off? There is a simple explanation of the answer in this case: what is it?
+
+    I. In parts B, C, and D, we needed to modify the number of months for the program to output, but the part we had to change
+was buried a bit deep in the program. Change the program to make this process easier, as follows. Introduce a variable `numero_meses`
+that stores the number of months to comput in the first part of the program. Then use this variable name in the `range` loop. Run the program to confirm your change.
+ 
+
 3. Compound interest. If you put 10000 in a bank account that pays 4% simple interest, your balance at the end of one year
 will be 10400. 
 
