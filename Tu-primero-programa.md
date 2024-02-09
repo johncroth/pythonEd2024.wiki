@@ -17,6 +17,15 @@ Hay un par de cosas importantes que recordar.
 * El nombre de un archivo Python debe comenzar con una letra minúscula y luego contener solo letras minúsculas, números y el símbolo de guión bajo `_`. Nada más.
 * En este curso, te pedimos que utilices ciertos nombres de archivos en los ejemplos de los ejercicios. Por favor, hazlo para que podamos evaluar tu trabajo de forma rápida y correcta.
 
+
+***
+
+![console](https://github.com/johncroth/pythonEd2024/assets/122372203/d8140f54-a187-4408-b324-7114f6c010c1)
+
+La consola del UNIVAC-1 ("Universal Automatic Computer") inventada en 1951. En 73 años no hemos aprendido a vivir sin una consola.
+
+***
+
 # El doble de complicado
 
 Escriba otra línea en`hola_mundo.py` debaja de la primera:
