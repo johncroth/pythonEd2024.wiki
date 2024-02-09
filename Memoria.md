@@ -1,7 +1,7 @@
-A computer is made with a certain amount of memory, or RAM. Programs use this memory to do their work while they are running, 
-and Python provides a simple way to store things in this memory and read them out again.
+A computer contains a certain amount of memory. Programs use this memory to do their work while they are running.
+It is simple, in Python, to store things in part of this memory and read them out again later.
 
-To put something in memory, you create a name for a *variable* and store a value in it. For example,
+To put something in memory, you create a name for a *variable* and "store" a value in it using the `=` sign. For example,
 save and run the following program in `memoria_a.py`:
 ```python
 nombre_del_producto = "Mangos"
@@ -29,7 +29,7 @@ El nombre del producto es Mangos y el precio es 10
 El nombre del producto es Chrimioya y el precio es 12
 ```
 The lines that the program prints are different, even though the two `print` statements are identical,
-because the `print` statement looks up the values store in the computer's memory. Lines 4 and 5
+because each time the `print` statement looks up the values store in the computer's memory. Lines 4 and 5
 change the values of the variables--that is to say, they put new values in place of the old ones
 stored in those locations in memory.
 
@@ -45,18 +45,19 @@ As before, `i` refers to a certain unique location in memory, the `for` loop suc
 stores different values in this location every time it runs, and each time `print` statement reads
 the value store in location `i` and prints it out.
 
-Remember, the name of the loop variable is your choice. This is true of all variables! This program
+Remember, the name of the loop variable is your choice. In fact, this is true of all variables! This program
 ```python
 producto = "Mangos"
 costo = 10
 print( "El nombre del producto es", producto, "y el precio es", costo)
 ```
 is really the same program as the first example above. The names have changed, but the output is
-the same because the role of the names is identical. 
+the same because the different names play identical roles in the program. 
 
 As your programs get more complicated, it is important to choose names that signifies the meaning 
-of the thing that you are storing in your program, like I have done in these examples. (For a 
-loop variable, it is not that important, as long as you are not using the variable outside the loop.)
+of the thing that you are storing in your program, like I have done in these examples. Your variable
+names should consist of lower case letter and the underscore (`_`) if your name involves more than
+one word.
 
 **Calculations
 
