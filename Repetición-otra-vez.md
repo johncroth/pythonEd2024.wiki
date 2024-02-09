@@ -49,12 +49,12 @@ valor.
 # Ejercicios:
 
 1. Guarde el programa a continuación como `otra_vez_1.py` exactamente como se muestra. Ejecuta el programa. Corrija los 4 errores uno por uno, volviendo a ejecutar el programa después de cada corrección.
-```python
-for num_concursante in range(1,4):
-    print( "Hola concursante numero", num_concursante )
-        print( "Como se llama?" )
+    ```python
+    for num_concursante in range(1,4):
+        print( "Hola concursante numero", num_concursante )
+            print( "Como se llama?" )
  
- print( "Bienvenidos a todos nuestros concursantes" )
+     print( "Bienvenidos a todos nuestros concursantes" )
 ```
 
 2.  A. Copie el programa completo anterior como `otra_vez_2.py` y el mensaje de "Hola concursante numero X" a "Jugador X, benvenido(a)". (Por supuesto, uso "X" para representar el número del jugador.
