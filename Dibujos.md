@@ -14,7 +14,7 @@ input("Enter para continuar")
 Quizás te resulte un poco difícil leer el programa al principio si no sabes inglés, así que vamos a explicarlo todo.
 * `forward` significa "adelante" unos puntos.
 * `right` significa "(gire al la) derecha unos grados.
-* Aprenderemos sobre `input` más adelante; aquí es necesario evitar que la ventana desaparezca.
+* Aprenderemos sobre `input` ("entrada") más adelante; aquí es necesario evitar que la ventana desaparezca.
 Entonces el programa abre una ventana, dibuja una flecha (que es "la tortuga") avanza 80 unidades, gira 90 grados y avanza otras 80 unidades. 
 Tambien, podemos ver el proceso, y la ultima direccion de la tortuga.
 
