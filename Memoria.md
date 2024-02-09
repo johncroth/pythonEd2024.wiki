@@ -1,20 +1,20 @@
-A computer contains a certain amount of memory. Programs use this memory to do their work while they are running.
-It is simple, in Python, to store things in part of this memory and read them out again later.
+Una computadora contiene una cierta cantidad de memoria. Los programas utilizan esta memoria para hacer su trabajo mientras se ejecutan.
+En Python, es sencillo almacenar cosas en parte de esta memoria y leerlas nuevamente más tarde.
 
-To put something in memory, you create a name for a *variable* and "store" a value in it using the `=` sign. For example,
-save and run the following program in `memoria_a.py`:
+Para poner algo en la memoria, crea un nombre para una *variable* y "almacena" un valor en ella usando el signo `=`. Por ejemplo,
+guarde y ejecute el siguiente programa en `memoria_a.py`:
 ```python
 nombre_del_producto = "Mangos"
 precio = 10
 print( "El nombre del producto es", nombre_de_producto, "y el precio es", precio)
 ```
-Here, `nombre_del_producto` is a name that refers to a certain location in the computer's memory, and 
-you can store whatever value you like in this location. The first line stores a *string* (of letters) "Mangos" in 
-this location. Likewise, `precio` is a name that refers to a
-certain, different location in the computers memory. The second line store the value `10` in this location.
+Aquí, `nombre_del_producto` es un nombre que hace referencia a una determinada ubicación en la memoria de la computadora, y
+Puedes almacenar cualquier valor que desees en esta ubicación. La primera línea almacena una *cadena* (de letras) "Mangos" en
+este lugar. Asimismo, `precio` es un nombre que hace referencia a un
+ubicación determinada y diferente en la memoria de la computadora. La segunda línea almacena el valor "10" en esta ubicación.
 
-The third line prints a message, but in doing so looks up the values that were stored in these locations. We
-can see this a bit more clearly if we change the values:
+La tercera línea imprime un mensaje, pero al hacerlo busca los valores que se almacenaron en estas ubicaciones. Nosotros
+Podemos ver esto un poco más claro si cambiamos los valores:
 ```python
 nombre_del_producto = "Mangos"
 precio = 10
@@ -23,47 +23,47 @@ nombre_del_producto = "Chirimoya"
 precio = 12
 print( "El nombre del producto es", nombre_de_producto, "y el precio es", precio)
 ```
-You'll see:
+Verás:
 ```
 El nombre del producto es Mangos y el precio es 10
 El nombre del producto es Chrimioya y el precio es 12
 ```
-The lines that the program prints are different, even though the two `print` statements are identical,
-because each time the `print` statement looks up the values store in the computer's memory. Lines 4 and 5
-change the values of the variables--that is to say, they put new values in place of the old ones
-stored in those locations in memory.
+Las líneas que imprime el programa son diferentes, aunque las dos declaraciones `print` son idénticas,
+porque cada vez que la declaración "imprimir" busca los valores almacenados en la memoria de la computadora. Líneas 4 y 5
+cambian los valores de las variables, es decir, ponen nuevos valores en lugar de los antiguos
+almacenados en esos lugares de la memoria.
 
-**Review of Loop Variables
+### Revisión de variables de bucle
 
-We've already seen one variable in earlier lessons: the *loop variable,* as in this program
-(save and run as `memoria_b.py`)
+Ya hemos visto una variable en lecciones anteriores: la *variable de bucle*, como en este programa.
+(guardar y ejecutar como `memoria_b.py`)
 ```python
 for i in range(0,5):
     print( i )
 ```
-As before, `i` refers to a certain unique location in memory, the `for` loop successively
-stores different values in this location every time it runs, and each time `print` statement reads
-the value store in location `i` and prints it out.
+Como antes, `i` se refiere a una determinada ubicación única en la memoria, el bucle `for` sucesivamente
+almacena diferentes valores en esta ubicación cada vez que se ejecuta, y cada vez que se lee la declaración "imprimir"
+el valor almacenado en la ubicación `i` y lo imprime.
 
-Remember, the name of the loop variable is your choice. In fact, this is true of all variables! This program
+Recuerde, el nombre de la variable del bucle es su elección. De hecho, ¡esto es cierto para todas las variables! Este programa
 ```python
 producto = "Mangos"
 costo = 10
 print( "El nombre del producto es", producto, "y el precio es", costo)
 ```
-is really the same program as the first example above. The names have changed, but the output is
-the same because the different names play identical roles in the program. 
+Es realmente el mismo programa que el primer ejemplo anterior. Los nombres han cambiado, pero el resultado es
+lo mismo porque los diferentes nombres desempeñan roles idénticos en el programa.
 
-As your programs get more complicated, it is important to choose names that signifies the meaning 
-of the thing that you are storing in your program, like I have done in these examples. Your variable
-names should consist of lower case letter and the underscore (`_`) if your name involves more than
-one word.
+A medida que sus programas se vuelven más complicados, es importante elegir nombres que signifiquen el significado.
+de lo que está almacenando en su programa, como lo he hecho yo en estos ejemplos. Tu variable
+Los nombres deben constar de letras minúsculas y un guión bajo (`_`) si su nombre incluye más de
+una palabra.
 
-**Calculations
+## Cálculos
 
-Python makes basic math easy, and variables are a great way to break down calculations in a clear way.
-For example, suppose we are buying 6 apples at 1.5 soles each, 8 oranges at 2 soles each, and 16 bananas at 1/2 sole
-each. We can calculate the total cost like this:
+Python facilita las matemáticas básicas y las variables son una excelente manera de desglosar los cálculos de forma clara.
+Por ejemplo, supongamos que compramos 6 manzanas a 1,5 soles cada una, 8 naranjas a 2 soles cada una y 16 plátanos a 1/2 soles cada una.
+cada. Podemos calcular el coste total así:
 ```python
 manzanas = 1.5 * 6
 naranjas = 2 * 8
@@ -71,13 +71,13 @@ platanitos = .5 * 16
 total = manzanas + platanitos + naranjas
 print( "Costo total es", total )
 ```
-The `*` stands for multiplication. The first 3 lines store the cost of each type of item (doing the basic multiplication)
-and the 4th line adds up the value stored in these three variables, and stores it in a fourth variable, `total.` 
-We print out the value of `total` in the last line. With a little practice, you will find it is easier to read and write
-the program than the plain language explanation of the calculation.
+El `*` significa multiplicación. Las primeras 3 líneas almacenan el costo de cada tipo de artículo (haciendo la multiplicación básica)
+y la cuarta línea suma el valor almacenado en estas tres variables y lo almacena en una cuarta variable, "total".
+Imprimimos el valor de "total" en la última línea. Con un poco de práctica, descubrirás que es más fácil leer y escribir.
+el programa que la explicación en lenguaje sencillo del cálculo.
 
-You can also use  `-` for subtraction and `/` for division. Sometimes you need to use parentheses in your calculations, too.
-Imagine that we get a 10% discount on our purchase. We can augment our program as follows:
+También puedes usar `-` para restar y `/` para dividir. A veces también es necesario utilizar paréntesis en los cálculos.
+Imaginemos que obtenemos un 10% de descuento en nuestra compra. Podemos aumentar nuestro programa de la siguiente manera:
 ```python
 manzanas = 1.5 * 6
 naranjas = 2 * 8
@@ -88,18 +88,18 @@ descuento = .1
 total = total - total * descuento
 print( "Costo total despues descuento es", total )
 ```
-The second to last line is may look a bit strange, but it is very common in all computer languages. Everything on the right side of the `=` sign happens first: Python will read the value of `total`, subtract from it the (same) value of `total` multiplied by 10%, and then store that new value in the same place that we read `total` from. The calculation on the the right side of the `=` sign happens first; the value of `total` is *updated* only afterward.
+La penúltima línea puede parecer un poco extraña, pero es muy común en todos los lenguajes informáticos. Todo lo que está en el lado derecho del signo `=` sucede primero: Python leerá el valor de `total`, le restará el (mismo) valor de `total` multiplicado por 10% y luego almacenará ese nuevo valor en el mismo lugar desde donde leemos "total". El cálculo en el lado derecho del signo `=` ocurre primero; el valor de "total" se *actualiza* sólo después.
 
-We can take advantage of this updating to do some unusual calculations. For example, what is the sum of all the numbers between 0 and 5?
-Well, it is `5 + 4 + 3 + 2 + 1 + 0` which is, um, 15. (Save and run the following as `memoria_d.py`)
+Podemos aprovechar esta actualización para hacer algunos cálculos inusuales. Por ejemplo, ¿cuál es la suma de todos los números entre 0 y 5?
+Bueno, es `5 + 4 + 3 + 2 + 1 + 0` que es, um, 15. (Guarde y ejecute lo siguiente como `memoria_d.py`)
 ```python
 suma = 0
 for i in range(0,6):
     suma = suma + i
 print( "La suma es ", suma )
 ```
-(Remember `range(0,6)` does not include 6.) More impressive is that we can add up all the numbers between 0 and 100, just
-by modifying the range in `memoria_d.py`:
+(Recuerde que `rango(0,6)` no incluye 6.) Lo más impresionante es que podemos sumar todos los números entre 0 y 100, solo
+modificando el rango en `memoria_d.py`:
 ```python
 suma = 0
 for i in range(0,101):
@@ -107,13 +107,13 @@ for i in range(0,101):
 print( "La suma es ", suma )
 ```
 
-# Exercises
+# Ejercicios
 
-1. You bought snacks for a meeting of 12 people: 2/3 kg of mana for 10 soles/kg, one package of chulpi for 11 soles, 3 cakes for 7 soles each,
-and 12 bottles of soda for 1.5 soles each. Write a program `memoria_1.py` that print calculates and prints out the total cost of the snacks and also the cost per person. You program must use meaningful variable names so it is easy to understand, and the messages that the program prints out must be easy to read, not just numbers with no context.
+1. Compraste snacks para una reunión de 12 personas: 2/3 kg de maná a 10 soles/kg, un paquete de chulpi a 11 soles, 3 tortas a 7 soles cada una,
+y 12 botellas de refresco a 1,5 soles cada una. Escribe un programa `memoria_1.py` que calcule e imprima el costo total de los snacks y también el costo por persona. Su programa debe utilizar nombres de variables significativos para que sea fácil de entender, y los mensajes que imprima el programa deben ser fáciles de leer, no solo números sin contexto.
 
-2. Copy and paste the following code into a new file `memoria_2.py` (which is roughyl intended to convert an age in 
-years to an age in days) and run it.
+2. Copie y pegue el siguiente código en un nuevo archivo `memoria_2.py` (que está destinado aproximadamente a convertir una edad en
+años a una edad en días) y ejecutarlo.
     ```python
     nombres = "Lionel Andrés"
     apellidos "Messi Cuccittini"
@@ -124,14 +124,14 @@ years to an age in days) and run it.
 
     print( nombre_completo, "ha vivido mas que" edad_en_dias, "dias" )
     ```
-    A. One-by-one, find and correct the 3 errors in the program.
+    A. Uno por uno, busque y corrija los 3 errores del programa.
 
-    B. By reading the program and the output, explain briefly what the line `nombre_completo = nombres + " " + apellidos` does. 
+    B. Leyendo el programa y el resultado, explica brevemente qué hace la línea `nombre completo = nombres + " " + apellidos`.
 
-3. Loan amortization. When someone borrows money (For example 100000 soles) there is an agreement that the lender will
-receive interest (for example 4% annualy, accruing every month) and the borrower will pay a fixed amount (for example,
-2000 soles) every month. Each month the balance of the loan decreases a certain amount. The following program does this 
-computation. Save it as `memoria_3.py` and run it, then answer the following questions and make the requested modifications.
+3. *Amortización del préstamo.* Cuando alguien pide dinero prestado (Por ejemplo 100000 soles) existe un acuerdo de que el prestamista
+recibirá intereses (por ejemplo, 4% anual, que se acumula cada mes) y el prestatario pagará una cantidad fija (por ejemplo,
+2000 soles) cada mes. Cada mes el saldo del préstamo disminuye una determinada cantidad. El siguiente programa hace esto
+cálculo. Guárdelo como `memoria_3.py` y ejecútelo, luego responda las siguientes preguntas y realice las modificaciones solicitadas.
 
     ```python
     prestado = 100000
@@ -145,39 +145,40 @@ computation. Save it as `memoria_3.py` and run it, then answer the following que
         saldo = saldo + saldo * tasa_mensual - pagado_mensual
         print( "Despues mes", i, "el saldo es", saldo )
     ```
-    A. Confirm by a direct calculation that the first 2 amounts of the output are correct. That is, from the original balance, add `.04 / 12 = .0033` percent of the balance and subtract the monthly payment of 2000 soles. Then, repeat this with the new balance.
+    A. Confirme mediante un cálculo directo que las 2 primeras cantidades de la salida son correctas. Es decir, del saldo original se suma `.04/12 = .0033` por ciento del saldo y se resta el pago mensual de 2000 soles. Luego, repita esto con el nuevo equilibrio.
 
-    B. What is the balance after 1 year (that is, 12 months)?
+    B. ¿Cuál es el saldo después de 1 año (es decir, 12 meses)?
 
-    C. Modify the program to show the balance after 2 years. Is the loan completely paid off after 2 years?
+    C. Modifique el programa para mostrar el saldo después de 2 años. ¿El préstamo se cancela por completo después de 2 años?
 
-    D. Modify the program to show the balance after 5 years. Is the loan completely paid off after this amount of time? After exactly 
-how many months is loan completely paid off? (How does this show up in the output?)
+    D. Modifique el programa para mostrar el saldo después de 5 años. ¿El préstamo está completamente cancelado después de este 
+período de tiempo? Después exactamente
+¿En cuántos meses se liquida completamente el préstamo? (¿Cómo aparece esto en el resultado?)
 
-    E. Suppose now the monthly payment was 2400 instead of 2000. Modify the program to reflect this difference, and run it. 
-After how many months is the loan paid off? 
+    E. Supongamos ahora que el pago mensual fuera 2500 en lugar de 2000. Modifique el programa para reflejar esta diferencia y ejecútelo.
+¿Después de cuántos meses se liquida el préstamo?
 
-    F. Still using a monthly payment of 2400, what if the rate of interest were 3 percent instead of 4 percent? 
-After how many months is the load paid off?
+    F. Aún utilizando un pago mensual de 2500, ¿qué pasaría si la tasa de interés fuera del 3 por ciento en lugar del 4 por ciento?
+¿Después de cuántos meses se liquida la carga?
 
-    G. What if there was no interest (that is, a rate of 0 percent.) After how many months is the loan paid off? There is a simple explanation of the answer in this case: what is it?
+    G. ¿Qué pasa si no hubiera intereses (es decir, una tasa del 0 por ciento)? ¿Después de cuántos meses se liquida el préstamo? Hay una explicación sencilla de la respuesta en este caso: ¿qué es?
 
-    H. In the first few question, you had to modify the number of months computed. This was not too hard, but the number of months
-is hidden a bit in the `range` expression. Improve this as follows: introduce a variable `numero_meses` in the first few lines of the program to store the number of months to compute. Then use this variable in the `range` expression. Run the program to confirm your change works, but
-does not modify the output.
+    H. En las primeras preguntas había que modificar el número de meses computados. Esto no fue demasiado difícil, pero la cantidad de meses
+está un poco oculto en la expresión "rango". Mejore esto de la siguiente manera: introduzca una variable `numero_meses` en las primeras líneas del programa para almacenar el número de meses a calcular. Luego use esta variable en la expresión `rango`. Ejecute el programa para confirmar que el cambio funciona, pero
+no modifica la salida.
 
-5. Compound interest. If you put 10000 in a bank account that pays 4% simple interest, your balance at the end of one year
-will be `10000 + .04 * 10000 = 10400`. 
+5. Interés compuesto. Si pones 10000 en una cuenta bancaria que paga 4% de interés simple, tu saldo al final de un año
+será `10000 + .04 * 10000 = 10400`.
 
-    A. What will the balance be after 2 years, assuming you neither add nor remove any money except for the interest
-that has accumulated. Just do this calculation on paper. (The answer is 10816. Why is is more than 10800?) What will the balance be after 3 years? Again, just calculate on paper.
+    A. ¿Cuál será el saldo después de 2 años, suponiendo que no agregue ni retire dinero excepto los intereses?
+que se ha acumulado. Simplemente haga este cálculo en papel. (La respuesta es 10816. ¿Por qué es más de 10800?) ¿Cuál será el saldo después de 3 años? Nuevamente, simplemente calcule en papel.
 
-    B. Write a Python program in `memoria_5.py` that calculates and prints the balance of the account after 1, 2, and 3 years. Do
-this by storing the original value in a variable named `saldo` and updating the value with `saldo = saldo + ???` where ??? is
-a simple expression based on your calculation in part A.
+    B. Escriba un programa Python en `memoria_5.py` que calcule e imprima el saldo de la cuenta después de 1, 2 y 3 años. Hacer
+esto almacenando el valor original en una variable llamada `saldo` y actualizando el valor con `saldo = saldo + ???` donde ??? es
+una expresión simple basada en el cálculo de la parte A.
 
-6. Compound interest with a loop. In `memoria_6.py`, save the code below. Then correct the program to compute compound interest
-as in the previous problem, for 5 years. Check that it agrees with your answer above for the first 3 years. Then, modify it to compute the interest for 10 years. Finally, modify it to use a rate of 5% in instead of 4%.
+6. Interés compuesto con bucle. En `memoria_6.py`, guarde el siguiente código. Luego corrija el programa para calcular el interés compuesto.
+como en el problema anterior, durante 5 años. Verifique que concuerde con su respuesta anterior durante los primeros 3 años. Luego, modifíquelo para calcular el interés a 10 años. Finalmente, modifíquelo para utilizar una tasa del 5% en lugar del 4%.
     ```python
     saldo = 10000
     tasa = .04
