@@ -150,22 +150,20 @@ computation. Save it as `memoria_3.py` and run it, then answer the following que
 
     C. Modify the program to show the balance after 2 years. Is the loan completely paid off after 2 years?
 
-    D. Modify the program to show the balance after 5 years. Is the loan completely paid off after this amount to time? 
+    D. Modify the program to show the balance after 5 years. Is the loan completely paid off after this amount of time? After exactly 
+how many months is loan completely paid off? (How does this show up in the output?)
 
-    E. After exactly how many months is loan completely paid off? (The final payment is usually less than the monthly payment; how
-does this show up in the output?)
-
-    F. Suppose now the monthly payment was 2400 instead of 2000. Modify the program to reflect this difference, and run it. 
+    E. Suppose now the monthly payment was 2400 instead of 2000. Modify the program to reflect this difference, and run it. 
 After how many months is the loan paid off? 
 
-    G. Still using a monthly payment of 2400, what if the rate of interest were 3 percent instead of 4 percent? 
+    F. Still using a monthly payment of 2400, what if the rate of interest were 3 percent instead of 4 percent? 
 After how many months is the load paid off?
 
-    H. What if there was no interest (that is, a rate of 0 percent.) After how many months is the loan paid off? There is a simple explanation of the answer in this case: what is it?
+    G. What if there was no interest (that is, a rate of 0 percent.) After how many months is the loan paid off? There is a simple explanation of the answer in this case: what is it?
 
-    I. In parts B, C, and D, we needed to modify the number of months for the program to output. That is easy enough, but the part that we 
-had to change was buried a bit deep in the program, in the `range` expression. Change the program to make this process easier, as follows. Introduce a variable `numero_meses` in the first few lines of the program to store the number of months to compute. 
-Then use this variable name in the `range` loop. Run the program to confirm your change.
+    H. In the first few question, you had to modify the number of months computed. This was not too hard, but the number of months
+is hidden a bit in the `range` expression. Improve this as follows: introduce a variable `numero_meses` in the first few lines of the program to store the number of months to compute. Then use this variable in the `range` expression. Run the program to confirm your change works, but
+does not modify the output.
 
 5. Compound interest. If you put 10000 in a bank account that pays 4% simple interest, your balance at the end of one year
 will be `10000 + .04 * 10000 = 10400`. 
