@@ -1,5 +1,5 @@
-When you buy a computer it comes with a certain amount of RAM, or memory. Python provides a simple
-way to store things in this memory--while your program is running--and read them out again.
+A computer is made with a certain amount of memory, or RAM. Programs use this memory to do their work while they are running, 
+and Python provides a simple way to store things in this memory and read them out again.
 
 To put something in memory, you create a name for a *variable* and store a value in it. For example,
 save and run the following program in `memoria_a.py`:
@@ -60,7 +60,7 @@ loop variable, it is not that important, as long as you are not using the variab
 
 **Calculations
 
-Python makes basic math easy, and variables are a way to break down calculations in a clear way.
+Python makes basic math easy, and variables are a great way to break down calculations in a clear way.
 For example, suppose we are buying 6 apples at 1.5 soles each, 8 oranges at 2 soles each, and 16 bananas at 1/2 sole
 each. We can calculate the total cost like this:
 ```python
@@ -72,9 +72,10 @@ print( "Costo total es", total )
 ```
 The `*` stands for multiplication. The first 3 lines store the cost of each type of item (doing the basic multiplication)
 and the 4th line adds up the value stored in these three variables, and stores it in a fourth variable, `total.` 
-We print out the value of `total` in the last line.
+We print out the value of `total` in the last line. With a little practice, you will find it is easier to read and write
+the program than the plain language explanation of the calculation.
 
-You can use  `-` for subtraction and `/` for division. Sometimes you need to use parentheses in your calculations, too.
+You can also use  `-` for subtraction and `/` for division. Sometimes you need to use parentheses in your calculations, too.
 Imagine that we get a 10% discount on our purchase. We can augment our program as follows:
 ```python
 manzanas = 1.5 * 6
@@ -151,42 +152,38 @@ computation. Save it as `memoria_3.py` and run it, then answer the following que
 
     D. Modify the program to show the balance after 5 years. Is the loan completely paid off after this amount to time? 
 
-    E. After exactly how many months is loan completely paid off? (The final payment is usually less than the monthly payment.)
+    E. After exactly how many months is loan completely paid off? (The final payment is usually less than the monthly payment; how
+does this show up in the output?)
 
-    F. Suppose the monthly payment was 2400 instead of 2000. Modify the program to reflect this difference, and run it. 
+    F. Suppose now the monthly payment was 2400 instead of 2000. Modify the program to reflect this difference, and run it. 
 After how many months is the loan paid off? 
 
-    G. Revise the program back to a monthly payment of 2000 soles. What if the rate of interest were 3 percent instead of 4 percent?
+    G. Still using a monthly payment of 2400, what if the rate of interest were 3 percent instead of 4 percent? 
 After how many months is the load paid off?
 
     H. What if there was no interest (that is, a rate of 0 percent.) After how many months is the loan paid off? There is a simple explanation of the answer in this case: what is it?
 
-    I. In parts B, C, and D, we needed to modify the number of months for the program to output, but the part we had to change
-was buried a bit deep in the program. Change the program to make this process easier, as follows. Introduce a variable `numero_meses`
-that stores the number of months to comput in the first part of the program. Then use this variable name in the `range` loop. Run the program to confirm your change.
- 
+    I. In parts B, C, and D, we needed to modify the number of months for the program to output. That is easy enough, but the part that we 
+had to change was buried a bit deep in the program, in the `range` expression. Change the program to make this process easier, as follows. Introduce a variable `numero_meses` in the first few lines of the program to store the number of months to compute. 
+Then use this variable name in the `range` loop. Run the program to confirm your change.
 
-3. Compound interest. If you put 10000 in a bank account that pays 4% simple interest, your balance at the end of one year
-will be 10400. 
+5. Compound interest. If you put 10000 in a bank account that pays 4% simple interest, your balance at the end of one year
+will be `10000 + .04 * 10000 = 10400`. 
 
     A. What will the balance be after 2 years, assuming you neither add nor remove any money except for the interest
-that has accumulated. Just do this calculation on paper. (The answer is 10816. Why is is more than 10800?)
+that has accumulated. Just do this calculation on paper. (The answer is 10816. Why is is more than 10800?) What will the balance be after 3 years? Again, just calculate on paper.
 
-    B. What will the balance be after 3 years? Again, just calculate on paper.
+    B. Write a Python program in `memoria_5.py` that calculates and prints the balance of the account after 1, 2, and 3 years. Do
+this by storing the original value in a variable named `saldo` and updating the value with `saldo = saldo + ???` where ??? is
+a simple expression based on your calculation in part A.
 
-    C. Write a Python program in `memoria_3.py` that calculates and prints the balance of the account after 1, 2, and 3 years.
+6. Compound interest with a loop. In `memoria_6.py`, save the code below. Then correct the program to compute compound interest
+as in the previous problem, for 5 years. Check that it agrees with your answer above for the first 3 years. Then, modify it to compute the interest for 10 years. Finally, modify it to use a rate of 5% in instead of 4%.
+    ```python
+    saldo = 10000
+    tasa = .04
 
-    D. Modify the program so it uses a `for i in range():` loop to print out the balance of the account in each of 5 years.
-
-    E. Modify the program to do this for 10 years instead of 5.
-
-
-
-* Errors in calculations
-* Order of operations and parentheses.
-* A basic multistep calculation, such as dividing party expenses 
-* String values and operations
-* Constants
-* Power operator.
-* Math package in basic way, such as PI, sqrt. Read math package documentation?
-
+    for i in range(0,5):
+        saldo = saldo + 0 # Corrige esta linea
+        print("Despues", i, "años, el saldo es", saldo)
+    ```
