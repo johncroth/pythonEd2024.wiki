@@ -81,7 +81,7 @@ Hay un par de cosas un poco desconocidas que no son errores.
         print( i )
     ```
 
-   B. La línea `print(i)` no es un error, aunque no lo he explicado. Según el resultado del programa, descríbalo en pocas palabras.
+   B. La línea `print(i)` no es un error, aunque no lo he explicado. Según el resultado del programa, descríbalo en pocas palabras,
 usted mismo lo que significa "i" y lo que muestra la línea "print(i)".
 
    C. Cambie el programa para que imprima valores entre 2 y 8 en lugar de entre 4 y 7 como lo hace en la parte A.
