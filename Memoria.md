@@ -177,7 +177,7 @@ que se ha acumulado. Simplemente haga este cálculo en papel. (La respuesta es 1
 esto almacenando el valor original en una variable llamada `saldo` y actualizando el valor con `saldo = saldo + ???` donde ??? es
 una expresión simple basada en el cálculo de la parte A.
 
-6. Interés compuesto con bucle. En `memoria_6.py`, guarde el siguiente código. Luego corrija el programa para calcular el interés compuesto.
+6. Interés compuesto con bucle. En `memoria_6.py`, copie y guarde el siguiente código. Luego ajuste el programa para calcular el interés compuesto .
 como en el problema anterior, durante 5 años. Verifique que concuerde con su respuesta anterior durante los primeros 3 años. Luego, modifíquelo para calcular el interés a 10 años. Finalmente, modifíquelo para utilizar una tasa del 5% en lugar del 4%.
     ```python
     saldo = 10000
@@ -187,3 +187,7 @@ como en el problema anterior, durante 5 años. Verifique que concuerde con su re
         saldo = saldo + 0 # Corrige esta linea
         print("Despues", i, "años, el saldo es", saldo)
     ```
+
+From ChatGPT
+
+Interés compuesto con bucle. En el archivo memoria_6.py, copie y guarde el siguiente código. Luego, ajuste el programa para calcular el interés compuesto durante 5 años, tal como se hizo en el problema anterior. Verifique que coincida con su respuesta previa para los primeros 3 años. Posteriormente, modifíquelo para calcular el interés a lo largo de 10 años. Finalmente, realice otra modificación para utilizar una tasa del 5% en lugar del 4%.
