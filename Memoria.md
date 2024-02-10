@@ -67,9 +67,9 @@ cada. Podemos calcular el coste total así:
 ```python
 manzanas = 1.5 * 6
 naranjas = 2 * 8
-platanitos = .5 * 16
+platanitos = 0.5 * 16
 total = manzanas + platanitos + naranjas
-print( "Costo total es", total )
+print( "El costo total es", total )
 ```
 El `*` significa multiplicación. Las primeras 3 líneas almacenan el costo de cada tipo de artículo (haciendo la multiplicación básica)
 y la cuarta línea suma el valor almacenado en estas tres variables y lo almacena en una cuarta variable, "total".
@@ -81,12 +81,12 @@ Imaginemos que obtenemos un 10% de descuento en nuestra compra. Podemos aumentar
 ```python
 manzanas = 1.5 * 6
 naranjas = 2 * 8
-platanitos = .5 * 16
+platanitos = 0.5 * 16
 total = manzanas + platanitos + naranjas
-print( "Costo total sin descuento es", total )
+print( "El costo total sin descuento es", total )
 descuento = .1
 total = total - total * descuento
-print( "Costo total despues descuento es", total )
+print( "El costo total despues del descuento es", total )
 ```
 La penúltima línea puede parecer un poco extraña, pero es muy común en todos los lenguajes informáticos. Todo lo que está en el lado derecho del signo `=` sucede primero: Python leerá el valor de `total`, le restará el (mismo) valor de `total` multiplicado por 10% y luego almacenará ese nuevo valor en el mismo lugar desde donde leemos "total". El cálculo en el lado derecho del signo `=` ocurre primero; el valor de "total" se *actualiza* sólo después.
 
