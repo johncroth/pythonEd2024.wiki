@@ -167,11 +167,12 @@ período de tiempo? Después exactamente
 está un poco oculto en la expresión "rango". Mejore esto de la siguiente manera: introduzca una variable `numero_meses` en las primeras líneas del programa para almacenar el número de meses a calcular. Luego use esta variable en la expresión `rango`. Ejecute el programa para confirmar que el cambio funciona, pero
 no modifica la salida.
 
-5. Interés compuesto. Si pones 10000 en una cuenta bancaria que paga 4% de interés simple, tu saldo al final de un año
-será `10000 + .04 * 10000 = 10400`.
+5. Supongamos que depositas 10000 en una cuenta bancaria que paga un 4% de interés no compuesto. 
+Entonces, al final de un año, tu saldo sería de 10000 + 10000 * 0.04 = 10400.
 
     A. ¿Cuál será el saldo después de 2 años, suponiendo que no agregue ni retire dinero excepto los intereses?
-que se ha acumulado. Simplemente haga este cálculo en papel. (La respuesta es 10816. ¿Por qué es más de 10800?) ¿Cuál será el saldo después de 3 años? Nuevamente, simplemente calcule en papel.
+que se ha acumulado. Simplemente haga este cálculo en papel. (La respuesta es 10816. ¿Por qué es más de 10800?) ¿Cuál será el saldo después de 3 años? Nuevamente, simplemente calcule en papel. (Nosotros dicimos que es "interés compuesto," porque
+estamos ganando interés del deposito original y tambien del interés de los años anteriores.) ()
 
     B. Escriba un programa Python en `memoria_5.py` que calcule e imprima el saldo de la cuenta después de 1, 2 y 3 años. Hacer
 esto almacenando el valor original en una variable llamada `saldo` y actualizando el valor con `saldo = saldo + ???` donde ??? es
