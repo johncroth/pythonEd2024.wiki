@@ -62,9 +62,11 @@ Después de la tercera pulsación, y muestre cuánto tiempo tardó el usuario en
     0.8378393650054932 vs 0.7104668617248535
     ```
     
-1. Sueño inquieto.
+1. Machines often need to be reminded to do things on a schedule. Python is increasingly popular
+as a language for "microcontrollers" (computers for use in small devices) that make this process
+flexible.
 
-    A. Copia este programa a `tiempo_5.py` y verifica que imprime 10 mensajes con un retraso de 1 segundo.
+    A. Copia este programa a `tiempo_5.py` y verifica que imprime 10 mensajes con un retraso de 1 segundo, approximatmente.
     ```python
     from time import sleep, time
 
@@ -80,5 +82,5 @@ Después de la tercera pulsación, y muestre cuánto tiempo tardó el usuario en
     parpadeo de la luz 1, pero está escalonado por lo que ocurre 1/4 y 3/4 de 
     segundo después del parpadeo de la luz numero 1.
     
-    D. Cambia el programa para que imprima "Parpadea la luz número 3" tres veces por segundo, así como
-    todos los mensajes anteriores con su tiempo anterior. Esto será un poco tedioso.
+    D. Cambia el programa para que imprima "Parpadea la luz número 3" cinco veces por segundo, así como
+    todos los mensajes anteriores con su tiempo anterior.
