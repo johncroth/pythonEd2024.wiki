@@ -1,48 +1,46 @@
 Python incluye una función simple `input()` que mostrará un mensaje y luego registrará lo que el usuario escribe, hasta que se presione la tecla `Enter`. Luego *devolverá* lo que el usuario escribió, para que podamos almacenarlo en una variable para usarlo más adelante.
 
 ```python
-nombre_entrado = input("Entra tu nombre: ")
-print( "Hola" )
-print( nombre_entrado )
-print( "Buenas tardes" )
+nombre_del_usuario = input("Entra tu nombre: ")
+print( "Hola,", nombre_del_usuario, "Buenas tardes" )
 ```
-Copie, pegue, guarde y ejecute este programa en `entrada_a.py`. Haga clic en el cuadro de la consola, escriba su nombre, presione Intro y observe las 3 líneas impresas después. Intente escribir otras cosas al lado de su nombre.
+Copie, pegue, guarde y ejecute este programa en `entrada_a.py`. Haga clic en el cuadro de la consola, escriba su nombre, presione `Enter` y observe la linea impresado después. Intente escribir otras cosas al lado de su nombre.
 
-La primera línea del programa le dice a Python que recopile una línea de entrada y la almacene en la variable llamada `nombre_entrado`. Elegí ese nombre porque tiene sentido, pero cualquier nombre para la variable serviría. Podemos usar el nombre que elegimos para referirnos a cualquier valor que el uso haya ingresado.
+La primera línea del programa le dice a Python que recopile una línea de entrada de "la consola" y la almacene en la variable llamada (como yo elegí) `nombre_del_usuario`. (Recuarde podemos usar el nombre que elegimos para referirnos a cualquier valor que el uso haya ingresado.) Despues, el programa utiliza esta "cadena" (es decir, un trozo de texto) para imprimir un mesaje. 
 
-Lo que se almacenará en `nombre_entrado` es una "cadena", es decir una secuencia de letras, números o símbolos individuales del teclado. De hecho, hemos estado usando "cadenas" todo el tiempo con nuestras declaraciones "imprimir", sin que yo explique nada.
+La diferencia aquí es que el texto que usamos en el mensaje no se conoce antes de ejecutar el programa.
 
-Estas "cadenas" pueden manipularse y combinarse de diversas formas que vamos encontrando poco a poco. Por ahora, debemos tener en cuenta que podemos crear otra cadena agregando cadenas junto con el signo `+`. Cambie el programa anterior al siguiente.
+Podemos pedir dos entradas del usuario, tambien. Guarde y ejecute el programa siguiente en el archivo `entrada_b.py`:
 ```python
-nombre = input( "Entra tu nombre" )
-mensaje = "Hola " + nombre + ", buenas tardes."
-print( mensaje )
-```
-Guarde el programa anterior en el archivo `entradas_b.py` y ejecútelo para ver una sola línea con el nombre que ingresó impreso en la consola, después de haber ingresado su nombre. ¿Qué está sucediendo? La primera línea recopila la entrada y almacena la cadena en la variable `nombre` para que podamos consultarla más tarde. La segunda línea construye una nueva cadena combinando otras 3 cadenas ("Hola", el valor de `nombre_entrado` y "buenas tardes") y almacena el resultado en una variable llamada `mensaje`. La siguiente línea imprime lo que almacenamos en la variable `mensaje`.
+nombre_del_usuario = input( "Tu nombre, por favor:" )
+nombre_del_amigo = input( "El nombre de un amigo, por favor:" )
 
-Añade estas líneas a `entradas_b.py`.
-```python
-segundo_mensaje = "Hasta luego, " + nombre
-print( segundo_mensaje )
+print( nombre_del_amigo, "es un amigo de", nombre_del_usuario )
 ```
-¿Qué piensas tú que sucederá? Decide por ti mismo, ejecuta el programa y descúbrelo.
 
 ## Ejercicios
 
-1. Write a program `entrada_1.py` that first asks the user to enter their name, and then asks the users to enter the number of their DNI. With this, the program should print out the following: 
-```
-I, Juan Rojo, identified by Peruvial DNI number 000000000, 
-do solemnly declare that I am up to no good. 
+1. Create a program in a file `entrada_1.py` that first asks the user to enter their name, and then asks the users to enter the number of their DNI. With this, the program should print out the following: 
+    ```
+    I, Juan Rojo, identified by Peruvian DNI number 000000000, do solemnly declare that I am up to no good. 
 
-Sincerely, Juan Rojo.
-```
-(Of course, the name and number will be what was entered by the user.)
+    Sincerely, Juan Rojo.
+    ```
+(Of course, the name and number in the output will be what was entered by the user.)
 
-2. The behavior of the program `entrada_2.py` below might be a little confusing. Save this program as `entrada_4.py` and run it a few times with different inputs, Explain what is happening what is a possible source of the confusion.
+2. Save the following program in the file `entrada_2.py`, run it, and correct all the errors.
+    ```python
+    color = input( "¿Cuál es tu color favorito?" )
+    input( Cual es tu vegetal favorito )
+    print "Supongo que prefieres que tus", verdura, "sean moradas."
+    ```
+
+3. The behavior of the program below might be a little confusing. Save this program as `entrada_3.py` and run it a few times with different inputs. Explain what is happening 
+and what is a possible source of the confusion.
 ```python
 numero_a = input( "Entra un numero: " )
 numero_b = input( "Entra un otra numero: " )
 total = numero_a + numero_b
-print( "a + b es", total )
+print( "La suma de ellos es ", total )
 ```
 
