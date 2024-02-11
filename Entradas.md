@@ -20,31 +20,27 @@ print( nombre_del_amigo, "es un amigo de", nombre_del_usuario )
 
 ## Ejercicios
 
-1. Create a program in a file `entrada_1.py` that first asks the user to enter their name, and then asks the user to enter their DNI. With this information, the program should print out the following: 
+1. Crea un programa en un archivo llamado `entrada_1.py` que primero solicite al usuario que ingrese su nombre y luego le pida al usuario que ingrese su DNI. Con esta información, el programa deberá imprimir lo siguiente:
     ```
     Yo, Juan Rojo, identificado con DNI peruano número 000000000,
     Declaro solemnemente que no planeo nada bueno.
 
     Atentamente, Juan Rojo.
     ```
-(Of course, the name and number in the output will be what was entered by the user.)
+(Por supuesto, el nombre y número en el resultado serán los que fueron ingresados por el usuario.)
 
-2. Save the following program in the file `entrada_2.py`, run it, and correct all the errors.
-(One of the errors, which Python will not catch, is that we should use the user's favorite
-color, but the program always prints "moradas.")
-to is that This is a little more difficult that usual, because 
+2. Guarde el siguiente programa en el archivo `entrada_2.py`, ejecútelo y corrija todos los errores. (Uno de los errores, que Python no detectará, es que deberíamos usar el color favorito del usuario, pero el programa siempre imprime "moradas").
     ```python
-    color = input( "¿Cuál es tu color favorito?" )
-    verdura = input()
+    color_favorito = input( "¿Cuál es tu color favorito?" )
+    vegetal_favorito = input()
     print( Cual es tu vegetal favorito )
-    print "Supongo que prefieres que tus", verdura, "sean moradas."
+    print "Supongo que prefieres que tus", vegetal_favorito, "sean moradas."
     ```
 
-3. The program below is "correct," but it does not really do what we might expect. Save this program as `entrada_3.py` and run it a few times with different inputs, then explain what maybe confusing.
+3. El programa de abajo es "correcto", pero realmente no hace lo que podríamos esperar. Guarde este programa como entrada_3.py y ejecútelo algunas veces con diferentes entradas, luego explique qué puede ser confuso.
 ```python
 numero_a = input( "Entra un numero: " )
 numero_b = input( "Entra un otra numero: " )
 total = numero_a + numero_b
 print( "La suma de ellos es ", total )
 ```
-
