@@ -1,24 +1,36 @@
-Python incluye un paquete que genera números aleatorios. En particular, randint(a,b) devuelve un entero entre a y b.
+Python incluye un paquete se llama `random` que genera números aleatorios. 
 
-from random import randint, random
+Save this program in `caos_a.py` and run it 10 times. Every time it should print out a different number
+```python
+from random import *
 
-for i in range(10):
-    print( randint(0, 100) )
+print(randint(0, 100))
+```
+En particular, `randint(a,b)` ("random integer" es "entero aleatorio") devuelve un entero entre a y b (inculuye a, per no incluye b). 
 
-Y random() devuelve un número decimal (float) entre 0 y 1.
+Igualmente, `random()` devuelve un número decimal entre 0 y 1. Save the program below in `caos_b.py` and run it to see 10 random decimal numbers.
 
-from random import randint, random
+```python
+from random import *
 
 for i in range(10):
     print(random())
-
+```
 Dicen que solo Dios puede hacer una elección al azar. Bueno, estos números "aleatorios" no son realmente aleatorios, pero a partir de una fórmula que calcula un nuevo número a partir del número anterior, comenzando con un número "semilla". Por lo general, la semilla se basa en el reloj de la computadora cuando se inicia el programa, pero si desea una secuencia de números "aleatorios" que es el mismo cada vez, puede configurar la semilla. Ejecute el siguiente programa varias veces para ver.
 
+```python
 from random import randint, random, seed
 
 seed( 8787 ) # o cualquier numero
 for i in range(10):
     print(random())
+```
+Intente cambiar el número en `seed()` para ver que obtiene una serie diferente de números, aunque será la misma serie cada vez que la ejecute con la misma semilla.
+
+Por cierto, ¿Notas la línea...`seed( 8787 ) # o cualquier numero`? 
+Python ignora todo en cualquier línea
+después del signo `#`. Estos se llaman "comentarios" y pueden
+a veces hacen que el código sea más fácil de leer.
 
 # Ejercicios
 
