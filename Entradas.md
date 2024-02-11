@@ -30,14 +30,17 @@ print( nombre_del_amigo, "es un amigo de", nombre_del_usuario )
 (Of course, the name and number in the output will be what was entered by the user.)
 
 2. Save the following program in the file `entrada_2.py`, run it, and correct all the errors.
+(One of the errors, which Python will not catch, is that we should use the user's favorite
+color, but the program always prints "moradas.")
+to is that This is a little more difficult that usual, because 
     ```python
     color = input( "¿Cuál es tu color favorito?" )
-    input( Cual es tu vegetal favorito )
+    verdura = input()
+    print( Cual es tu vegetal favorito )
     print "Supongo que prefieres que tus", verdura, "sean moradas."
     ```
 
-3. The behavior of the program below might be a little confusing. Save this program as `entrada_3.py` and run it a few times with different inputs. Explain what is happening 
-and what is a possible source of the confusion.
+3. The program below is "correct," but it does not really do what we might expect. Save this program as `entrada_3.py` and run it a few times with different inputs, then explain what maybe confusing.
 ```python
 numero_a = input( "Entra un numero: " )
 numero_b = input( "Entra un otra numero: " )
