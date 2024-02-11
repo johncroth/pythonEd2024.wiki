@@ -1,6 +1,6 @@
 Python incluye un paquete se llama `random` que genera números aleatorios. 
 
-Save this program in `caos_a.py` and run it 10 times. Every time it should print out a different number
+Guarde este programa en `caos_a.py` y ejecútelo 10 veces. Cada vez debería imprimir un número diferente.
 ```python
 from random import *
 
@@ -34,28 +34,17 @@ Estos se llaman "comentarios" y pueden a veces hacen que el código sea más fá
 
 # Ejercicios
 
-1. In the file `caos_1.py`:
-    A. Write a program that prints 6 random integers between 0 and 30
-    B. Change the program to print 6 random integers between 10 and 30
-    C. Change the program to print 6 random even numbers between 20 and 60
-    D. Change the program to print 6 random odd numbers between 25 and 65
+1. En el archivo `caos_1.py`:
+     A. Escriba un programa que imprima 6 números enteros aleatorios entre 0 y 30
+     B. Cambie el programa para imprimir 6 números enteros aleatorios entre 10 y 30
+     C. Cambie el programa para imprimir 6 números pares aleatorios entre 20 y 60
+     D. Cambie el programa para imprimir 6 números impares aleatorios entre 25 y 65
 
-2. This program is meant to print a fixed list of 6 different numbers every time it is run, but instead it prints the same number 6 times. Find, understand, and fix the problem.
+2. Este programa está destinado a imprimir una lista fija de 6 números diferentes cada vez que se ejecuta, pero en cambio imprime el mismo número 6 veces. Encuentre, comprenda y solucione el problema.
     ```python
     from random import *
     for i in range(0,6):
         seed(21234)
         print( El número aleatorio", i, "es", random() )
     ```
-
-1. Paseos aleatorios Utilice "caos4.py". Puedes poner cualquier código dentro de un bucle for. Incluyendo otro bucle `for`, aunque
-necesita usar una variable de índice diferente. Por ejemplo:
-    ```python
-    for i in range(5):
-        for j in range(3):
-            print("Ahora i y j estan", i, "y", j)
-    ```
-    Escriba un programa con gráficos de "tortuga" que realice 10 movimientos hacia adelante de 20 de longitud, con un giro aleatorio hacia
-    la derecha de entre 0 y 360 grados. Luego, coloca este código en un bucle `for` para dibujar 8 de estos "aleatorios".
-    camina", y regresa al centro de la ventana con el comando `goto(0,0)` después de cada caminata. No olvides
-    `importar tortuga` en la primera línea.
+3. Random walks. Random colors. Random placement of objects.
