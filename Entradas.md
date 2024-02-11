@@ -20,11 +20,12 @@ print( nombre_del_amigo, "es un amigo de", nombre_del_usuario )
 
 ## Ejercicios
 
-1. Create a program in a file `entrada_1.py` that first asks the user to enter their name, and then asks the users to enter the number of their DNI. With this, the program should print out the following: 
+1. Create a program in a file `entrada_1.py` that first asks the user to enter their name, and then asks the user to enter their DNI. With this information, the program should print out the following: 
     ```
-    I, Juan Rojo, identified by Peruvian DNI number 000000000, do solemnly declare that I am up to no good. 
+    Yo, Juan Rojo, identificado con DNI peruano número 000000000,
+    Declaro solemnemente que no planeo nada bueno.
 
-    Sincerely, Juan Rojo.
+    Atentamente, Juan Rojo.
     ```
 (Of course, the name and number in the output will be what was entered by the user.)
 
