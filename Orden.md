@@ -1,3 +1,21 @@
+Creating a list with append
+Creating a list from scratch
+Iterating over a list of items with for
+Zip?
+Sorting a list
+Accessing the ith member.
+
+Exercises
+
+Errors: including index out of range.
+sum function
+percentiles of a list
+percentiles of summations of lists of random numbers.
+choosing a random element of a list.
+removing from list.
+
+## Lists  
+
 ## Recopilación de listas de números
 
 Puede crear y almacenar una lista de números aleatorios como esta:
