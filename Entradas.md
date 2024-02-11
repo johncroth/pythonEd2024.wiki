@@ -1,21 +1,22 @@
-Python incluye una función simple `input()` que mostrará un mensaje y luego registrará lo que el usuario escribe, hasta que se presione la tecla `Enter`. Luego *devolverá* lo que el usuario escribió, para que podamos almacenarlo en una variable para usarlo más adelante.
+Python incluye una función sencilla llamada `input()` que muestra un mensaje y luego captura lo que el usuario escribe, hasta que se presiona la tecla Enter. Luego, `input()` devuelve el texto ingresado por el usuario para que podamos almacenarlo en una variable y usarlo después en el programa.
 
 ```python
 nombre_del_usuario = input("Entra tu nombre: ")
 print( "Hola,", nombre_del_usuario, "Buenas tardes" )
 ```
-Copie, pegue, guarde y ejecute este programa en `entrada_a.py`. Haga clic en el cuadro de la consola, escriba su nombre, presione `Enter` y observe la linea impresado después. Intente escribir otras cosas al lado de su nombre.
+Copia, pega y guarda este programa en un archivo llamado `entrada_a.py`. Haz clic en la consola, escribe tu nombre cuando aparezca el mensaje, presiona Enter, y observa la línea que se imprime con tu nombre. Prueba escribiendo otras cosas además de tu nombre.
 
-La primera línea del programa le dice a Python que recopile una línea de entrada de "la consola" y la almacene en la variable llamada (como yo elegí) `nombre_del_usuario`. (Recuarde podemos usar el nombre que elegimos para referirnos a cualquier valor que el uso haya ingresado.) Despues, el programa utiliza esta "cadena" (es decir, un trozo de texto) para imprimir un mesaje. 
+La primera línea le indica a Python que recolecte una entrada del usuario desde la consola y que la almacene en una variable llamada `nombre_del_usuario`. (Podemos elegir cualquier nombre de variable para referirnos al valor ingresado). Luego, el programa utiliza esta variable dentro del texto que se va a imprimir.
 
 La diferencia aquí es que el texto que usamos en el mensaje no se conoce antes de ejecutar el programa.
 
-Podemos pedir dos entradas del usuario, tambien. Guarde y ejecute el programa siguiente en el archivo `entrada_b.py`:
+Podemos pedirle al usuario que ingrese datos múltiples veces también. Guarda y ejecuta el siguiente programa en un archivo llamado `entrada_b.py`:
+
 ```python
-nombre_del_usuario = input( "Tu nombre, por favor:" )
+tu_nombre = input( "Tu nombre, por favor:" )
 nombre_del_amigo = input( "El nombre de un amigo, por favor:" )
 
-print( nombre_del_amigo, "es un amigo de", nombre_del_usuario )
+print( nombre_del_amigo, "es un amigo de", tu_nombre )
 ```
 
 ## Ejercicios
@@ -27,7 +28,7 @@ print( nombre_del_amigo, "es un amigo de", nombre_del_usuario )
 
     Atentamente, Juan Rojo.
     ```
-(Por supuesto, el nombre y número en el resultado serán los que fueron ingresados por el usuario.)
+    (Por supuesto, el nombre y número en el resultado serán los que fueron ingresados por el usuario.)
 
 2. Guarde el siguiente programa en el archivo `entrada_2.py`, ejecútelo y corrija todos los errores. (Uno de los errores, que Python no detectará, es que deberíamos usar el color favorito del usuario, pero el programa siempre imprime "moradas").
     ```python
@@ -38,9 +39,9 @@ print( nombre_del_amigo, "es un amigo de", nombre_del_usuario )
     ```
 
 3. El programa de abajo es "correcto", pero realmente no hace lo que podríamos esperar. Guarde este programa como entrada_3.py y ejecútelo algunas veces con diferentes entradas, luego explique qué puede ser confuso.
-```python
-numero_a = input( "Entra un numero: " )
-numero_b = input( "Entra un otra numero: " )
-total = numero_a + numero_b
-print( "La suma de ellos es ", total )
-```
+    ```python
+    numero_a = input( "Entra un numero: " )
+    numero_b = input( "Entra un otra numero: " )
+    total = numero_a + numero_b
+    print( "La suma de ellos es ", total )
+    ```
