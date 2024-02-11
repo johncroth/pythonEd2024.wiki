@@ -151,35 +151,33 @@ cálculo. Guárdelo como `memoria_3.py` y ejecútelo, luego responda las siguien
 
     C. Modifique el programa para mostrar el saldo después de 2 años. ¿El préstamo se cancela por completo después de 2 años?
 
-    D. Modifique el programa para mostrar el saldo después de 5 años. ¿El préstamo está completamente cancelado después de este 
-período de tiempo? Después exactamente
-¿En cuántos meses se liquida completamente el préstamo? (¿Cómo aparece esto en el resultado?)
+    D. Modifique el programa para mostrar el saldo después de 5 años. ¿El préstamo está completamente 
+cancelado después de este período de tiempo? Después exactamente ¿En cuántos meses se liquida completamente el préstamo? (¿Cómo aparece esto en el resultado?)
 
-    E. Supongamos ahora que el pago mensual fuera 2500 en lugar de 2000. Modifique el programa para reflejar esta diferencia y ejecútelo.
-¿Después de cuántos meses se liquida el préstamo?
+    E. Supongamos ahora que el pago mensual fuera 2500 en lugar de 2000. Modifique el programa para reflejar esta diferencia y ejecútelo. ¿Después de cuántos meses se liquida el préstamo?
 
-    F. Aún utilizando un pago mensual de 2500, ¿qué pasaría si la tasa de interés fuera del 3 por ciento en lugar del 4 por ciento?
-¿Después de cuántos meses se liquida la carga?
+    F. Aún utilizando un pago mensual de 2500, ¿qué pasaría si la tasa de interés fuera del 3 por ciento en lugar del 4 por ciento? ¿Después de cuántos meses se liquida la carga?
 
     G. ¿Qué pasa si no hubiera intereses (es decir, una tasa del 0 por ciento)? ¿Después de cuántos meses se liquida el préstamo? Hay una explicación sencilla de la respuesta en este caso: ¿qué es?
 
-    H. En las primeras preguntas había que modificar el número de meses computados. Esto no fue demasiado difícil, pero la cantidad de meses
-está un poco oculto en la expresión "rango". Mejore esto de la siguiente manera: introduzca una variable `numero_meses` en las primeras líneas del programa para almacenar el número de meses a calcular. Luego use esta variable en la expresión `rango`. Ejecute el programa para confirmar que el cambio funciona, pero
-no modifica la salida.
+    H. En las primeras preguntas había que modificar el número de meses computados. Esto no fue demasiado difícil, pero la cantidad de meses está un poco oculto en la expresión "rango". Mejore esto de la siguiente manera: introduzca una variable `numero_meses` en las primeras líneas del programa para almacenar el número de meses a calcular. Luego use esta variable en la expresión `rango`. Ejecute el programa para confirmar que el cambio funciona, pero no modifica la salida.
 
-5. Supongamos que depositas 10000 en una cuenta bancaria que paga un 4% de interés no compuesto. 
-Entonces, al final de un año, tu saldo sería de 10000 + 10000 * 0.04 = 10400.
+5. Supongamos que depositas 10000 en una cuenta bancaria que paga un 4% de interés "no compuesto."
+Entonces, podemos usar la calculacion muy basica: al final de un año, el saldo sería de 
+`10400 = 10000 + 10000 * 0.04`.
 
-    A. ¿Cuál será el saldo después de 2 años, suponiendo que no agregue ni retire dinero excepto los intereses?
-que se ha acumulado. Simplemente haga este cálculo en papel. (La respuesta es 10816. ¿Por qué es más de 10800?) ¿Cuál será el saldo después de 3 años? Nuevamente, simplemente calcule en papel. (Nosotros dicimos que es "interés compuesto," porque
-estamos ganando interés del deposito original y tambien del interés de los años anteriores.) ()
+    A. ¿Cuál será el saldo después de 2 años, suponiendo que no agregas ni retiras dinero excepto los
+intereses acumulados? Simplemente realiza este cálculo en papel. (La respuesta es 10816. 
+¿Por qué es más de 10800?) ¿Cuál será el saldo después de 3 años? Nuevamente, simplemente calcula 
+en papel. (Nosotros dicimos que este es "interés compuesto," porque
+estamos ganando interés del deposito original y tambien del interés hemos ganado en los años anteriores.)
 
-    B. Escriba un programa Python en `memoria_5.py` que calcule e imprima el saldo de la cuenta después de 1, 2 y 3 años. Hacer
-esto almacenando el valor original en una variable llamada `saldo` y actualizando el valor con `saldo = saldo + ???` donde ??? es
-una expresión simple basada en el cálculo de la parte A.
+    B. Escriba un programa Python en `memoria_5.py` que calcule e imprima el saldo de la cuenta 
+después de 1, 2 y 3 años. Hacer esto almacenando el valor original en una variable llamada 
+`saldo` y actualizando el valor con `saldo = saldo + ???` donde `???` significa una expresión simple 
+basada en el cálculo de la parte A.
 
-6. Interés compuesto con bucle. En `memoria_6.py`, copie y guarde el siguiente código. Luego ajuste el programa para calcular el interés compuesto .
-como en el problema anterior, durante 5 años. Verifique que concuerde con su respuesta anterior durante los primeros 3 años. Luego, modifíquelo para calcular el interés a 10 años. Finalmente, modifíquelo para utilizar una tasa del 5% en lugar del 4%.
+6. *La computacion de interés con bucle.* En el archivo `memoria_6.py`, copie y guarde el siguiente código. Luego, ajuste el programa para calcular el interés compuesto durante 5 años, tal como se hizo en el problema anterior. Verifique que coincida con su respuesta previa para los primeros 3 años. Posteriormente, modifíquelo para calcular el interés a lo largo de 10 años. Finalmente, realice otra modificación para utilizar una tasa del 5% en lugar del 4%.
     ```python
     saldo = 10000
     tasa = .04
@@ -189,6 +187,4 @@ como en el problema anterior, durante 5 años. Verifique que concuerde con su re
         print("Despues", i, "años, el saldo es", saldo)
     ```
 
-From ChatGPT
 
-Interés compuesto con bucle. En el archivo memoria_6.py, copie y guarde el siguiente código. Luego, ajuste el programa para calcular el interés compuesto durante 5 años, tal como se hizo en el problema anterior. Verifique que coincida con su respuesta previa para los primeros 3 años. Posteriormente, modifíquelo para calcular el interés a lo largo de 10 años. Finalmente, realice otra modificación para utilizar una tasa del 5% en lugar del 4%.
