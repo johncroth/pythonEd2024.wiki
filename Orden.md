@@ -14,6 +14,8 @@ percentiles of summations of lists of random numbers.
 choosing a random element of a list.
 removing from list.
 
+magic 8-ball.
+
 ## Lists  
 
 ## Recopilación de listas de números
