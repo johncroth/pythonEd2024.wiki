@@ -78,6 +78,26 @@ elemento de la lista original, después de `cosas[0]` y `cosas[1]`.
 
 # Ejercicios
 
+1. Spam. (Or lists of lists.)Save the following in the file `orden_1.py` 
+```python
+correos = ["george@aol.com", "nadie@example.com", "wilmer@juno.com", "dolores@hotmail.com"]
+
+for email in correos:
+    print( "Querido(a) ", email )
+    print( "Thankyou for using our free application, which lets you watch thousands" )
+    print( "of current movies while encrypting the hard drive on your computer to" )
+    print( "render it useless.")
+    print()
+    print( "Our customer service agents will be happy to decrypt your harddrive for a nominal" )
+    print( "fee. Please call 18005551234 to speak with an agent, and use", email )
+    print( "as your identification." )
+    print( "Thanks!" )
+    print()
+    print( "-------" )
+```
+    A. Add a new email address, in the second position in the list, to the list of emails.
+    B. 
+
 1. Escriba un juego de adivinación simple en el archivo `orden_1.py` comenzando con el siguiente código. Su
 El juego imprimirá una sola línea de instrucciones. Luego, cuatro veces, le pedirá al usuario una pregunta 
 de sí o no con `input().` Después de cada entrada, su programa imprimirá una selección 
