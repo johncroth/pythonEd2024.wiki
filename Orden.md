@@ -4,6 +4,8 @@ Iterating over a list of items with for
 Zip?
 Sorting a list
 Accessing the ith member.
+length of list.
+for loop over lists.
 
 Exercises
 
