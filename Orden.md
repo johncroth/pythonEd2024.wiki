@@ -76,6 +76,24 @@ elemento de la lista original, después de `cosas[0]` y `cosas[1]`.
 
 # Ejercicios
 
+1. Escriba un juego de adivinación simple en el archivo `orden_1.py` comenzando con el siguiente código. Su
+El juego imprimirá una sola línea de instrucciones. Luego, cuatro veces, le pedirá al usuario una pregunta 
+de sí o no con `input().` Después de cada entrada, su programa imprimirá una selección 
+aleatoria de la lista `respuestas` a continuación. Después de la cuarta pregunta, el programa 
+debería imprimir "Hemos terminado". y punto.
+    ```python
+    respuestas = [
+      "Sí, definitivamente.",
+      "No, de ninguna manera.",
+      "Quizás",
+      "No puedo predecirlo en este momento.",
+      "No cuentes con ello.",
+      "No lo veo bien.",
+      "No hay duda al respecto.",
+      "No hay posibilidad.",
+    ]
+    ```
+
 1. En el archivo "caos1.py", escriba un "juego" que mida la capacidad del usuario para presionar la tecla 
 Intro en ritmo, pero que ahora le pide al usuario que presione la tecla Intro 10 veces a un ritmo 
 constante. Almacene el tiempo transcurrido entre cada par de pulsaciones de teclas en una lista. Cuando termine, 
