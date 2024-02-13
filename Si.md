@@ -27,7 +27,7 @@ for i in range(0,1000):
     x = random()
     if x < .5:
         total_small = total_small + 1
-print( total_small, "of 1000 were less than .5")```
+print( total_small, "of 1000 were less than .5")
 ```
 Remember, `random()` returns a number between 0 and 1. We check if this number is less than `.5`, and 
 if so, we add one to the value of `total_small.` We expect roughly, but not exactly, half of the random
@@ -54,16 +54,18 @@ else
 4. A. Save the program below to `si_4.py`, run it, and correct the errors one by one.
     ```python
     nombres = [ "Alicia", "Benjamin", "Carlos", "Diana", "Elvis" ]
-    edads = [17, 23, 16, 24, 18
+    edads = 17, 23, 16, 24, 18
     ciudades = [ "Calca", "Lamay", Lamay, "Calca", "Calca" ]
 
-    for i in range(0, len(nombres)):
+
+    num_personas = len(nombres)
+    for i in range(0, num_personas):
         if edads[i] >= 18:
-            print(nombres(i), "puede votar")
+            print(nombres[i], "puede votar en", ciudades[i])
     ```
 
-    B. The program contains the names of 5 people, and their respective ages, and cities. Add two
-people to the program, who both live in Calca, and give them ages so that one can vote and the other
-can not.
+    B. The program contains the names of 5 people, and their respective ages, and cities, and prints
+out those who are old enough to vote. Add two people to the program, who both live in Calca, and give 
+them ages so that one can vote and the other can not.
 
     C. Change the program to output only the names of people in the list who can vote in Calca.
