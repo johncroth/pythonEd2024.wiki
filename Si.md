@@ -1,6 +1,7 @@
-Programs need to alter their behavior based on user inputs. Python does this with the
-`if...else` construction. Save and run the first below example in `si_a.py`. Try
-it with various passwords, including "python."
+Programs need to alter their behavior based on other conditions: user actions,
+time of day, Internet availability, etc. In Python, at the most basic level, we use
+with the construction `if...else:` ("if...or else:"). Save and run the first example below in
+`si_a.py`. Try it with multiple passwords, including "python".
 
 ```python
 entrada = input("Introduce la contraseña: ")
@@ -9,49 +10,51 @@ if entrada == "python":
 else:
    print( entrada, "is incorrecto, chau." )
 ```
-(The translation from English to Spanish of "if...else" would be "si ... o si no.") The tricky thing
-to see in the code is the double equal sign `==`. The program looks up the value stored
-in the variable `entrada` and asks if it has the value `python`; if it does, the 
-code block after the `if` is run; if not, the block under the `else` is run.
+(La traducción del inglés al español de "if...else" sería "si... o si no").
+Lo que se ve en el código es el doble signo igual `==`. El programa busca el valor almacenado.
+en la variable `entrada` y pregunta si tiene el valor `python`; si es así, el
+bloque de código después de ejecutar "if"; de lo contrario, se ejecuta el bloque debajo de "else".
 
-The double equal sign `==` makes a comparison; it has nothing in common with the single equal sign `=` 
-we have been using to give values to variables. Well, nothing except for the fact that they look 
-very similar; this is a common error, so watch out.
+El doble signo igual `==` hace una comparación; no tiene nada en común con el signo igual único `=`
+hemos estado usando para dar valores a las variables. Bueno, nada excepto el hecho de que parecen
+muy similar; Este es un error común, así que ten cuidado.
 
-## Comparisons with numbers
+## Cómo comparar números
 
-Save this as `si_b.py` and run it several times.
+Guarde lo siguiente en `si_b.py` y ejecútelo varias veces.
 ```python
-total_small = 0
+pequenos = 0
 for i in range(0,1000):
     x = random()
     if x < .5:
-        total_small = total_small + 1
-print( total_small, "of 1000 were less than .5")
+        pequenos = pequenos + 1
+print( total_small, "de 1000 estaba menos que .5")
 ```
-Remember, `random()` returns a number between 0 and 1. We check if this number is less than `.5`, and 
-if so, we add one to the value of `total_small.` We expect roughly, but not exactly, half of the random
-numbers will be less than .5.
+Recuerde, `random()` devuelve un número entre 0 y 1. Comprobamos si este número es menor que `.5` y
+si es así, agregamos uno al valor de `pequenos`. Esperamos aproximadamente, pero no exactamente, la mitad de los resultados aleatorios.
+los números serán menores que .5.
 
-You can use `<` and `>` for "less than" and "greater than", as well as `<=` and `>=` for "less than or equal to" and "greater than or equal to". You can use `==` as well, although that makes more sense 
-for integers. Also note that `!=` stands for "not equals." 
+Puede usar `<` y `>` para "menor que" y "mayor que", así como `<=` y `>=` para "menor o igual que" y "mayor o igual que". 
+También puedes usar `==`, aunque eso tiene más sentido. para números enteros. También tenga en cuenta que `!=` significa 
+"no iguales".
 
 # Ejercicios
 
-1. Find and correct the errors.
-`python
+1. Guarde en `si_1.py`, ejecute y corrija los errores
+```python
 contraseña == "foo"
 entrada = input("Introduce la contraseña: ")
 if entrada = contraseña:
    print( "Correcto, continua.")
 else
    print( entrada, "is incorrecto, chau." )
+```
 
-2. Write a program in the file `si_2.py` that counts the number of times in 1000 that `randint(0,10)` returns `2`
+2. Escriba un programa en el archivo `si_2.py` que cuente el número de veces entre 1000 que `randint(0,10)` devuelve `2`
 
-3. Write a program in the file `si_3.py` that counts the number of times in 1000000 that `randint(0,10) is less than or equal to `3`
+3. Escriba un programa en el archivo `si_3.py` que cuente el número de veces en 1000000 que `randint(0,10) es menor o igual a `3`
 
-4. A. Save the program below to `si_4.py`, run it, and correct the errors one by one.
+4. A. Guarde el siguiente programa en `si_4.py`, ejecútelo y corrija los errores uno por uno.
     ```python
     nombres = [ "Alicia", "Benjamin", "Carlos", "Diana", "Elvis" ]
     edads = 17, 23, 16, 24, 18
@@ -64,8 +67,8 @@ else
             print(nombres[i], "puede votar en", ciudades[i])
     ```
 
-    B. The program contains the names of 5 people, and their respective ages, and cities, and prints
-out those who are old enough to vote. Add two people to the program, who both live in Calca, and give 
-them ages so that one can vote and the other can not.
+    B. El programa contiene los nombres de 5 personas, y sus respectivas edades, ciudades e impresiones.
+excluir a aquellos que tienen edad suficiente para votar. Añade dos personas al programa, que vivan en Calca, y dale
+les envejecen para que uno pueda votar y el otro no.
 
-    C. Change the program to output only the names of people in the list who can vote in Calca.
+    C. Cambie el programa para generar solo los nombres de las personas en la lista que pueden votar y tambien viven en Calca.
