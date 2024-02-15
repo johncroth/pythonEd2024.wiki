@@ -6,6 +6,7 @@ Sorting a list
 Accessing the ith member.
 length of list.
 for loop over lists.
+lists as a funny way to name variables.
 
 Exercises
 
@@ -17,8 +18,6 @@ choosing a random element of a list.
 removing from list.
 
 magic 8-ball.
-
-## Lists  
 
 ## Recopilación de listas de números
 
@@ -34,30 +33,40 @@ print(numeros)
 ```
 Save this program in `caos_a.py` and run it. In this program:
 * We assign `numeros` a new empty list (denoted `[]`) 
-* Then, 10 times, we `append` (add to the end) a random integer to this list. 
+* Then, 10 times, we `append` (add to the end of the list) a random integer. 
 * Finally, we print the list to the console.
 
 Of course, we can put any numbers we like in the list. Add the following lines to `caos_a.py` and run it.
 ```python
-veinte_numeros = []
+mas_numeros = []
 for i in range( 20 ):
-    veinte_numeros.append(100 - 5 * i)
+    mas_numeros.append(100 - 5 * i)
     
-print(veinte_numeros)
+print(mas_numeros)
 ```
 Muy a menudo, la lista representará datos recopilados de alguna fuente y querrá analizar estos datos.
 Para hacerlo, a menudo necesitamos ordenar los elementos de la lista.
 
+## Creating lists directly
+
+Save and run the following program in `orden_b.py`. 
+```python
+cosas = [2,8,3.5,14,2]
+print("Las cosas son", cosas)
+```
+Anything that can be stored in a variable can be stored in a list.
+
+
 ## Listas ordenadas
 
-La función `sorted` ("ordenado") crea una nueva lista con los mismos elementos en un orden diferente:
+La función `sorted` ("ordenado") crea una nueva lista con los mismos elementos en un orden diferente. Add
+the following lines to `orden_b.py` and run it and note the output.
 ```python
 cosas = [2,8,3.5,14,2]
 cosas_en_orden = sorted(cosas)
 print("Original", cosas)
 print("Ordenado", cosas_en_orden)
 ```
-Copy and save this program to `caos_b.py` and run it to see that it sorts the list of numbers.
 
 ## Extraer datos de una lista.
 
@@ -78,7 +87,7 @@ elemento de la lista original, después de `cosas[0]` y `cosas[1]`.
 
 # Ejercicios
 
-1. Spam. (Or lists of lists.)Save the following in the file `orden_1.py` 
+1. Spam. Save the following in the file `orden_1.py` 
 ```python
 correos = ["george@aol.com", "nadie@example.com", "wilmer@juno.com", "dolores@hotmail.com"]
 
@@ -87,16 +96,12 @@ for email in correos:
     print( "Thankyou for using our free application, which lets you watch thousands" )
     print( "of current movies while encrypting the hard drive on your computer to" )
     print( "render it useless.")
-    print()
-    print( "Our customer service agents will be happy to decrypt your harddrive for a nominal" )
-    print( "fee. Please call 18005551234 to speak with an agent, and use", email )
-    print( "as your identification." )
     print( "Thanks!" )
     print()
     print( "-------" )
 ```
     A. Add a new email address, in the second position in the list, to the list of emails.
-    B. 
+    B.  
 
 1. Escriba un juego de adivinación simple en el archivo `orden_1.py` comenzando con el siguiente código. Su
 El juego imprimirá una sola línea de instrucciones. Luego, cuatro veces, le pedirá al usuario una pregunta 
@@ -116,7 +121,7 @@ debería imprimir "Hemos terminado". y punto.
     ]
     ```
 
-1. En el archivo "caos1.py", escriba un "juego" que mida la capacidad del usuario para presionar la tecla 
+1. En el archivo "orden_1.py", escriba un "juego" que mida la capacidad del usuario para presionar la tecla 
 Intro en ritmo, pero que ahora le pide al usuario que presione la tecla Intro 10 veces a un ritmo 
 constante. Almacene el tiempo transcurrido entre cada par de pulsaciones de teclas en una lista. Cuando termine, 
 muestre la lista de tiempos entre pulsaciones, y luego también el menor y el mayor de estos valores. 
@@ -138,8 +143,8 @@ Mas o menos como esto:
     El mas largo era  0.8117647171020508
     ```
 
-2. En "kaos2.py", escriba un programa que calcule el promedio (también conocido como "media aritmética") de 10 números 
-aleatorios entre 0 y 100. Pero primero, escribe cuál esperas que sea el valor de este promedio, aproximadamente.
+2. En "orden_3.py", escriba un programa que calcule el promedio (también conocido como "media aritmética") 
+de 10 números aleatorios entre 0 y 100. 
 
 
 3. Más bucles anidados. Utilice el archivo "caos3.py".
