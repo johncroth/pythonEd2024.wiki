@@ -18,10 +18,10 @@ Podemos ver esto un poco más claro si cambiamos los valores:
 ```python
 nombre_del_producto = "Mangos"
 precio = 10
-print( "El nombre del producto es", nombre_de_producto, "y el precio es", precio)
+print( "El nombre del producto es", nombre_del_producto, "y el precio es", precio)
 nombre_del_producto = "Chirimoya"
 precio = 12
-print( "El nombre del producto es", nombre_de_producto, "y el precio es", precio)
+print( "El nombre del producto es", nombre_del_producto, "y el precio es", precio)
 ```
 Verás:
 ```
@@ -71,7 +71,8 @@ platanitos = 0.5 * 16
 total = manzanas + platanitos + naranjas
 print( "El costo total es", total )
 ```
-El `*` significa multiplicación. Las primeras 3 líneas almacenan el costo de cada tipo de artículo (haciendo la multiplicación básica)
+Guarde y ejecute como `memoria_b.py`. En este programa,
+el `*` significa multiplicación. Las primeras 3 líneas almacenan el costo de cada tipo de artículo (haciendo la multiplicación básica)
 y la cuarta línea suma el valor almacenado en estas tres variables y lo almacena en una cuarta variable, "total".
 Imprimimos el valor de "total" en la última línea. Con un poco de práctica, descubrirás que es más fácil leer y escribir.
 el programa que la explicación en lenguaje sencillo del cálculo.
