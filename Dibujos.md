@@ -65,6 +65,7 @@ la parte superior e inferior son 3 veces más largas que los lados.
     left(90)
     forward(80)
     left(90)
+    forward(80)
     ```
     Deberías ver a la tortuga dibujar un cuadrado. ¿Cuál es la diferencia con el programa anterior? ¿Qué significa la palabra `left`
 de ingles en español?
