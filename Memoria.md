@@ -163,22 +163,20 @@ cancelado después de este período de tiempo? Después exactamente ¿En cuánto
 
     H. En las primeras preguntas había que modificar el número de meses computados. Esto no fue demasiado difícil, pero la cantidad de meses está un poco oculto en la expresión "rango". Mejore esto de la siguiente manera: introduzca una variable `numero_meses` en las primeras líneas del programa para almacenar el número de meses a calcular. Luego use esta variable en la expresión `rango`. Ejecute el programa para confirmar que el cambio funciona, pero no modifica la salida.
 
-5. Supongamos que depositas 10000 en una cuenta bancaria que paga un 4% de interés "no compuesto."
+4. Supongamos que depositas 10000 en una cuenta bancaria que paga un 4% de interés anual "no compuesto."
 Entonces, podemos usar la calculacion muy basica: al final de un año, el saldo sería de 
 `10400 = 10000 + 10000 * 0.04`.
 
-    A. ¿Cuál será el saldo después de 2 años, suponiendo que no agregas ni retiras dinero excepto los
-intereses acumulados? Simplemente realiza este cálculo en papel. (La respuesta es 10816. 
-¿Por qué es más de 10800?) ¿Cuál será el saldo después de 3 años? Nuevamente, simplemente calcula 
-en papel. (Nosotros dicimos que este es "interés compuesto," porque
+    A. Realice el siguiente cálculo a mano, sin utilizar Python. ¿Cuál será el saldo después de 2 años, suponiendo que no agregas ni retiras dinero excepto los intereses acumulados? Simplemente realiza este cálculo en papel. (La respuesta es 10816. 
+¿Por qué es más de 10800?) ¿Cuál será el saldo después de 3 años? (Nosotros dicimos que este es "interés compuesto," porque
 estamos ganando interés del deposito original y tambien del interés hemos ganado en los años anteriores.)
 
-    B. Escriba un programa Python en `memoria_5.py` que calcule e imprima el saldo de la cuenta 
+    B. Escriba un programa Python en `memoria_4.py` que calcule e imprima el saldo de la cuenta 
 después de 1, 2 y 3 años. Hacer esto almacenando el valor original en una variable llamada 
 `saldo` y actualizando el valor con `saldo = saldo + ???` donde `???` significa una expresión simple 
 basada en el cálculo de la parte A.
 
-6. *La computacion de interés con bucle.* En el archivo `memoria_6.py`, copie y guarde el siguiente código. Luego, ajuste el programa para calcular el interés compuesto durante 5 años, tal como se hizo en el problema anterior. Verifique que coincida con su respuesta previa para los primeros 3 años. Posteriormente, modifíquelo para calcular el interés a lo largo de 10 años. Finalmente, realice otra modificación para utilizar una tasa del 5% en lugar del 4%.
+5. *La computacion de interés con bucle.* En el archivo `memoria_5.py`, copie y guarde el siguiente código. Luego, ajuste el programa para calcular el interés compuesto durante 5 años, tal como se hizo en el problema anterior. Verifique que coincida con su respuesta previa para los primeros 3 años. Posteriormente, modifíquelo para calcular el interés a lo largo de 10 años. Finalmente, realice otra modificación para utilizar una tasa del 5% en lugar del 4%.
     ```python
     saldo = 10000
     tasa = .04
