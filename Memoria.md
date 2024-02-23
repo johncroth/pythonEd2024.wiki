@@ -127,7 +127,7 @@ años a una edad en días) y ejecutarlo.
     ```
     A. Uno por uno, busque y corrija los 3 errores del programa.
 
-    B. Leyendo el programa y el resultado, explica brevemente qué hace la línea `nombre completo = nombres + " " + apellidos`.
+    B. Leyendo el programa y el resultado, explica brevemente qué hace la línea `nombre_completo = nombres + " " + apellidos`.
 
 3. *Amortización del préstamo.* Cuando alguien pide dinero prestado (Por ejemplo 100000 soles) existe un acuerdo de que el prestamista
 recibirá intereses (por ejemplo, 4% anual, que se acumula cada mes) y el prestatario pagará una cantidad fija (por ejemplo,
