@@ -6,7 +6,7 @@ guarde y ejecute el siguiente programa en `memoria_a.py`:
 ```python
 nombre_del_producto = "Mangos"
 precio = 10
-print( "El nombre del producto es", nombre_de_producto, "y el precio es", precio)
+print( "El nombre del producto es", nombre_del_producto, "y el precio es", precio)
 ```
 Aquí, `nombre_del_producto` es un nombre que hace referencia a una determinada ubicación en la memoria de la computadora, y
 Puedes almacenar cualquier valor que desees en esta ubicación. La primera línea almacena una *cadena* (de letras) "Mangos" en
