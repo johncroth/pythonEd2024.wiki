@@ -28,7 +28,7 @@ Vez numero 4 en processo
 ## El nombre de la variable son tu elección.
 
 ¿Por qué la letra `i` en `for i in range(0,5):` y no alguna otra letra? Bueno, no hay nada especial en la letra "i" excepto que es la que yo elegí. Lo siguiente funciona exactamente igual:
- ```python
+```python
 for j in range(0,5):
     print( "Vez numero", j, "en proceso" )
 ```
@@ -55,7 +55,7 @@ valor.
             print( "Como se llama?" )
  
      print( "Bienvenidos a todos nuestros concursantes" )
-```
+    ```
 
 2.  A. Copie el programa completo anterior como `otra_vez_2.py` y el mensaje de "Hola concursante numero X" a "Jugador X, benvenido(a)". (Por supuesto, uso "X" para representar el número del jugador.
      
