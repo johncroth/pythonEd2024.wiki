@@ -121,8 +121,10 @@ debería imprimir "Hemos terminado". y punto.
     ]
     ```
 
+    B. Remove the last 3 items from the list of responses. Run the program at least 3 times. Does the program still work? 
+
 1. En el archivo "orden_1.py", escriba un "juego" que mida la capacidad del usuario para presionar la tecla 
-Intro en ritmo, pero que ahora le pide al usuario que presione la tecla Intro 10 veces a un ritmo 
+`Enter` en ritmo, pero que ahora le pide al usuario que presione la tecla Intro 10 veces a un ritmo 
 constante. Almacene el tiempo transcurrido entre cada par de pulsaciones de teclas en una lista. Cuando termine, 
 muestre la lista de tiempos entre pulsaciones, y luego también el menor y el mayor de estos valores. 
 Mas o menos como esto:
@@ -142,6 +144,9 @@ Mas o menos como esto:
     El mas corto era  0.6637749671936035
     El mas largo era  0.8117647171020508
     ```
+
+    Break into steps. Step 1, append the times to a list and print out the list. Step 2. Sort the list, and print out the longest
+and smallest times. Step 3. Find the median time. Step 4 Add all then numbers in the list, and print out the average time.
 
 2. En "orden_3.py", escriba un programa que calcule el promedio (también conocido como "media aritmética") 
 de 10 números aleatorios entre 0 y 100. 
