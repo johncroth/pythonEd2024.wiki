@@ -45,6 +45,7 @@ Estos se llaman "comentarios" y pueden a veces hacen que el código sea más fá
     from random import *
     for i in range(0,6):
         seed(21234)
-        print( El número aleatorio", i, "es", random() )
+        print( "El siguinte numero aleatorio", i, "es", random() )
     ```
 3. Random walks. Random colors. Random placement of objects.
+
