@@ -6,7 +6,7 @@ from random import *
 
 print(randint(0, 100))
 ```
-En particular, `randint(a,b)` ("random integer" es "entero aleatorio") devuelve un entero entre a y b (inculuye a, per no incluye b). 
+En particular, `randint(a,b)` ("random integer" es "entero aleatorio") devuelve un entero entre a y b (inculuye a y b). 
 
 Igualmente, `random()` devuelve un número decimal entre 0 y 1. Guarde el programa a continuación en `caos_b.py` y ejecútelo para ver 7 números decimales aleatorios.
 
