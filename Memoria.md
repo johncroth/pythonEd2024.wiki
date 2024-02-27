@@ -1,8 +1,20 @@
 Una computadora contiene una cierta cantidad de memoria. Los programas utilizan esta memoria para hacer su trabajo mientras se ejecutan.
 En Python, es sencillo almacenar cosas en parte de esta memoria y leerlas nuevamente más tarde.
 
+Ya hemos visto un ejemplo, la *variable de bucle* que almacena el número de la iteración actual a través de un bucle:
+Guarde y ejecute este programa como `memoria_a.py`:
+```python
+for i in range(0,5):
+    print( "El valor de la variable de bucle es", i )
+```
+En el bucle `for`, Python reserva una pequeña porción de memoria bajo el nombre de la variable del bucle `i` y la actualiza con
+el número de veces que pasa por el bucle. Las declaraciones `print` leen el valor almacenado en esta ubicación y construyen y
+muestra un mensaje de ese valor.
+
+## Tu propias variables
+
 Para poner algo en la memoria, crea un nombre para una *variable* y "almacena" un valor en ella usando el signo `=`. Por ejemplo,
-guarde y ejecute el siguiente programa en `memoria_a.py`:
+guarde y ejecute el siguiente programa en `memoria_b.py`:
 ```python
 nombre_del_producto = "Mangos"
 precio = 10
@@ -29,23 +41,11 @@ El nombre del producto es Mangos y el precio es 10
 El nombre del producto es Chrimioya y el precio es 12
 ```
 Las líneas que imprime el programa son diferentes, aunque las dos declaraciones `print` son idénticas,
-porque cada vez que la declaración "imprimir" busca los valores almacenados en la memoria de la computadora. Líneas 4 y 5
-cambian los valores de las variables, es decir, ponen nuevos valores en lugar de los antiguos
+porque cada vez que la declaración `print` busca los valores almacenados en la memoria de la computadora. Líneas 4 y 5
+actualizan los valores de las variables, es decir, ponen nuevos valores en lugar de los antiguos
 almacenados en esos lugares de la memoria.
 
-### Revisión de variables de bucle
-
-Ya hemos visto una variable en lecciones anteriores: la *variable de bucle*, como en este programa.
-(guardar y ejecutar como `memoria_b.py`)
-```python
-for i in range(0,5):
-    print( i )
-```
-Como antes, `i` se refiere a una determinada ubicación única en la memoria, el bucle `for` sucesivamente
-almacena diferentes valores en esta ubicación cada vez que se ejecuta, y cada vez que se lee la declaración "imprimir"
-el valor almacenado en la ubicación `i` y lo imprime.
-
-Recuerde, el nombre de la variable del bucle es su elección. De hecho, ¡esto es cierto para todas las variables! Este programa
+El nombre de la variable del bucle es su elección. De hecho, ¡esto es cierto para todas las variables! Este programa
 ```python
 producto = "Mangos"
 costo = 10
@@ -90,6 +90,8 @@ total = total - total * descuento
 print( "El costo total despues del descuento es", total )
 ```
 La penúltima línea puede parecer un poco extraña, pero es muy común en todos los lenguajes informáticos. Todo lo que está en el lado derecho del signo `=` sucede primero: Python leerá el valor de `total`, le restará el (mismo) valor de `total` multiplicado por 10% y luego almacenará ese nuevo valor en el mismo lugar desde donde leemos "total". El cálculo en el lado derecho del signo `=` ocurre primero; el valor de "total" se *actualiza* sólo después.
+
+## Variables del acumulador
 
 Podemos aprovechar esta actualización para hacer algunos cálculos inusuales. Por ejemplo, ¿cuál es la suma de todos los números entre 0 y 5?
 Bueno, es `5 + 4 + 3 + 2 + 1 + 0` que es, um, 15. (Guarde y ejecute lo siguiente como `memoria_d.py`)
