@@ -52,6 +52,8 @@ draw each successive square at a random point of the window.
 
      G. There is a line connecting each square. How can you change the program so these lines do not appear?
 
+     H. Change the program so that each square is not just any color, but a random shade of green.
+
 2. Random walk. The following program draws a path with 10 line segments, turning 10 degrees each time. 
 
     A. Modify the program so that it takes a random turn between 90 and 90 degrees each step. Run this program
