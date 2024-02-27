@@ -13,39 +13,54 @@ Igualmente, `random()` devuelve un número decimal entre 0 y 1. Guarde el progra
 ```python
 from random import *
 
-for i in range(0,7):
+or i in range(0,7):
     print(random())
 ```
-Dicen que solo Dios puede hacer una elección al azar. Bueno, estos números "aleatorios" no son realmente aleatorios, pero a partir de una fórmula que calcula un nuevo número a partir del número anterior, comenzando con un número "semilla". Por lo general, la semilla se basa en el reloj de la computadora cuando se inicia el programa, pero si desea una secuencia de números "aleatorios" que es el mismo cada vez, puede configurar la semilla. Ejecute el siguiente programa `caos_c.py` varias veces para ver.
 
-```python
-from random import random, seed
-
-seed( 8787 ) # o cualquier numero
-for i in range(0,7):
-    print(random())
-```
-Intente cambiar el número en `seed()` para ver que obtiene una serie diferente de números, aunque será la misma serie cada vez que la ejecute con la misma semilla.
-
-Por cierto, ¿Notas esta línea?
-```seed( 8787 ) # o cualquier numero``` 
-Python ignora todo en cualquier línea después del signo `#`. 
-Estos se llaman "comentarios" y pueden a veces hacen que el código sea más fácil de leer.
 
 # Ejercicios
 
 1. En el archivo `caos_1.py`:
+
      A. Escriba un programa que imprima 6 números enteros aleatorios entre 0 y 30
+
      B. Cambie el programa para imprimir 6 números enteros aleatorios entre 10 y 30
+
      C. Cambie el programa para imprimir 6 números pares aleatorios entre 20 y 60
+
      D. Cambie el programa para imprimir 6 números impares aleatorios entre 25 y 65
 
-2. Este programa está destinado a imprimir una lista fija de 6 números diferentes cada vez que se ejecuta, pero en cambio imprime el mismo número 6 veces. Encuentre, comprenda y solucione el problema.
-    ```python
-    from random import *
-    for i in range(0,6):
-        seed(21234)
-        print( "El siguinte numero aleatorio", i, "es", random() )
-    ```
+2. Colors. The following turtle program draws a filled red square. The `begin_fill()` and `end_fill()` operations that
+control this are part of the `turtle` package. Copy it into `caos_2.py` and run it.
+
+     A. The square is red thanks to the `color(1,0,0)` operation. Colors are expressed as a combination
+of amounts of red, green and blue light, with `1` representing all the light of that color, and 0 representing
+no light of that color. Change the color command to `color(.7, 0, 0)` and describe the difference.
+
+     B. Change the program to draw a blue square instead of dark red. 
+
+     C. Change the program to draw a yellow square. (Yellow is a combination of red and green light.)
+
+     D. Change the program to pick a random color, using the `random()` command to pick 3 different random
+numbers between 0 and 1
+
+     E. Enclose the principal part of the program in a `for` loop so the program to draw 10 squares of random colors, 
+one on top of each other.
+
+     F. The function `goto(x,y)` moves the turtle to a given point of the screen described by `x` and `y`. (The English phrase "Go to" could be translated as "va a")  For now, the integers x and y should be between -200 and 200. Insert a `goto` command in the program to
+draw each successive square at a random point of the window.
+
+     G. There is a line connecting each square. How can you change the program so these lines do not appear?
+
+2. Random walk. The following program draws a path with 10 line segments, turning 10 degrees each time. 
+
+    A. Modify the program so that it takes a random turn between 90 and 90 degrees each step. Run this program
+several times.
+
+    B. Add another `for` loop outside of the one above to draw 10 paths. 
+
+
+3. Random color in random walk.
+
 3. Random walks. Random colors. Random placement of objects.
 
