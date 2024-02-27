@@ -37,9 +37,9 @@ control this are part of the `turtle` package. Copy it into `caos_2.py` and run 
 of amounts of red, green and blue light, with `1` representing all the light of that color, and 0 representing
 no light of that color. Change the color command to `color(.7, 0, 0)` and describe the difference.
 
-     B. Change the program to draw a blue square instead of dark red. 
+     B. Change the program to draw a dark blue square instead of dark red. 
 
-     C. Change the program to draw a yellow square. (Yellow is a combination of red and green light.)
+     C. Change the program to draw a bright yellow square. (Yellow is a combination of red and green light.)
 
      D. Change the program to pick a random color, using the `random()` command to pick 3 different random
 numbers between 0 and 1
