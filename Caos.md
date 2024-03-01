@@ -17,6 +17,7 @@ or i in range(0,7):
     print(random())
 ```
 
+Recuerde: para usar `random` y `randomint` necesita importar el paquete `random` con `from` al inicio de su programa.
 
 # Ejercicios
 
