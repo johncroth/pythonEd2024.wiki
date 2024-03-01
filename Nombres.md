@@ -86,4 +86,68 @@ print( "Costo total será", costo_total )
 ```
 
 
+# Exercises
 
+1. Cambiando el valor de `velocidad` en `nombres_a.py`, completa la siguiente tabla. ¿Cuál de estas velocidades
+tiene el menor costo de tiempo?
+
+| Velocidad | Costo de tiempo |
+|-----------|-----------------|
+| 60        |       |
+| 70        |       |
+| 80        |       |
+| 90        |       |
+
+2.Cambiando el valor de `velocidad` en `nombres_b.py`, completa la siguiente tabla. ¿Cuál de estas velocidades
+¿Tiene el costo de combustible más bajo?
+
+| Velocidad | Costo de combustible |
+|-----------|----------------------|
+| 50        |       |
+| 60        |       |
+| 70        |       |
+| 80        |       |
+
+3. Como arriba, cambia el valor de `velocidad` en `nombres_c.py` para completar la siguiente tabla. Cual
+¿De estas velocidades tiene el costo total más bajo?
+
+| Velocidad | Costo |
+|-----------|-------|
+| 60        |       |
+| 70        |       |
+| 80        |       |
+| 85        |       |
+| 90        |       |
+| 100       |       |
+
+4. Supongamos que ahora solo les pagamos a los conductores 20 soles la hora. Cambie `nombres_c.py` en consecuencia y complete la tabla a continuación. ¿Cuál de estas velocidades tiene el costo total más bajo? ¿Tiene sentido que sea diferente al ejercicio 3?
+
+| Velocidad | Costo |
+|-----------|-------|
+| 60        |       |
+| 70        |       |
+| 80        |       |
+| 85        |       |
+| 90        |       |
+| 100       |       |
+
+4. Supongamos que compramos 6 manzanas a 1,5 soles cada una, 8 naranjas a 2 soles cada una y 16 plátanos a 1/2 soles cada una.
+cada. Podemos calcular el coste total así:
+    ```python
+    manzanas = 1.5 * 6
+    naranjas = 2 * 8
+    platanitos = 0.5 * 16
+    total = manzanas + platanitos + naranjas
+    print( "El costo total es", total )
+    ```
+
+    A. Guarda este programa en el archivo `nombres_4.py` y ejecútalo. ¿Cúal es el costo total?
+
+    B. Supongamos que compramos 8 manzanas en lugar de 6. Cambie el programa para reflejar esto y ejecútelo para calcular el nuevo total.
+
+    C. Continuando con la parte B, ¿y si las naranjas costaran 2,5 soles cada una?
+
+    D. Finalmente queremos comprar también 1,5 kg de chirimoya a 8 soles el kg. Aumente el programa en consecuencia.
+
+5. Compraste snacks para una reunión de 12 personas: 2/3 kg de maná a 10 soles/kg, un paquete de chulpi a 11 soles, 3 tortas a 7 soles cada una,
+y 12 botellas de refresco a 1,5 soles cada una. Escribe un programa `memoria_5.py` que calcule e imprima el costo total de los snacks y también el costo por persona. Su programa debe utilizar nombres de variables significativos para que sea fácil de entender, y los mensajes que imprima el programa deben ser fáciles de leer, no solo números sin contexto.
