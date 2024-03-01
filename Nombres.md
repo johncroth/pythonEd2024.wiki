@@ -151,3 +151,19 @@ cada. Podemos calcular el coste total así:
 
 5. Compraste snacks para una reunión de 12 personas: 2/3 kg de maná a 10 soles/kg, un paquete de chulpi a 11 soles, 3 tortas a 7 soles cada una,
 y 12 botellas de refresco a 1,5 soles cada una. Escribe un programa `memoria_5.py` que calcule e imprima el costo total de los snacks y también el costo por persona. Su programa debe utilizar nombres de variables significativos para que sea fácil de entender, y los mensajes que imprima el programa deben ser fáciles de leer, no solo números sin contexto.
+
+6. Copie y pegue el siguiente código en un nuevo archivo `nombres_6.py` (que está destinado aproximadamente a convertir una edad en
+años a una edad en días) y ejecutarlo.
+    ```python
+    nombres = "Lionel Andrés"
+    apellidos "Messi Cuccittini"
+    edad = 37
+
+    nombre_completo = nombres + " " + apellidos
+    edad_en_dias = 365 x edad
+
+    print( nombre_completo, "ha vivido mas que" edad_en_dias, "dias" )
+    ```
+    A. Uno por uno, busque y corrija los 3 errores del programa.
+
+    B. Leyendo el programa y el resultado, explica brevemente qué hace la línea `nombre_completo = nombres + " " + apellidos`.
