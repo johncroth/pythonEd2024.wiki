@@ -30,29 +30,41 @@ or i in range(0,7):
 
      D. Cambie el programa para imprimir 6 números impares aleatorios entre 25 y 65
 
-2. Colors. The following turtle program draws a filled red square. The `begin_fill()` and `end_fill()` operations that
-control this are part of the `turtle` package. Copy it into `caos_2.py` and run it.
+2. *Colores.* El siguiente programa de tortuga dibuja un cuadrado sólido de color púrpura oscuro; cópielo en `caos_2.py` y ejecútelo.
+Las operaciones `begin_fill()` y `end_fill()` que controlan esto son parte del paquete `turtle`.
+    ```python
+    from turtle import *
 
-     A. The square is red thanks to the `color(1,0,0)` operation. Colors are expressed as a combination
-of amounts of red, green and blue light, with `1` representing all the light of that color, and 0 representing
-no light of that color. Change the color command to `color(.7, 0, 0)` and describe the difference.
+    color(.7, 0, .7) 
+    begin_fill()
+    for i in range(0,4):
+        forward(80)
+        right(90)
+    end_fill()
+    ```
 
-     B. Change the program to draw a dark blue square instead of dark red. 
+     A. El cuadrado es violeta debido a la operación `color(.7, 0, .7)`. Los colores se expresan como una combinación.
+de cantidades de luz roja, verde y azul, donde "1" representa la luz brillante de ese color y 0 representa
+No hay luz de ese color. El morado oscuro es algo de luz roja y algo de luz azul.
+Cambie el comando de color a `color(1, 0, 0)` para ver un cuadrado rojo brillante.
 
-     C. Change the program to draw a bright yellow square. (Yellow is a combination of red and green light.)
+     B. Cambie el programa para dibujar un cuadrado azul oscuro en lugar de rojo brillante.
 
-     D. Change the program to pick a random color, using the `random()` command to pick 3 different random
-numbers between 0 and 1
+     C. Cambia el programa para dibujar un cuadrado amarillo brillante. (El amarillo es una combinación de luz roja y verde).
 
-     E. Enclose the principal part of the program in a `for` loop so the program to draw 10 squares of random colors, 
-one on top of each other.
+     D. Cambie el programa para elegir un color aleatorio, usando el comando `random()` para elegir 3 colores aleatorios diferentes.
+números entre 0 y 1
 
-     F. The function `goto(x,y)` moves the turtle to a given point of the screen described by `x` and `y`. (The English phrase "Go to" could be translated as "va a")  For now, the integers x and y should be between -200 and 200. Insert a `goto` command in the program to
-draw each successive square at a random point of the window.
+     E. Encierre la parte principal del programa en un bucle "for" para que el programa dibuje 10 cuadrados de colores aleatorios.
+uno encima del otro.
 
-     G. There is a line connecting each square. How can you change the program so these lines do not appear?
+     F. La función `goto(x,y)` mueve la tortuga a un punto determinado de la pantalla descrito por `x` e `y`. (La frase en inglés "Go to" podría traducirse como "va a") Inserta una línea con `goto( -150, 100)` para acercar el cuadrado a la parte superior izquierda de la ventana.
 
-     H. Change the program so that each square is not just any color, but a random shade of green.
+     G. Utilice un comando `goto` dentro del bucle del programa para dibujar cada cuadrado sucesivo en un punto aleatorio de la ventana.
+
+     H. Hay una línea que conecta cada cuadrado; use `penup()` y `pendown()` para evitar dibujar estas líneas.
+
+     I. Cambia el programa para que cada cuadrado no sea de cualquier color, sino de un tono aleatorio de verde.
 
 2. Random walk. The following program draws a path with 10 line segments, turning 10 degrees each time. 
 
