@@ -6,15 +6,10 @@
 1. [Repetición](Repetición)
 1. [Dibujos](Dibujos)
 1. [Repetición otra vez](Repetición-otra-vez)
+1. [Caos](Caos)
+1. [Nombres](Nombres)
 1. [Memoria](Memoria)
 1. [Entradas](Entradas)
 1. [Tiempo](Tiempo)
-1. [Caos](Caos)
 1. [Orden](Orden)
 1. [Si](Si)
-
-
-
-
-
-
