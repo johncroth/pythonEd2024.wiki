@@ -66,15 +66,21 @@ uno encima del otro.
 
      I. Cambia el programa para que cada cuadrado no sea de cualquier color, sino de un tono aleatorio de verde.
 
-2. Random walk. The following program draws a path with 10 line segments, turning 10 degrees each time. 
+3. El siguiente programa dibuja un camino con 10 segmentos de línea, girando 25 grados cada vez. Guárdelo y ejecútelo como `caos_3.py`
+    ```python
+    from turtle import *
 
-    A. Modify the program so that it takes a random turn between 90 and 90 degrees each step. Run this program
-several times.
+    for i in range(0,20):
+        right(25)
+        forward(20)
+    ```
 
-    B. Add another `for` loop outside of the one above to draw 10 paths. 
+    A. Modifica el programa para que, en lugar de girar 25 grados, la tortuga dé un giro aleatorio entre 90 y 90 grados en cada paso.
+(Esto se llama "caminata aleatoria").
 
+    B. Agregue otro bucle `for` fuera del anterior para dibujar 10 caminos con `goto(0,0)` para comenzar cada uno desde el centro. 
 
-3. Random color in random walk.
+    C. Agregue una línea `speed(0)` cerca de la parte superior de su programa para dibujar las líneas más rápido. 
+(Esto le dice a Python que mueva la tortugalo más rápido posible.
 
-3. Random walks. Random colors. Random placement of objects.
-
+    D. Utilice `color(r,v,a)` para que cada línea tenga un color aleatorio diferente.
