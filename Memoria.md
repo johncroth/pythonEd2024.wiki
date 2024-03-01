@@ -127,7 +127,7 @@ después de 1, 2 y 3 años. Hacer esto almacenando el valor original en una vari
 `saldo` y actualizando el valor con `saldo = saldo + ???` donde `???` significa una expresión simple 
 basada en el cálculo de la parte A.
 
-5. *La computacion de interés con bucle.* En el archivo `memoria_5.py`, copie y guarde el siguiente código. Luego, ajuste el programa para calcular el interés compuesto durante 5 años, tal como se hizo en el problema anterior. Verifique que coincida con su respuesta previa para los primeros 3 años. Posteriormente, modifíquelo para calcular el interés a lo largo de 10 años. Finalmente, realice otra modificación para utilizar una tasa del 5% en lugar del 4%.
+4. *La computacion de interés con bucle.* En el archivo `memoria_4.py`, copie y guarde el siguiente código. Luego, ajuste el programa para calcular el interés compuesto durante 5 años, tal como se hizo en el problema anterior. Verifique que coincida con su respuesta previa para los primeros 3 años. Posteriormente, modifíquelo para calcular el interés a lo largo de 10 años. Finalmente, realice otra modificación para utilizar una tasa del 5% en lugar del 4%.
     ```python
     saldo = 10000
     tasa = .04
