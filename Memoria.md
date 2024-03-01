@@ -45,56 +45,19 @@ porque cada vez que la declaración `print` busca los valores almacenados en la 
 actualizan los valores de las variables, es decir, ponen nuevos valores en lugar de los antiguos
 almacenados en esos lugares de la memoria.
 
-El nombre de la variable del bucle es su elección. De hecho, ¡esto es cierto para todas las variables! Este programa
-```python
-producto = "Mangos"
-costo = 10
-print( "El nombre del producto es", producto, "y el precio es", costo)
-```
-Es realmente el mismo programa que el primer ejemplo anterior. Los nombres han cambiado, pero el resultado es
-lo mismo porque los diferentes nombres desempeñan roles idénticos en el programa.
-
 A medida que sus programas se vuelven más complicados, es importante elegir nombres que signifiquen el significado.
 de lo que está almacenando en su programa, como lo he hecho yo en estos ejemplos. Tu variable
 Los nombres deben constar de letras minúsculas y un guión bajo (`_`) si su nombre incluye más de
 una palabra.
 
-## Cálculos
-
-Python facilita las matemáticas básicas y las variables son una excelente manera de desglosar los cálculos de forma clara.
-Por ejemplo, supongamos que compramos 6 manzanas a 1,5 soles cada una, 8 naranjas a 2 soles cada una y 16 plátanos a 1/2 soles cada una.
-cada. Podemos calcular el coste total así:
-```python
-manzanas = 1.5 * 6
-naranjas = 2 * 8
-platanitos = 0.5 * 16
-total = manzanas + platanitos + naranjas
-print( "El costo total es", total )
-```
-Guarde y ejecute como `memoria_b.py`. En este programa,
-el `*` significa multiplicación. Las primeras 3 líneas almacenan el costo de cada tipo de artículo (haciendo la multiplicación básica)
-y la cuarta línea suma el valor almacenado en estas tres variables y lo almacena en una cuarta variable, "total".
-Imprimimos el valor de "total" en la última línea. Con un poco de práctica, descubrirás que es más fácil leer y escribir.
-el programa que la explicación en lenguaje sencillo del cálculo.
-
-También puedes usar `-` para restar y `/` para dividir. A veces también es necesario utilizar paréntesis en los cálculos.
-Imaginemos que obtenemos un 10% de descuento en nuestra compra. Podemos aumentar nuestro programa de la siguiente manera:
-```python
-manzanas = 1.5 * 6
-naranjas = 2 * 8
-platanitos = 0.5 * 16
-total = manzanas + platanitos + naranjas
-print( "El costo total sin descuento es", total )
-descuento = .1
-total = total - total * descuento
-print( "El costo total despues del descuento es", total )
-```
-La penúltima línea puede parecer un poco extraña, pero es muy común en todos los lenguajes informáticos. Todo lo que está en el lado derecho del signo `=` sucede primero: Python leerá el valor de `total`, le restará el (mismo) valor de `total` multiplicado por 10% y luego almacenará ese nuevo valor en el mismo lugar desde donde leemos "total". El cálculo en el lado derecho del signo `=` ocurre primero; el valor de "total" se *actualiza* sólo después.
+Changing the value of a variable like above does not usually make a lot of sense, but below
+we see an example where it is very useful.
 
 ## Variables del acumulador
 
-Podemos aprovechar esta actualización para hacer algunos cálculos inusuales. Por ejemplo, ¿cuál es la suma de todos los números entre 0 y 5?
-Bueno, es `5 + 4 + 3 + 2 + 1 + 0` que es, um, 15. (Guarde y ejecute lo siguiente como `memoria_d.py`)
+Podemos aprovechar esta capacidad de actualizar los valores de las variables para hacer algunos cálculos. Por ejemplo, 
+¿cuál es la suma de todos los números entre 0 y 5? Bueno, es `5 + 4 + 3 + 2 + 1 + 0` que es, um, 15. 
+(Guarde y ejecute lo siguiente como `memoria_d.py`)
 ```python
 suma = 0
 for i in range(0,6):
@@ -112,29 +75,15 @@ print( "La suma es ", suma )
 
 # Ejercicios
 
-1. Compraste snacks para una reunión de 12 personas: 2/3 kg de maná a 10 soles/kg, un paquete de chulpi a 11 soles, 3 tortas a 7 soles cada una,
-y 12 botellas de refresco a 1,5 soles cada una. Escribe un programa `memoria_1.py` que calcule e imprima el costo total de los snacks y también el costo por persona. Su programa debe utilizar nombres de variables significativos para que sea fácil de entender, y los mensajes que imprima el programa deben ser fáciles de leer, no solo números sin contexto.
+1. A. Write a program that uses a `for` loop to compute `7!` (say "7 factorial") which is just `1 * 2 * 3 * 4 * 5 * 6 * 7`. (The 
+correct answer is 720. "Factorials" like this are important in statistics.
 
-2. Copie y pegue el siguiente código en un nuevo archivo `memoria_2.py` (que está destinado aproximadamente a convertir una edad en
-años a una edad en días) y ejecutarlo.
-    ```python
-    nombres = "Lionel Andrés"
-    apellidos "Messi Cuccittini"
-    edad = 37
+   B. Change the program to compute `21!` which is `1 * 2 * ... * 20 * 21.` (The correct answer is much much larger than 720.)
 
-    nombre_completo = nombres + " " + apellidos
-    edad_en_dias = 365 x edad
-
-    print( nombre_completo, "ha vivido mas que" edad_en_dias, "dias" )
-    ```
-    A. Uno por uno, busque y corrija los 3 errores del programa.
-
-    B. Leyendo el programa y el resultado, explica brevemente qué hace la línea `nombre_completo = nombres + " " + apellidos`.
-
-3. *Amortización del préstamo.* Cuando alguien pide dinero prestado (Por ejemplo 100000 soles) existe un acuerdo de que el prestamista
+2. *Amortización del préstamo.* Cuando alguien pide dinero prestado (Por ejemplo 100000 soles) existe un acuerdo de que el prestamista
 recibirá intereses (por ejemplo, 4% anual, que se acumula cada mes) y el prestatario pagará una cantidad fija (por ejemplo,
 2000 soles) cada mes. Cada mes el saldo del préstamo disminuye una determinada cantidad. El siguiente programa hace esto
-cálculo. Guárdelo como `memoria_3.py` y ejecútelo, luego responda las siguientes preguntas y realice las modificaciones solicitadas.
+cálculo. Guárdelo como `memoria_2.py` y ejecútelo, luego responda las siguientes preguntas y realice las modificaciones solicitadas.
 
     ```python
     prestado = 100000
@@ -165,7 +114,7 @@ cancelado después de este período de tiempo? Después exactamente ¿En cuánto
 
     H. En las primeras preguntas había que modificar el número de meses computados. Esto no fue demasiado difícil, pero la cantidad de meses está un poco oculto en la expresión "rango". Mejore esto de la siguiente manera: introduzca una variable `numero_meses` en las primeras líneas del programa para almacenar el número de meses a calcular. Luego use esta variable en la expresión `rango`. Ejecute el programa para confirmar que el cambio funciona, pero no modifica la salida.
 
-4. Supongamos que depositas 10000 en una cuenta bancaria que paga un 4% de interés anual "no compuesto."
+3. Supongamos que depositas 10000 en una cuenta bancaria que paga un 4% de interés anual "no compuesto."
 Entonces, podemos usar la calculacion muy basica: al final de un año, el saldo sería de 
 `10400 = 10000 + 10000 * 0.04`.
 
@@ -173,7 +122,7 @@ Entonces, podemos usar la calculacion muy basica: al final de un año, el saldo 
 ¿Por qué es más de 10800?) ¿Cuál será el saldo después de 3 años? (Nosotros dicimos que este es "interés compuesto," porque
 estamos ganando interés del deposito original y tambien del interés hemos ganado en los años anteriores.)
 
-    B. Escriba un programa Python en `memoria_4.py` que calcule e imprima el saldo de la cuenta 
+    B. Escriba un programa Python en `memoria_3.py` que calcule e imprima el saldo de la cuenta 
 después de 1, 2 y 3 años. Hacer esto almacenando el valor original en una variable llamada 
 `saldo` y actualizando el valor con `saldo = saldo + ???` donde `???` significa una expresión simple 
 basada en el cálculo de la parte A.
