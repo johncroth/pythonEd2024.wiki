@@ -103,7 +103,7 @@ valor.
     for i in range( 10, 15 ):
        print( "El valor exterior es", i )
        for j in range( 0, 3 ):
-           print( "El valor exterior es", i, "y el interior es", j)
+           print( "    El valor exterior es", i, "y el interior es", j)
     ```
 
     A. Este programa imprime dos tipos de líneas, una más corta que la otra. ¿Cuántas líneas de cada tipo imprime el programa?
