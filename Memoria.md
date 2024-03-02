@@ -51,7 +51,7 @@ y es mejor introducir un nombre diferente. Pero es importante en ciertos cálcul
 
 Podemos aprovechar esta capacidad de actualizar los valores de las variables para hacer algunos cálculos. Por ejemplo, 
 ¿cuál es la suma de todos los números entre 0 y 5? Bueno, es `5 + 4 + 3 + 2 + 1 + 0` que es, um, 15. 
-(Guarde y ejecute lo siguiente como `memoria_d.py`)
+(Guarde y ejecute lo siguiente como `memoria_c.py`)
 ```python
 suma = 0
 for i in range(0,6):
@@ -59,7 +59,7 @@ for i in range(0,6):
 print( "La suma es ", suma )
 ```
 (Recuerde que `rango(0,6)` no incluye 6.) Lo más impresionante es que podemos sumar todos los números entre 0 y 100, solo
-modificando el rango en `memoria_d.py`:
+modificando el rango en `memoria_c.py`:
 ```python
 suma = 0
 for i in range(0,101):
