@@ -46,7 +46,7 @@ print( "He escuchado que", nombre_del_amigo, "es un amigo de", tu_nombre )
     print( "La suma de ellos es", total )
     ```
 
-   B. Cambie el programa com abaja. La función `float` convierte texto (una "cadena") a un numero. Pruebe el programa mas, con numeros y
+    B. Cambie el programa com abaja. La función `float` convierte texto (una "cadena") a un numero. Pruebe el programa mas, con numeros y
 tambien combinaciones de letras, numeros y símbolos.
 
     ```python
