@@ -10,10 +10,11 @@ print( "Ahorita..." )
 sleep( .5 )
 print( "Listo, gracias." )
 ```
-Vaya, eso no funciona, porque la función `sleep` pertenece a un "módulo" (paquete de código) que Python no usa a menos que se lo indiquemos. Tenga en cuenta el error que obtiene. Para solucionar este problema, agregue la siguiente línea en la parte superior del programa y ejecútelo nuevamente unas veces.
+Vaya, eso no funciona, porque la función `sleep` pertenece a un "módulo" (paquete de código) se llama `time` que Python no usa a menos que se lo indiquemos. Necesitoms poner esta linea en la cima:
 ```python
 from time import sleep
 ```
+Ahora, ejecútelo y observe la salida.
 
 Segundo, la función `time()` devuelve un número que representa cuántos segundos han transcurrido. Guarde este programa en `tiempo_b.py` y ejecútelo.
 
@@ -25,13 +26,12 @@ print( "Antes, la hora era", antes )
 sleep( 2 )
 despues = time()
 print( "Despues, la hora era", despues )
-diff = despues - antes
-print( diff, "segundos transcurridos" )
+diferencia = despues - antes
+print( diferencia, "segundos transcurridos" )
 ```
+El valor devuelto por `time()` es el número de segundos transcurridos desde un cierto punto de tiempo en el pasado, por un reloj en la computadora. Entonces no es muy confiable. Sin embargo, las *diferencias* en este valor en dos puntos de su programa tienen sentidos.
 
-El valor real devuelto por `time()` es el número de segundos transcurridos desde un cierto punto de tiempo en el pasado. (Sucede que es la medianoche del 1 de enero de 1970 en Greenwich, Inglaterra). También depende de cómo se configuró el reloj de la computadora en primer lugar. Entonces no es muy confiable. Sin embargo, las *diferencias* en este valor en dos puntos de su programa pueden usarse para mostrar cuanto tiempo ha pasado entre esos dos puntos.
-
-El programa llama a la función `time()` (en la línea 3) para obtener la hora actual y luego la almacena en una variable llamada `antes`. Luego de imprimir un mensaje y esperar aproximadamente 2 segundos (líneas 4 y 5), registra la hora nuevamente en una variable diferente llamada `despues` (línea 6). Calculamos la diferencia de estos dos números, ponemos el valor en la variable `diff` (línea 7), y finalmente, imprimimos el valor de `diff` en un mensaje. Por supuesto, la diferencia debe ser de aproximadamente 2 segundos, como solicitamos.
+Por eso, el programa llama a la función `time()` dos veces, (en la líneas 3 y 6), dormiendo en el medio. Guarda los valores por `time()` en cada punto, y calcula e imprime la diferencia.
 
 ## Ejercicios
 
@@ -42,15 +42,15 @@ El programa llama a la función `time()` (en la línea 3) para obtener la hora a
 
     C. Repita con `sleep(.1)` en su lugar. ¿Están siempre separados por 100 milisegundos?
 
-1. El siguiente programa le pide al usuario que presione "Entrar" y luego presione "Entrar" nuevamente 3 segundos después, e imprime averiguar el tiempo real transcurrido. Cópialo y guárdalo en `tiempo_2.py`, corrige cualquier error y ejecútalo varias veces.  
+2. El siguiente programa le pide al usuario que presione "Entrar" y luego presione "Entrar" nuevamente 3 segundos después, e imprime averiguar el tiempo real transcurrido. Cópialo y guárdalo en `tiempo_2.py`, corrige cualquier error y ejecútalo varias veces.  
    ```python
    from time import time
    antes = time()
-   input( "Presione enter y presiónelo nuevamente 3 segundos después." )
+   input( "Presione Enter y presiónelo nuevamente 3 segundos después." )
    input( "Esperando..." )
    despues = time
    differencia = antes - despues
-   print( "De hecho, hubo", differencia, "segundos entre ellos" )
+   print( "De hecho, hubo", differencia, "segundos entre preciones" )
    ```
 
 1. Escribe un juego realmente simple, en el archivo `tiempo_3.py`. Pídele al usuario que presione enter 3 veces en un tempo constante, usando 3 instrucciones `input()`. Mantener seguimiento del tiempo transcurrido. 
@@ -62,8 +62,8 @@ Después de la tercera pulsación, y muestre cuánto tiempo tardó el usuario en
     0.8378393650054932 vs 0.7104668617248535
     ```
     
-1. Machines often need to be reminded to do things on a schedule. Python is increasingly popular
-as a language for "microcontrollers" (computers for use in small devices) that make this process
+1. A menudo es necesario recordar a las máquinas que hagan las cosas según un horario. Python es cada vez más popular
+como lenguaje para "microcontroladores" (computadoras para uso en pequeños dispositivos) que realizan este proceso
 flexible.
 
     A. Copia este programa a `tiempo_5.py` y verifica que imprime 10 mensajes con un retraso de 1 segundo, approximatmente.
@@ -72,7 +72,7 @@ flexible.
 
     empezo = time()
     for i in range(0, 10):
-        print( "Parpadea la luz número 1", time() - empezo)
+        print( "Parpadea la luz número 1:", time() - empezo)
         sleep( 1 )
     ```
     
