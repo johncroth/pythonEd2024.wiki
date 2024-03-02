@@ -1,4 +1,4 @@
-In this chapter, we will do some basic math, Python style.
+Python es una herramienta fantástica para realizar cálculos.
 
 Imagine we are part of a trucking company with a route from Calca to Puno, 400km. One manager
 suggest that drivers should go as fast as possible, because it saves time and therefore reduces
@@ -12,27 +12,29 @@ paga_por_hora = 30 # soles / h
 tiempo = distancia / velocidad
 costo_de_tiempo = paga_por_hora * tiempo
 
-print( "El costo con velocidad", velocidad, "es", costo_de_tiempo )
+print( "Con veolcidad", velocidad )
+print( "el costo del tiempo será", costo_de_tiempo )
 ```
 Save and run this program as `nombres_a.py`. 
 
 A few brief points of explanation:
 * Python ignores everything to the right of a `#` symbol. These are called "code comments" and can help
-to remind you and others of your intention, but have no effect when the program is run.
-* The symbols `+` and `-` are addition and substraction,  `*` and `/` stand for multiplication and division
-* The `=` sign means "assign the value of the right to the name on the left." We can choose the names as we like, and I chose
-names to suggest the meaning of each quantity, so you can easily understand each step.
-* When a name appears on the right side of `=`, Python put its assigned value in that place. Thus, in line 5, `distancia / velocidad`
-becomes `400 / 80`, which Python evaluates to 5. This number is assigned to the name `tiempo.` Then, in the next line,
-the expression `paga_por_hora * tiempo` becomes `30 * 5` which is `150`, and that is assigned to `costo_de_tiempo.` 
+explain your code to readers (such as your future self) but they have no effect when the program is run.
+I use them to keep track of units.
+* The symbols `+` and `-` are addition and subtraction, and `*` and `/` stand for multiplication and division.
+* The `=` sign is "assignment." It means "let the name on the left stand for the value on the right."
+We can choose the names as we like, and I chose names to suggest the meaning of each quantity, so it is easy
+to understand each step in the calculation.
+* When a name appears on the right side of `=`, Python puts its assigned value in that place. Thus, in line 5, `distancia / velocidad`
+becomes `400 / 80` due to the lines above. Python evaluates this to 5, and assigns 5 to the name `tiempo.` Then, in the next line,
+the expression `paga_por_hora * tiempo` becomes `30 * 5`, which is `150`, and that is assigned to `costo_de_tiempo.` 
 
-
-*STOP HERE and go do exercise 1 below.*
+*STOP HERE and do exercise 1 below.*
 
 ## Gas mileage
 
 A colleague disagrees, saying that drivers should only drive 60 km/h, because that is the speed where
-out trucks have the best gas mileage. He notes (correctly) that at high velocities the wind resistence
+out trucks have the best gas mileage. For one reason, at high velocities the wind resistence
 makes the truck less efficient. He has measured the mileage of our trucks, and has a formula to
 estimate the gas mileage. He offers the following modified Python program:
 ```python
@@ -46,26 +48,27 @@ kilometraje = 25 * (1 - (velocidad - 60) ** 2 / 60 ** 2) # km / l
 cantidad_de_combustible = distancia / kilometraje
 costo_de_combustible = cantidad_de_combustible * precio_combustible
 
-print("Con velocidad", velocidad, "el combustible costará", costo_de_combustible)
+print("Con velocidad", velocidad)
+print("El costo de combustible será", costo_de_combustible)
 ```
 Save and run this program as `nombres_b.py`. 
 
 A couple more comments for your information
-* The `**` stands for "power function," so `x ** 2` is `x * x` or, as we say, `x` squared. But
-do not worry too much about this formula; trust that it is reasonable.
-* Note that the amount of gas multiplied the mileage gives the distance travelled; therefore
-we can compute the amount of gas needed by dividing the distance by the mileage. 
+* The `**` stands for "power function," so `x ** 2` is `x` squared, meaning `x * x`. But
+do not worry too much about this formula for now; you can trust that it is reasonable.
+* Note that the amount of gas multiplied by the gas mileage gives the distance traveled; therefore
+we can compute the amount of gas we will use by dividing the distance by the mileage. 
 
 *STOP here and go do exercise 2 below.*
 
-## Putting things together.
+## Putting it together.
 
 You note that both of these observations are correct; the cost of gasoline and the cost of
 paying the driver should both be taken into account. Combining the two programs, we have this:
 ```python
 distancia = 400 # km de Calca a Puno
 precio_combustible = 20 / 3.78  # soles / l
-velocidad = 85  # km / h
+velocidad = 75  # km / h
 paga_por_hora = 30 # soles / h
 
 tiempo = distancia / velocidad
@@ -84,7 +87,6 @@ print("El costo de combustible será", costo_de_combustible)
 costo_total = costo_de_tiempo + costo_de_combustible
 print( "Costo total será", costo_total )
 ```
-
 
 # Exercises
 
