@@ -42,6 +42,8 @@ Por eso, el programa llama a la función `time()` dos veces, (en la líneas 3 y 
 
     C. Repita con `sleep(.1)` en su lugar. ¿Están siempre separados por 100 milisegundos?
 
+    D. Finalmente, igualmente con `sleep(1).`
+
 2. El siguiente programa le pide al usuario que presione "Entrar" y luego presione "Entrar" nuevamente 3 segundos después, e imprime averiguar el tiempo real transcurrido. Cópialo y guárdalo en `tiempo_2.py`, corrige cualquier error y ejecútalo varias veces.  
    ```python
    from time import time
