@@ -16,7 +16,7 @@ Podemos pedirle al usuario que ingrese datos múltiples veces también. Guarda y
 tu_nombre = input( "Tu nombre, por favor:" )
 nombre_del_amigo = input( "El nombre de un amigo, por favor:" )
 
-print( nombre_del_amigo, "es un amigo de", tu_nombre )
+print( "He escuchado que", nombre_del_amigo, "es un amigo de", tu_nombre )
 ```
 
 ## Ejercicios
