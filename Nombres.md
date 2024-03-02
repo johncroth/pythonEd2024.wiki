@@ -1,4 +1,9 @@
-Python es una herramienta fantástica para realizar cálculos.
+Python es una herramienta fantástica para realizar cálculos, porque podemos usar nombres para organizar 
+las piezas de un cálculo complejo.
+
+Déjame recordarte un poco de matemáticas. 
+* `d = vt`, que su distancia es la velocidad multiplicada por el tiempo. Entonces, igualmente, `t = d / v`.
+* `d = kg`, que su distancia es Además, la distancia es el kilometraje multiplcado por la cantidad de gasolina. Entonces, la cantidad de gas necesaria es `g = d / k`
 
 Imaginemos que somos parte de una empresa camionera con una ruta de Calca a Puno, 400km. 
 Un directivo sugiere que los conductores vayan lo más rápido posible, porque así se ahorra tiempo y, por tanto, 
@@ -88,7 +93,11 @@ costo_total = costo_de_tiempo + costo_de_combustible
 print( "Costo total será", costo_total )
 ```
 
-# Exercises
+Explorará más este programa en los ejercicios 3 y 4.
+
+Estos cálculos ilustran cómo Python permite usar nombres para dividir cálculos complejos en partes y volver a ensamblar las partes.
+
+# Ejercicios
 
 1. Cambiando el valor de `velocidad` en `nombres_a.py`, completa la siguiente tabla. ¿Cuál de estas velocidades
 tiene el menor costo de tiempo?
