@@ -1,8 +1,8 @@
 Python es una herramienta fantástica para realizar cálculos.
 
-Imagine we are part of a trucking company with a route from Calca to Puno, 400km. One manager
-suggest that drivers should go as fast as possible, because it saves time and therefore reduces
-that cost per route. He offers this Python program to calculate the cost.
+Imaginemos que somos parte de una empresa camionera con una ruta de Calca a Puno, 400km. 
+Un directivo sugiere que los conductores vayan lo más rápido posible, porque así se ahorra tiempo y, por tanto, 
+se reduce el coste por ruta. Ofrece este programa Python para calcular el costo
 
 ```python
 distancia = 400 # km de Calca a Puno
@@ -15,28 +15,28 @@ costo_de_tiempo = paga_por_hora * tiempo
 print( "Con veolcidad", velocidad )
 print( "el costo del tiempo será", costo_de_tiempo )
 ```
-Save and run this program as `nombres_a.py`. 
+Guarde y ejecute este programa como `nombres_a.py`.
 
-A few brief points of explanation:
-* Python ignores everything to the right of a `#` symbol. These are called "code comments" and can help
-explain your code to readers (such as your future self) but they have no effect when the program is run.
-I use them to keep track of units.
-* The symbols `+` and `-` are addition and subtraction, and `*` and `/` stand for multiplication and division.
-* The `=` sign is "assignment." It means "let the name on the left stand for the value on the right."
-We can choose the names as we like, and I chose names to suggest the meaning of each quantity, so it is easy
-to understand each step in the calculation.
-* When a name appears on the right side of `=`, Python puts its assigned value in that place. Thus, in line 5, `distancia / velocidad`
-becomes `400 / 80` due to the lines above. Python evaluates this to 5, and assigns 5 to the name `tiempo.` Then, in the next line,
-the expression `paga_por_hora * tiempo` becomes `30 * 5`, which is `150`, and that is assigned to `costo_de_tiempo.` 
+Algunos puntos de explicación:
+* Python ignora todo lo que está a la derecha del símbolo `#`. Estos se denominan "comentarios de código" y pueden ayudar
+explique su código a los lectores (como su yo futuro) pero no tienen ningún efecto cuando se ejecuta el programa.
+Los uso para realizar un seguimiento de las unidades.
+* Los símbolos `+` y `-` son suma y resta, y `*` y `/` representan multiplicación y división.
+* El signo `=` es "tarea". Significa "deje que el nombre de la izquierda represente el valor de la derecha".
+Podemos elegir los nombres como queramos, y elegí nombres para sugerir el significado de cada cantidad, para que sea fácil.
+para comprender cada paso del cálculo.
+* Cuando aparece un nombre en el lado derecho de `=`, Python pone su valor asignado en ese lugar. Así, en la línea 5, `distancia / velocidad`
+se convierte en `400/80` debido a las líneas anteriores. Python evalúa esto como 5 y asigna 5 al nombre "tiempo". Luego, en la siguiente línea,
+la expresión `paga_por_hora * tiempo` pasa a ser `30 * 5`, que es `150`, y eso se asigna a `costo_de_tiempo.`
 
-*STOP HERE and do exercise 1 below.*
+*PARE AQUÍ y haga el ejercicio 1 a continuación.*
 
-## Gas mileage
+## Rendimiento de la gasolina
 
-A colleague disagrees, saying that drivers should only drive 60 km/h, because that is the speed where
-out trucks have the best gas mileage. For one reason, at high velocities the wind resistence
-makes the truck less efficient. He has measured the mileage of our trucks, and has a formula to
-estimate the gas mileage. He offers the following modified Python program:
+Un colega no está de acuerdo y afirma que los conductores sólo deberían conducir a 60 km/h, porque esa es la velocidad a la que
+Nuestras camionetas tienen el mejor rendimiento de gasolina. Por una razón, a altas velocidades la resistencia al viento
+hace que el camión sea menos eficiente. Ha medido el kilometraje de nuestros camiones y tiene una fórmula para
+estimar el rendimiento de la gasolina. Ofrece el siguiente programa Python modificado:
 ```python
 distancia = 400 # km de Cucsco a Puno
 precio_combustible = 20 / 3.78  # soles / l
@@ -51,20 +51,20 @@ costo_de_combustible = cantidad_de_combustible * precio_combustible
 print("Con velocidad", velocidad)
 print("El costo de combustible será", costo_de_combustible)
 ```
-Save and run this program as `nombres_b.py`. 
+Guarde y ejecute este programa como `nombres_b.py`.
 
-A couple more comments for your information
-* The `**` stands for "power function," so `x ** 2` is `x` squared, meaning `x * x`. But
-do not worry too much about this formula for now; you can trust that it is reasonable.
-* Note that the amount of gas multiplied by the gas mileage gives the distance traveled; therefore
-we can compute the amount of gas we will use by dividing the distance by the mileage. 
+Un par de comentarios más para tu información.
+* El `**` significa "función de potencia", por lo que `x ** 2` es `x` al cuadrado, lo que significa `x * x`. Pero
+No te preocupes demasiado por esta fórmula por ahora; puedes confiar en que es razonable.
+* Tenga en cuenta que la cantidad de gasolina multiplicada por el consumo de gasolina da la distancia recorrida; por lo tanto
+Podemos calcular la cantidad de gasolina que usaremos dividiendo la distancia por el kilometraje.
 
-*STOP here and go do exercise 2 below.*
+*PARE AQUÍ y haga el ejercicio 2 a continuación.*
 
-## Putting it together.
+## Poniendo todo junto.
 
-You note that both of these observations are correct; the cost of gasoline and the cost of
-paying the driver should both be taken into account. Combining the two programs, we have this:
+Observa que ambas observaciones son correctas; el costo de la gasolina y el costo de
+Se deben tener en cuenta ambos aspectos del pago al conductor. Combinando los dos programas, tenemos esto:
 ```python
 distancia = 400 # km de Calca a Puno
 precio_combustible = 20 / 3.78  # soles / l
