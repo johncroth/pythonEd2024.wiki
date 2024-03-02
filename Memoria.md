@@ -56,7 +56,7 @@ Podemos aprovechar esta capacidad de actualizar los valores de las variables par
 suma = 0
 for i in range(0,6):
     suma = suma + i
-print( "La suma es ", suma )
+print( "La suma es", suma )
 ```
 (Recuerde que `rango(0,6)` no incluye 6.) Lo más impresionante es que podemos sumar todos los números entre 0 y 100, solo
 modificando el rango en `memoria_c.py`:
@@ -64,7 +64,7 @@ modificando el rango en `memoria_c.py`:
 suma = 0
 for i in range(0,101):
     suma = suma + i
-print( "La suma es ", suma )
+print( "La suma es", suma )
 ```
 
 # Ejercicios
