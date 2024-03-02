@@ -55,6 +55,8 @@ tambien combinaciones de letras, numeros y símbolos.
     print( "La suma de ellos es ", total )
     ```
 
+***
+
 ![cdc6600](https://github.com/johncroth/pythonEd2024/assets/122372203/02aa7860-e5da-4fc5-ba51-8a2d98263b79)
 
-Seguimos escribiendo en la consola, pero al menos hemos superado las pantallas redondas. Algunos de los primeros videojuegos fueron escritos para esta computadora, el Control Data 6600, construida por el legendario Seymour Cray. More than 100 were sold at $2.37 million in 1964, which would be roughly $23 million in 2022.
+Seguimos escribiendo en la consola, pero al menos hemos superado las pantallas redondas. Algunos de los primeros videojuegos fueron escritos para esta computadora, el Control Data 6600, construida por el legendario Seymour Cray. más de 100 se vendieron por $2,3 millones cada uno, aproximadamente $23 millones en la actualidad. 
