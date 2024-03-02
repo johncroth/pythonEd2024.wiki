@@ -1,8 +1,3 @@
-![cdc6600](https://github.com/johncroth/pythonEd2024/assets/122372203/36ba37b4-d1d7-46ce-8088-22932929b9fa)
-
-We have overcome the round screens, but we are still typing at the console. Some say that first video games were written for
-this computer, the Control Data 6600.
-
 Python incluye una función sencilla llamada `input()` que muestra un mensaje y luego captura lo que el usuario escribe, hasta que se presiona la tecla Enter. Luego, `input()` devuelve el texto ingresado por el usuario para que podamos almacenarlo en una variable y usarlo después en el programa.
 
 ```python
@@ -60,4 +55,6 @@ tambien combinaciones de letras, numeros y símbolos.
     print( "La suma de ellos es ", total )
     ```
 
+![cdc6600](https://github.com/johncroth/pythonEd2024/assets/122372203/02aa7860-e5da-4fc5-ba51-8a2d98263b79)
 
+Seguimos escribiendo en la consola, pero al menos hemos superado las pantallas redondas. Algunos de los primeros videojuegos fueron escritos para esta computadora, el Control Data 6600, construida por el legendario Seymour Cray. More than 100 were sold at $2.37 million in 1964, which would be roughly $23 million in 2022.
