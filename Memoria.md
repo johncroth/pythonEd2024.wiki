@@ -42,16 +42,10 @@ El nombre del producto es Chrimioya y el precio es 12
 ```
 Las líneas que imprime el programa son diferentes, aunque las dos declaraciones `print` son idénticas,
 porque cada vez que la declaración `print` busca los valores almacenados en la memoria de la computadora. Líneas 4 y 5
-actualizan los valores de las variables, es decir, ponen nuevos valores en lugar de los antiguos
-almacenados en esos lugares de la memoria.
+ponen nuevos valores en lugar de los antiguos almacenados en esos lugares de la memoria.
 
-A medida que sus programas se vuelven más complicados, es importante elegir nombres que signifiquen el significado.
-de lo que está almacenando en su programa, como lo he hecho yo en estos ejemplos. Tu variable
-Los nombres deben constar de letras minúsculas y un guión bajo (`_`) si su nombre incluye más de
-una palabra.
-
-Changing the value of a variable like above does not usually make a lot of sense, but below
-we see an example where it is very useful.
+Si bien es importante comprender lo que está sucediendo, cambiar el valor de una variable como el anterior suele resultar confuso,
+y es mejor introducir un nombre diferente. Pero es importante en ciertos cálculos, como sigue:
 
 ## Variables del acumulador
 
@@ -75,10 +69,10 @@ print( "La suma es ", suma )
 
 # Ejercicios
 
-1. A. Write a program that uses a `for` loop to compute `7!` (say "7 factorial") which is just `1 * 2 * 3 * 4 * 5 * 6 * 7`. (The 
-correct answer is 720. "Factorials" like this are important in statistics.
+1. A. Escriba un programa que use un bucle `for` para calcular `7!` (digamos "factorial 7") que sea simplemente `1 * 2 * 3 * 4 * 5 * 6 * 7`. (El
+la respuesta correcta es 720.) Los "factoriales" como este son importantes en estadística.
 
-   B. Change the program to compute `21!` which is `1 * 2 * ... * 20 * 21.` (The correct answer is much much larger than 720.)
+   B. Cambie el programa para calcular `21!`, que es `1 * 2 * ... * 20 * 21.` (La respuesta correcta tiene 20 dígitos)
 
 2. *Amortización del préstamo.* Cuando alguien pide dinero prestado (Por ejemplo 100000 soles) existe un acuerdo de que el prestamista
 recibirá intereses (por ejemplo, 4% anual, que se acumula cada mes) y el prestatario pagará una cantidad fija (por ejemplo,
