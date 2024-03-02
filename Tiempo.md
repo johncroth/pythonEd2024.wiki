@@ -1,4 +1,4 @@
-Cada computadora que se me ocurre tiene un reloj en su centro. (En realidad, varios relojes.) En python, podemos usar el modulo `time` (del inglés palabra para `tiempo') para ciertas cosas relacionadas con el tiempo.
+Cada computadora que se me ocurre tiene un reloj en su centro. (En realidad, varios relojes.) En Python, podemos usar el modulo `time` (del inglés palabra para `tiempo') para ciertas cosas relacionadas con el tiempo.
 
 Primero, la función `sleep(n)` ("dormir") le dice a la computadora que haga una pausa por `n` segundos; `n` puede ser una valor decimal.
 Guarde este programa en `tiempo_a.py` y ejecútelo.
