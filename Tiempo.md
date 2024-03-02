@@ -50,12 +50,12 @@ Por eso, el programa llama a la función `time()` dos veces, (en la líneas 3 y 
    antes = time()
    input( "Presione Enter y presiónelo nuevamente 3 segundos después." )
    input( "Esperando..." )
-   despues = time
-   differencia = antes - despues
+   despues = time()
+   differencia = despues - antes
    print( "De hecho, hubo", differencia, "segundos entre preciones" )
    ```
 
-1. Escribe un juego realmente simple, en el archivo `tiempo_3.py`. Pídele al usuario que presione enter 3 veces en un tempo constante, usando 3 instrucciones `input()`. Mantener seguimiento del tiempo transcurrido. 
+3. Escribe un juego realmente simple, en el archivo `tiempo_3.py`. Pídele al usuario que presione enter 3 veces en un tempo constante, usando 3 instrucciones `input()`. Mantener seguimiento del tiempo transcurrido. 
 Después de la tercera pulsación, y muestre cuánto tiempo tardó el usuario entre cada par de pulsaciones. Vea el resultado a continuación para ver un ejemplo.
     ```
     Toca Enter 3 veces en tiempo constanta
@@ -64,11 +64,11 @@ Después de la tercera pulsación, y muestre cuánto tiempo tardó el usuario en
     0.8378393650054932 vs 0.7104668617248535
     ```
     
-1. A menudo es necesario recordar a las máquinas que hagan las cosas según un horario. Python es cada vez más popular
+4. A menudo es necesario recordar a las máquinas que hagan las cosas según un horario. Python es cada vez más popular
 como lenguaje para "microcontroladores" (computadoras para uso en pequeños dispositivos) que realizan este proceso
 flexible.
 
-    A. Copia este programa a `tiempo_5.py` y verifica que imprime 10 mensajes con un retraso de 1 segundo, approximatmente.
+    A. Copia este programa a `tiempo_4.py` y verifica que imprime 10 mensajes con un retraso de 1 segundo, approximatmente.
     ```python
     from time import sleep, time
 
