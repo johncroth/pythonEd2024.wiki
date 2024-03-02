@@ -38,10 +38,19 @@ print( nombre_del_amigo, "es un amigo de", tu_nombre )
     print "Supongo que prefieres que tus", vegetal_favorito, "sean moradas."
     ```
 
-3. El programa de abajo es "correcto", pero realmente no hace lo que podríamos esperar. Guarde este programa como entrada_3.py y ejecútelo algunas veces con diferentes entradas, luego explique qué puede ser confuso.
+3.  A. El programa de abajo es "correcto", pero realmente no hace lo que podríamos esperar. Guarde este programa como `entrada_3.py` y ejecútelo algunas veces con diferentes entradas, luego explique qué puede ser confuso.
     ```python
     numero_a = input( "Entra un numero: " )
     numero_b = input( "Entra un otra numero: " )
+    total = numero_a + numero_b
+    print( "La suma de ellos es ", total )
+    ```
+
+   B. Cambie el programa com abaja. La función `float` convierte texto (una "cadena") a un numero. Pruebe el programa mas, con numeros y
+tambien combinaciones de letras, numeros y símbolos.
+    ```python
+    numero_a = float( input( "Entra un numero: " ))
+    numero_b = float( input( "Entra un otra numero: " ))
     total = numero_a + numero_b
     print( "La suma de ellos es ", total )
     ```
