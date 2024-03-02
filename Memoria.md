@@ -70,7 +70,7 @@ print( "La suma es", suma )
 # Ejercicios
 
 1. A. Escriba un programa que use un bucle `for` para calcular `7!` (digamos "factorial 7") que sea simplemente `1 * 2 * 3 * 4 * 5 * 6 * 7`. (El
-la respuesta correcta es 720.) Los "factoriales" como este son importantes en estadística.
+la respuesta correcta es 5040.) Los "factoriales" como este son importantes en estadística.
 
    B. Cambie el programa para calcular `21!`, que es `1 * 2 * ... * 20 * 21.` (La respuesta correcta tiene 20 dígitos)
 
@@ -105,8 +105,6 @@ cancelado después de este período de tiempo? Después exactamente ¿En cuánto
     F. Aún utilizando un pago mensual de 2500, ¿qué pasaría si la tasa de interés fuera del 3 por ciento en lugar del 4 por ciento? ¿Después de cuántos meses se liquida la carga?
 
     G. ¿Qué pasa si no hubiera intereses (es decir, una tasa del 0 por ciento)? ¿Después de cuántos meses se liquida el préstamo? Hay una explicación sencilla de la respuesta en este caso: ¿qué es?
-
-    H. En las primeras preguntas había que modificar el número de meses computados. Esto no fue demasiado difícil, pero la cantidad de meses está un poco oculto en la expresión "rango". Mejore esto de la siguiente manera: introduzca una variable `numero_meses` en las primeras líneas del programa para almacenar el número de meses a calcular. Luego use esta variable en la expresión `rango`. Ejecute el programa para confirmar que el cambio funciona, pero no modifica la salida.
 
 3. Supongamos que depositas 10000 en una cuenta bancaria que paga un 4% de interés anual "no compuesto."
 Entonces, podemos usar la calculacion muy basica: al final de un año, el saldo sería de 
