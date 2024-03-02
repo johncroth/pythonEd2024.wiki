@@ -161,7 +161,7 @@ cada. Podemos calcular el coste total así:
     D. Finalmente queremos comprar también 1,5 kg de chirimoya a 8 soles el kg. Aumente el programa en consecuencia.
 
 5. Compraste snacks para una reunión de 12 personas: 2/3 kg de maná a 10 soles/kg, un paquete de chulpi a 11 soles, 3 tortas a 7 soles cada una,
-y 12 botellas de refresco a 1,5 soles cada una. Escribe un programa `memoria_5.py` que calcule e imprima el costo total de los snacks y también el costo por persona. Su programa debe utilizar nombres de variables significativos para que sea fácil de entender, y los mensajes que imprima el programa deben ser fáciles de leer, no solo números sin contexto.
+y 12 botellas de refresco a 1,5 soles cada una. Escribe un programa `nombres_5.py` que calcule e imprima el costo total de los snacks y también el costo por persona. Su programa debe utilizar nombres de variables significativos para que sea fácil de entender, y los mensajes que imprima el programa deben ser fáciles de leer, no solo números sin contexto.
 
 6. Copie y pegue el siguiente código en un nuevo archivo `nombres_6.py` (que está destinado aproximadamente a convertir una edad en
 años a una edad en días) y ejecutarlo.
