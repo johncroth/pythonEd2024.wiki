@@ -113,3 +113,36 @@ valor.
     C. Describa la desventaja de usar `i` en ambos bucles.
 
 
+***
+
+Menos mal no estamo aprendiendo COBOL.
+
+```cobol
+IDENTIFICATION DIVISION.
+PROGRAM-ID. HELLO.
+
+DATA DIVISION.
+   WORKING-STORAGE SECTION.
+   01 WS-CNT PIC 9(1) VALUE 0. 
+
+PROCEDURE DIVISION.
+   A-PARA.
+   PERFORM B-PARA WITH TEST AFTER UNTIL WS-CNT>3.
+   STOP RUN.
+   
+   B-PARA.
+   DISPLAY 'WS-CNT : 'WS-CNT.
+   ADD 1 TO WS-CNT.
+```
+
+```jcl
+//SAMPLE JOB(TESTJCL,XXXXXX),CLASS = A,MSGCLASS = C
+//STEP1 EXEC PGM = HELLO
+```
+
+```
+WS-CNT : 0
+WS-CNT : 1
+WS-CNT : 2
+WS-CNT : 3
+```
