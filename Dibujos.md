@@ -70,3 +70,9 @@ la parte superior e inferior son 3 veces más largas que los lados.
     Deberías ver a la tortuga dibujar un cuadrado. ¿Cuál es la diferencia con el programa anterior? ¿Qué significa la palabra `left`
 de ingles en español?
 
+
+***
+
+![pet2001](https://github.com/johncroth/pythonEd2024/assets/122372203/1304a017-33e7-48ff-ac82-cc05713a6c2d)
+
+Tiempo de juego en el Commodore PET. Al carecer de disco duro, la platina de casete situada a la izquierda del horrible teclado servía para almacenar programas y datos. Espera, ¿sabes siquiera qué es una cinta de casete?
