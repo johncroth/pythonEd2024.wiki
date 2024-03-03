@@ -85,3 +85,38 @@ Hay un par de cosas un poco desconocidas que no son errores.
 usted mismo lo que significa "i" y lo que muestra la línea "print(i)".
 
    C. Cambie el programa para que imprima valores entre 2 y 8 en lugar de entre 4 y 7 como lo hace en la parte A.
+
+
+***
+
+Menos mal no es COBOL.
+
+```cobol
+IDENTIFICATION DIVISION.
+PROGRAM-ID. HELLO.
+
+DATA DIVISION.
+   WORKING-STORAGE SECTION.
+   01 WS-CNT PIC 9(1) VALUE 0. 
+
+PROCEDURE DIVISION.
+   A-PARA.
+   PERFORM B-PARA WITH TEST AFTER UNTIL WS-CNT>3.
+   STOP RUN.
+   
+   B-PARA.
+   DISPLAY 'WS-CNT : 'WS-CNT.
+   ADD 1 TO WS-CNT.
+```
+
+```jcl
+//SAMPLE JOB(TESTJCL,XXXXXX),CLASS = A,MSGCLASS = C
+//STEP1 EXEC PGM = HELLO
+```
+
+```
+WS-CNT : 0
+WS-CNT : 1
+WS-CNT : 2
+WS-CNT : 3
+```
