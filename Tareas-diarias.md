@@ -1,3 +1,17 @@
+# Opening your Project with PyCharm
+
+Every day at the start of class, you will need to open your Project.
+
+1. Close any open project windows with `File > Close Project`
+
+    You will end up at the `Welcome to PyCharm` window.
+
+2. Choose your project from the list of PyCharm projects.
+
+    ![openProject](https://github.com/johncroth/pythonEd2024/assets/122372203/f253c5b5-07fa-47ac-bbd7-0e7d837096b8)
+
+    After several seconds, your project will be ready for you to create and edit files.
+
 # Creating a New Python File
 
 Python programs live in files. In every lesson in this class, you will need to create several new Python files with
@@ -36,4 +50,38 @@ And if you make a mistake deleteing a file, and you realize it immediately, you 
 
 ![undoDeleteFile](https://github.com/johncroth/pythonEd2024/assets/122372203/ccb76eda-aff4-457b-8d35-8fb8eb3bf4bd)
 
+# Opening Files
 
+To open a file in your project, just double-click on the file in the Project file list. This list can be hidden
+or shown by clicking on the vertical `Project` area on the left of the project window, circled below:
+
+![projectVerticalButton](https://github.com/johncroth/pythonEd2024/assets/122372203/80ba625b-ec53-4e1c-abbe-176937f7253f)
+
+# Running Programs
+
+There are a few ways to run the program in your file, but most of them are error prone. The best way is to right-click
+in the editor, and choose `Run` from the menu, about halfway down.
+
+![clickDerechoRunEjemplo](https://github.com/johncroth/pythonEd2024/assets/122372203/51325ec1-070c-4c47-9564-09b91f2903f0)
+
+A "console" window will open below with the output from the program
+
+![ejemploRunSuccess](https://github.com/johncroth/pythonEd2024/assets/122372203/13ad360a-dddf-4a85-b1df-5560ccde8f8a)
+
+
+# Exercises
+
+1.  A. Create a new Python file called `ejemplo_1.py`
+
+    B. Copy the Python program in the box to the windows clipboard, by clicking on the button in the right corner. 
+Then paste the code into the file by right-clicking in the editor window and choosing `Paste`.
+
+    ```python
+    print("Hola y benvinido a PyCharm")
+    print("PyCharm puede hacer muchas cosas, pero")
+    print("es mejor enfocar en las cosas basicas.")
+    ```
+
+    C. Run the program, by right-clicking and selecting `Run`. Read the 3 lines of output.
+
+    D. Delete the file `ejemplo_1.py`
