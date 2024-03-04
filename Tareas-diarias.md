@@ -1,81 +1,80 @@
-# Opening your Project with PyCharm
+# Abriendo su proyecto con PyCharm
 
-Every day at the start of class, you will need to open your Project. After starting the PyCharm application,
-do the following:
+Todos los días, al comienzo de la clase, deberás abrir tu Proyecto. Después de iniciar la aplicación PyCharm,
+Haz lo siguiente:
 
-1. Close any open project windows with `File > Close Project`
+1. Cierre cualquier ventana de proyecto abierta con `File > Close Project`
 
-    You will end up at the `Welcome to PyCharm` window.
+    Terminarás en le `Welcome to PyCharm` ventana.
 
-2. Choose your project from the list of PyCharm projects.
+2. Elija su proyecto de la lista de proyectos de PyCharm.
 
     ![openProject](https://github.com/johncroth/pythonEd2024/assets/122372203/f253c5b5-07fa-47ac-bbd7-0e7d837096b8)
 
-    After several seconds, your project will be ready for you to create and edit files.
+    Después de varios segundos, su proyecto estará listo para que pueda crear y editar archivos.
 
-# Creating a New Python File
+# Crear un nuevo archivo Python
 
-Python programs live in files. In every lesson in this class, you will need to create several new Python files with
-certain names. Let's see how to do this. 
+Los programas Python viven en archivos. En cada lección de esta clase, necesitará crear varios archivos Python nuevos con
+ciertos nombres. Veamos cómo hacer esto.
 
-To start, make sure your project is open, by noting the name as indicated here. Other student's projects will look
-much the same, so make sure it is yours. You can review how to open your project here. TODO LINK
+Para comenzar, asegúrese de que su proyecto esté abierto. Compruebe el nombre con atención: los proyectos de otros estudiantes se verán lo mismo.
 
-1. Using the Menus at the top of the page, choose `File > New`. 
+1. Usando los menús en la parte superior de la página, elija `File > New`. 
 
     ![fileNew](https://github.com/johncroth/pythonEd2024/assets/122372203/3dc6d6f7-a6e2-4477-97ed-5d7e954ff713)
 
-2. Then *carefully* choose `Python File` from the list that appears, as below
+2. Luego *cuidadosamente* elige `Python File`de la lista que aparece, como se muestra a continuación
 
     ![newFilePythonFile](https://github.com/johncroth/pythonEd2024/assets/122372203/16c066e1-bbe1-494f-9846-82998e3686eb)
 
-3. Type the name of the file, and press Enter. A new tab will open for editing this file.
+3. Escriba el nombre del archivo y presione Enter. Se abrirá una nueva pestaña para editar este archivo.
 
     ![newFileReady](https://github.com/johncroth/pythonEd2024/assets/122372203/37c4667a-290c-498d-b36f-a218a6fd83f5)
 
-# Deleting Files
+# Eliminar archivos
 
-If you make a mistake, such as choosing something other than `Python File` from the list, cancel the procedure if you
-can. In the worst case, you can delete the file. (But be careful not to delete the wrong files!)
+Si comete un error, como elegir algo que no sea "Python File" de la lista, cancele el procedimiento si
+poder. En el peor de los casos, puedes eliminar el archivo. (¡Pero tenga cuidado de no eliminar los archivos incorrectos!)
 
-Right-click on the file name in the list of project files, then select `Delete`, and click `Okay` in the confirmation
-box that appears.
+Haga clic derecho en el nombre del archivo en la lista de archivos del proyecto, luego seleccione "Delete" y haga 
+clic en "Okay" en la confirmación. cuadro que aparece.
 
 ![rightClickDeleteFile](https://github.com/johncroth/pythonEd2024/assets/122372203/177968fe-70e3-48e6-968b-8426cacb019b)
 
 
-# Undeleting Files
+# Recuperar archivos
 
-And if you make a mistake deleteing a file, and you realize it immediately, you can restore the file by choosing
+Y si comete un error al eliminar un archivo y se da cuenta de inmediato, puede restaurar el archivo eligiendo
 `Edit > Undo`
 
 ![undoDeleteFile](https://github.com/johncroth/pythonEd2024/assets/122372203/ccb76eda-aff4-457b-8d35-8fb8eb3bf4bd)
 
-# Opening Files
+# Abrir archivos
 
-To open a file in your project, just double-click on the file in the Project file list. This list can be hidden
-or shown by clicking on the vertical `Project` area on the left of the project window, circled below:
+Para abrir un archivo en su proyecto, simplemente haga doble clic en el archivo en la lista de archivos 
+del proyecto. Esta lista se puede ocultar o se muestra haciendo clic en el área vertical "Proyecto" 
+a la izquierda de la ventana del proyecto, marcada con un círculo a continuación:
 
 ![projectVerticalButton](https://github.com/johncroth/pythonEd2024/assets/122372203/80ba625b-ec53-4e1c-abbe-176937f7253f)
 
-# Running Programs
+# Programas en ejecución
 
-There are a few ways to run the program in your file, but most of them are error prone. The best way is to right-click
-in the editor, and choose `Run` from the menu, about halfway down.
+Hay algunas formas de ejecutar el programa en su archivo, pero la mayoría son propensas a errores. La mejor manera es hacer clic derecho. en el editor y elija "Ejecutar" en el menú, aproximadamente a la mitad.
 
 ![clickDerechoRunEjemplo](https://github.com/johncroth/pythonEd2024/assets/122372203/51325ec1-070c-4c47-9564-09b91f2903f0)
 
-A "console" window will open below with the output from the program
+Se abrirá una ventana de "consola" a continuación con el resultado del programa.
 
 ![ejemploRunSuccess](https://github.com/johncroth/pythonEd2024/assets/122372203/13ad360a-dddf-4a85-b1df-5560ccde8f8a)
 
 
 # Exercises
 
-1.  A. Create a new Python file called `ejemplo_1.py`
+1.  A. Crea un nuevo archivo Python llamado`ejemplo_1.py`
 
-    B. Copy the Python program in the box to the windows clipboard, by clicking on the button in the right corner. 
-Then paste the code into the file by right-clicking in the editor window and choosing `Paste`.
+    B. Copie el programa Python en el cuadro al portapapeles de Windows, haciendo clic en el botón en la esquina derecha.
+Luego pegue el código en el archivo haciendo clic derecho en la ventana del editor y eligiendo "Pegar".
 
     ```python
     print("Hola y benvinido a PyCharm")
@@ -83,6 +82,9 @@ Then paste the code into the file by right-clicking in the editor window and cho
     print("es mejor enfocar en las cosas basicas.")
     ```
 
-    C. Run the program, by right-clicking and selecting `Run`. Read the 3 lines of output.
+    C. Ejecute el programa haciendo clic derecho y seleccionando "Ejecutar". Lea las 3 líneas de salida.
 
-    D. Delete the file `ejemplo_1.py`
+    D. Eliminar el archivo `ejemplo_1.py`
+
+    E. Recupera el archivo y ejecútalo nuevamente.
+
