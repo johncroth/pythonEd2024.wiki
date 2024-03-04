@@ -52,5 +52,4 @@ derecha de la ventana.
 
 ## Listo
 
-Next go here...
-
+A continuación algunas tareas [básicas](Basicas).
