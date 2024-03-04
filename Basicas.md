@@ -51,7 +51,7 @@ a la izquierda de la ventana del proyecto, marcada con un círculo a continuaci�
 
 # Cómo ejecutar programas
 
-Hay algunas formas de ejecutar el programa en su archivo, pero la mayoría son propensas a errores. La mejor manera es hacer clic derecho. en el editor y elija "Ejecutar" en el menú, aproximadamente a la mitad.
+Hay algunas formas de ejecutar el programa en su archivo, pero la mayoría son propensas a errores. La mejor manera es hacer clic derecho en el editor y elija "Run" en el menú, aproximadamente a la mitad.
 
 https://github.com/johncroth/pythonEd2024/assets/122372203/480c9854-7bb6-4824-8837-6a108d249c2a
 
@@ -73,7 +73,7 @@ Luego pegue el código en el archivo: haga clic derecho en la ventana del editor
     print("es mejor enfocar en las cosas basicas.")
     ```
 
-    C. Ejecute el programa haciendo clic derecho y seleccionando "Ejecutar". Lea las 3 líneas de salida.
+    C. Ejecute el programa haciendo clic derecho y seleccionando "Run". Lea las 3 líneas de salida.
 
     D. Eliminar el archivo `ejemplo_1.py`
 
