@@ -23,7 +23,17 @@ much the same, so make sure it is yours. You can review how to open your project
 If you make a mistake, such as choosing something other than `Python File` from the list, cancel the procedure if you
 can. In the worst case, you can delete the file. (But be careful not to delete the wrong files!)
 
+Right-click on the file name in the list of project files, then select `Delete`, and click `Okay` in the confirmation
+box that appears.
+
+![rightClickDeleteFile](https://github.com/johncroth/pythonEd2024/assets/122372203/177968fe-70e3-48e6-968b-8426cacb019b)
 
 
+# Undeleting Files
+
+And if you make a mistake deleteing a file, and you realize it immediately, you can restore the file by choosing
+`Edit > Undo`
+
+![undoDeleteFile](https://github.com/johncroth/pythonEd2024/assets/122372203/ccb76eda-aff4-457b-8d35-8fb8eb3bf4bd)
 
 
