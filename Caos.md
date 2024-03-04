@@ -85,3 +85,10 @@ uno encima del otro.
 (Esto le dice a Python que mueva la tortugalo más rápido posible.
 
     D. Utilice `color(r,v,a)` para que cada línea tenga un color aleatorio diferente.
+
+***
+
+Dos paginas del Libro "Un millón de dígitos aleatorios con 100.000 desviaciones normales, 1955
+Libro, 1ª edición".
+
+![Random Digits in Book](https://bitforms.art/wp-content/uploads/2020/02/rc_amrd_w.jpg)
