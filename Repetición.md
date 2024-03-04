@@ -87,3 +87,9 @@ usted mismo lo que significa "i" y lo que muestra la línea "print(i)".
    C. Cambie el programa para que imprima valores entre 2 y 8 en lugar de entre 4 y 7 como lo hace en la parte A.
 
 
+
+***
+
+Eliminar copias no es tomar atajos ("cut corners")
+
+![Bart and Loops](https://education.launchcode.org/lchs/_images/loop-comic.png)
