@@ -3,7 +3,7 @@
 ## Plane de Clase
 1. [Benvenido](Benvenido)
 1. [Tareas diarias](Tareas-diarias)
-1. [Tu Primero Programa](Tu-Primero-Programa)
+1. [Imprimir](Imprimir)
 1. [Repetición](Repetición)
 1. [Dibujos](Dibujos)
 1. [Repetición otra vez](Repetición-otra-vez)
