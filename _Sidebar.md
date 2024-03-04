@@ -1,5 +1,5 @@
 1. [Benvenido](Benvenido)
-1. [Tareas diarias](Tareas-diarias)
+1. [Basicas](Basicas)
 1. [Imprimir](Imprimir)
 1. [Repetición](Repetición)
 1. [Dibujos](Dibujos)
