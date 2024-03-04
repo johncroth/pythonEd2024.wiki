@@ -68,8 +68,10 @@ Se abrirá una ventana de "consola" a continuación con el resultado del program
 
 ![ejemploRunSuccess](https://github.com/johncroth/pythonEd2024/assets/122372203/13ad360a-dddf-4a85-b1df-5560ccde8f8a)
 
+Listo! Parecen muchos detalles, pero crearás y ejecutarás muchos archivos todos los días, y estas cosas se convertirán en
+automático.
 
-# Exercises
+# Ejercicios
 
 1.  A. Crea un nuevo archivo Python llamado`ejemplo_1.py`
 
