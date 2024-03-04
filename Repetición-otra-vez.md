@@ -114,8 +114,10 @@ valor.
 
 
 ***
+***
 
-Menos mal no estamo aprendiendo COBOL.
+
+Menos mal no estamos aprendiendo COBOL.
 
 ```cobol
 IDENTIFICATION DIVISION.
