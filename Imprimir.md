@@ -2,12 +2,11 @@ Comenzamos escribiendo y ejecutando este programa lo más simple posible. El pun
 
 El programa consta de una línea de código en un archivo llamado "hola_mundo.py"
 
-* En tu editor, crea un nuevo archivo.
+* En tu editor, crea un nuevo archivo llamado `hola_mundo.py`.
 * Copie y pegue la siguiente línea en el archivo:
 ```
 print("Hola mundo")
 ```
-* "Guardar" el archivo, usando "hola_mundo.py" como nombre del archivo.
 * "Ejecuta el programa. El mensaje "Hola mundo" se imprimirá en la "consola" en la parte inferior de la pantalla. ("Print" significa "imprime", en inglés).
 
 Si esto sucede, ¡felicitaciones! Si esto no sucedió, o ve un mensaje de error o algo más, verifique su código una vez más. Pida ayuda si aún no está claro.
