@@ -1,7 +1,8 @@
 # Python, Calca, 2024
 
 ## Plane de Clase
-
+1. [Benvenidos](Benvenidos)
+1. [Tareas diarias](Tareas-diarias)
 1. [Tu Primero Programa](Tu-Primero-Programa)
 1. [Repetición](Repetición)
 1. [Dibujos](Dibujos)
