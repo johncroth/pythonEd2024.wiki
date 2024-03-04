@@ -178,3 +178,7 @@ años a una edad en días) y ejecutarlo.
     A. Uno por uno, busque y corrija los 3 errores del programa.
 
     B. Leyendo el programa y el resultado, explica brevemente qué hace la línea `nombre_completo = nombres + " " + apellidos`.
+
+***
+
+![Pensando](https://pbs.twimg.com/media/EhfTU5cWoAYlKHs?format=jpg&name=medium)
