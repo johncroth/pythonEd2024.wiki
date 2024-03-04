@@ -73,6 +73,6 @@ de ingles en español?
 
 ***
 
-![pet2001](https://github.com/johncroth/pythonEd2024/assets/122372203/1304a017-33e7-48ff-ac82-cc05713a6c2d)
+![Commodore PET](https://www.nightfallcrew.com/wp-content/uploads/2014/08/IMG_2154.jpg?81e99d)
 
-Tiempo de juego en el Commodore PET. Al carecer de disco duro, la platina de casete situada a la izquierda del horrible teclado servía para almacenar programas y datos. Espera, ¿sabes siquiera qué es una cinta de casete?
+Los impresionantes gráficos del Commodore PET, c. 1978. (Yo nunca estuve impresionado.) Al carecer de disco duro, la platina de casete situada a la izquierda del horrible teclado servía para almacenar programas y datos. Espera, ¿sabes siquiera qué es una cinta de casete?
