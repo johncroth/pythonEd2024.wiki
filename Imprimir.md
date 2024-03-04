@@ -18,10 +18,10 @@ Hay un par de cosas importantes que recordar.
 
 
 ***
+![Univac Console](https://www.computer-history.info/Page4.dir/pages/Univac.dir/images/UNIVAC1.jpg)
 
-![console](https://github.com/johncroth/pythonEd2024/assets/122372203/d8140f54-a187-4408-b324-7114f6c010c1)
-
-La consola del UNIVAC-1 ("Universal Automatic Computer") inventada en 1951. En 73 años no hemos aprendido a vivir sin una consola.
+La consola del UNIVAC-1 ("Universal Automatic Computer") inventada en 1951. En 73 años no hemos aprendido a vivir sin una consola,
+aunque ya no necesitamos papel
 
 ***
 
