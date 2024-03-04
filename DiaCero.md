@@ -1,51 +1,56 @@
-# Welcome
+# Bienvenido a Python
 
-In this class we will learn the most basic parts of computer programming. We will use the Python programming language,
-which is very popular, widely used, and typical of many programming languages.
+En esta clase aprenderemos las partes más básicas de la programación informática. Usaremos el lenguaje de programación Python,
+el cual es muy popular, ampliamente utilizado y típico de muchos lenguajes de programación.
 
 ## PyCharm
 
-We will be using an application called PyCharm to write and run Python programs. PyCharm is the most popular tool for writing
-program in Python. One reason it is popular is that our version, it is free for anyone to use, and will remain so
-in the future, should you wish to use it outside of class.
+Usaremos una aplicación llamada PyCharm para escribir y ejecutar programas Python. 
+PyCharm es la herramienta más popular para escribir.
+programa en Python. Una de las razones por las que es popular es que nuestra versión es gratuita 
+para que cualquiera pueda usarla y seguirá siéndolo en el futuro, si deseas utilizarlo fuera de clase.
 
-There is a disadvantage of PyCharm: it can be distracting because there are so many ways that it tries to help you. Try to focus
-on the basic operations: creating files, writing program in those files, running those programs, and reading the output.
+PyCharm tiene una desventaja: puede distraerte porque hay muchas formas en las que intenta ayudarte. Intenta concentrarte
+sobre las operaciones básicas: crear archivos, escribir programas en esos archivos, ejecutar esos programas y leer el resultado.
 
-Because you will be sharing your computer with students in other classes, it is important to create a "Project" to store
-all your work. Every class you will begin by opening your project, and end by closing your project.
+Debido a que compartirá su computadora con estudiantes de otras clases, es importante crear un "Proyecto" para almacenar
+todo tu trabajo. Cada clase comenzará abriendo su proyecto y terminará cerrando su proyecto.
 
-We need you to create this project in a particular folder with a particular name, as follows.
+Necesitamos que cree este proyecto en una carpeta particular con un nombre particular, de la siguiente manera.
 
-## Creating your Pycharm Project
+## Creando tu proyecto PyCharm
 
-1. Start Pycharm Community Edition
+1. Inicie la "PyCharm Community Edition"
 
     ![startPycharm](https://github.com/johncroth/pythonEd2024/assets/122372203/38cfe000-5224-4159-8470-6595598bbc53)
 
-2. Close any open projects. Choose `File > Close Project` in any open PyCharm window.
+2. Cierre todos los proyectos abiertos. Elija `File > Close Project` en cualquier ventana abierta de PyCharm.
 
     ![CloseProject](https://github.com/johncroth/pythonEd2024/assets/122372203/a4386ab1-48dd-45d2-81b5-9c8bfcb89a1f)
 
-    Eventually you will see the "Welcome to PyCharm" window like this:
+    Finalmente verá la ventana "Welcome to PyCharm" como esta:
 
     ![newProject](https://github.com/johncroth/pythonEd2024/assets/122372203/1cce9437-525c-47f9-afe4-59dd75240b8a)
     
-3. Click on the `New Project` button. The window will change to this form:
+3. Haga clic en el botón `New Project`. La ventana cambiará a esta forma:
 
     ![newProjectWindow](https://github.com/johncroth/pythonEd2024/assets/122372203/652c8887-bd30-465c-afe8-9c73e3ac2f64)
 
-4. In the first field, change the `Name:` to `python2024` followed by your nombre and apellido, like this: `python2024JulioVelazco`
+4. En el primer campo, cambie el `Name:` a `python2024` seguido de tu nombre y apellido, como en este ejemplo: `python2024JulioVelazco`
 
-5. *Carefully* change the `Location`. Click on the folder on the right of the line to open a file selector, and select `D:\HukiPython`. This folder should already exist; ask for help if it does not.
+5. *Con cuidado* cambia la `Location`. Haga clic en la carpeta a la derecha de la línea para abrir un selector de archivos y seleccione `D:\HukiPython`. Esta carpeta ya debería existir; Pida ayuda si no es así.
 
     ![projectPath](https://github.com/johncroth/pythonEd2024/assets/122372203/1a0608a4-523d-47d6-a0cc-1c75e41ebcd3)
 
-6. Make sure you have got the previous two steps correct. If you get them wrong, you could disrupt another students work.
-When you are sure, click the `Create` button in the lower right corner of the window.
+6. Asegúrate de haber seguido correctamente los dos pasos anteriores. Si los entiende mal, podría interrumpir 
+el trabajo de otros estudiantes. Cuando esté seguro, haga clic en el botón `Create` en la esquina inferior 
+derecha de la ventana.
    
-7. PyCharm will open the new project, and then may seem slow or busy for a few minutes. Eventually, you will reach this point:
+7. PyCharm abrirá el nuevo proyecto y luego puede parecer lento u ocupado durante unos minutos. Finalmente llegarás a este punto:
 
     ![projectReady](https://github.com/johncroth/pythonEd2024/assets/122372203/993faf88-0171-4473-8536-f390dc64ebe1)
 
+## Listo
+
+Next go here...
 
