@@ -1,6 +1,7 @@
 # Opening your Project with PyCharm
 
-Every day at the start of class, you will need to open your Project.
+Every day at the start of class, you will need to open your Project. After starting the PyCharm application,
+do the following:
 
 1. Close any open project windows with `File > Close Project`
 
