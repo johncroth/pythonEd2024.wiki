@@ -58,7 +58,7 @@ a la izquierda de la ventana del proyecto, marcada con un círculo a continuaci�
 
 ![projectVerticalButton](https://github.com/johncroth/pythonEd2024/assets/122372203/80ba625b-ec53-4e1c-abbe-176937f7253f)
 
-# Programas en ejecución
+# Cómo ejecutar programas
 
 Hay algunas formas de ejecutar el programa en su archivo, pero la mayoría son propensas a errores. La mejor manera es hacer clic derecho. en el editor y elija "Ejecutar" en el menú, aproximadamente a la mitad.
 
@@ -76,7 +76,7 @@ automático.
 1.  A. Crea un nuevo archivo Python llamado`ejemplo_1.py`
 
     B. Copie el programa Python en el cuadro al portapapeles de Windows, haciendo clic en el botón en la esquina derecha.
-Luego pegue el código en el archivo haciendo clic derecho en la ventana del editor y eligiendo "Pegar".
+Luego pegue el código en el archivo haciendo clic derecho en la ventana del editor y eligiendo "Paste".
 
     ```python
     print("Hola y benvinido a PyCharm")
