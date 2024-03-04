@@ -32,7 +32,7 @@ Necesitamos que cree este proyecto en una carpeta particular con un nombre parti
 
     ![newProject](https://github.com/johncroth/pythonEd2024/assets/122372203/1cce9437-525c-47f9-afe4-59dd75240b8a)
     
-3. Haga clic en el botón `New Project`. La ventana cambiará a esta forma:
+3. Haga clic en el botón `New Project`, que puedes encontrar en la imagen de arriba. La ventana cambiará a esta forma:
 
     ![newProjectWindow](https://github.com/johncroth/pythonEd2024/assets/122372203/652c8887-bd30-465c-afe8-9c73e3ac2f64)
 
