@@ -90,6 +90,8 @@ usted mismo lo que significa "i" y lo que muestra la línea "print(i)".
 
 ***
 
-Eliminar copias no es tomar atajos ("cut corners")
+> Eliminar copias no es tomar atajos ("to cut corners")
 
-![Bart and Loops](https://education.launchcode.org/lchs/_images/loop-comic.png)
+> ![Bart and Loops](https://education.launchcode.org/lchs/_images/loop-comic.png)
+
+***
