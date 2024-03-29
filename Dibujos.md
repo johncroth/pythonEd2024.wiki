@@ -75,4 +75,4 @@ de ingles en español?
 
 > ![Commodore PET](https://www.nightfallcrew.com/wp-content/uploads/2014/08/IMG_2154.jpg?81e99d)
 
-> Los impresionantes gráficos del Commodore PET, c. 1978. (Yo nunca estuve impresionado.) Al carecer de disco duro, la platina de casete situada a la izquierda del horrible teclado servía para almacenar programas y datos. Espera, ¿sabes siquiera qué es una cinta de casete?
+> Los impresionantes gráficos del Commodore PET, c. 1978. (Yo nunca estuve impresionado.) Como era normal en aquella época, la grabadora de casetes funcionaba (no muy bien) como una unidad USB. No había disco duro.
