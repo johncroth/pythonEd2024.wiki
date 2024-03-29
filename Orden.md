@@ -87,6 +87,8 @@ elemento de la lista original, después de `cosas[0]` y `cosas[1]`.
 
 # Ejercicios
 
+
+
 1. Spam. Save the following in the file `orden_1.py` 
 ```python
 correos = ["george@aol.com", "nadie@example.com", "wilmer@juno.com", "dolores@hotmail.com"]
@@ -168,4 +170,10 @@ de 10 números aleatorios entre 0 y 100.
     
     E. Cambie el programa para promediar 20 números aleatorios en cada paso, en lugar de 5. ¿Alguno de los valores
      por encima de cambiar significativamente? Pruébalo y descúbrelo.
-    
+
+***    
+
+> ![punchcardsorter (Phone)](https://github.com/johncroth/pythonEd2024/assets/122372203/4c3087fe-2654-40f6-b1d5-48882650497d)
+> ![punchcard](https://github.com/johncroth/pythonEd2024/assets/122372203/20d36008-14b9-44c1-b3f8-620a72c24bc0)
+
+> La clasificación es un problema fundamental en informática, ¡incluso más antiguo que las computadoras! Máquinas como esta clasificadora de tarjetas perforadas son 50 años anteriores a las computadoras digitales. Los valores se codifican en tarjetas practicando agujeros en las posiciones numeradas y la máquina puede clasificarlos mecánicamente.
