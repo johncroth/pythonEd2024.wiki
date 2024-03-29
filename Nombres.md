@@ -180,5 +180,5 @@ años a una edad en días) y ejecutarlo.
     B. Leyendo el programa y el resultado, explica brevemente qué hace la línea `nombre_completo = nombres + " " + apellidos`.
 
 ***
+![pensar_en_nombres (Phone)](https://github.com/johncroth/pythonEd2024/assets/122372203/0443db54-225f-4ac0-90d7-d70cf36bd3e3)
 
-![Pensando](https://pbs.twimg.com/media/EhfTU5cWoAYlKHs?format=jpg&name=medium)
