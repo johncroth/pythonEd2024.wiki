@@ -9,6 +9,6 @@
 1. [Memoria](Memoria)
 1. [Entradas](Entradas)
 1. [Tiempo](Tiempo)
-1. [Conjuntos][Conjuntos]
+1. [Conjuntos](Conjuntos)
 1. [Orden](Orden)
 1. [Si](Si)
