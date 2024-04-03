@@ -52,11 +52,12 @@ print("El mas grande es", en_orden[999])
 print("El mediano es", en_orden[500])
 ```
 Because the list is sorted, we know the smallest and largest values are in the first and last entries of the list.
-The "median" is not the average, but half the results are smaller and half are larger than en_orden[500].
+The "median" is not the average, but we know 500 of the values are smaller and the other
+half 500 larger than the value in `en_orden[500]`.
 
-Run the program a few times; note that even in 1000 roles we do not always see a total of "5" or of "30", 
+Run the program a few times. Note that even in 1000 roles we do not always see a total of "5" or of "30", 
 meaning 5 ones and 5 sixes are still rare. These "statistics" on the trial, are ways of describing the
-large set of numbers. We explore this in the exercise below.
+large set of numbers. We explore this a little more in the exercise below.
 
 # Ejercicios
 
