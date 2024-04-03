@@ -23,9 +23,11 @@ If you want to use the third item in a list, you can get it like this. (Add thes
 tercera_cosa = cosas[2]
 print( "La tercera cosa para hacer es", tercera_cosa )
 ```
-Why `2` and not `3`? Because item `0` is the first item in the list. Add the following line:
+Why `2` and not `3`? Because item `0` is the first item in the list. Add the following line and execute the program
+to see this.
 ```python
 print( "La primera cosa es", cosas[0] )
+```
 
 ### Length
 
@@ -97,9 +99,3 @@ and use `randint(0,7)` to choose a response at random.
 4. A. Write a program in `conjuntos_4.py` that prints out list of random numbers between 0 and 100. The length of this list should be a random number between 5 and 10.
 
    B. Next, modify the program so that it prints out 5 such lists of random length.
-
-
-
-
-
-
