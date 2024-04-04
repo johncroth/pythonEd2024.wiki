@@ -9,7 +9,7 @@ cosas = [ "Comer", "Programar", "Lavar", "Dormir" ]
 print( "Hoy dia, vamos a: ", cosas )
 
 print( "Cosas para hacer:" )
-for i in cosas_para_hacer:
+for i in cosas:
     print( "-->", i )
 ```
 Notice something new: the `for i in` loop looks familiar, but here the list is playing the role of the `range` we used before,
@@ -58,9 +58,7 @@ The English word `append` translates to "adjuntar". So, this program adds an ran
 
 # Ejercicios
 
-1. Correct a program.
-
-2. *Spam.* Save and exeicute the following in the file `conjuntos_1.py`:
+2. *Spam.* Save and execute the following in the file `conjuntos_1.py`:
 
    ```python
    correos = ["george@aol.com", "nadie@example.com", "wilmer@juno.com", "dolores@hotmail.com"]
@@ -68,14 +66,27 @@ The English word `append` translates to "adjuntar". So, this program adds an ran
    for email in correos:
        print("Querido(a)", email )
        print("Gracias por utilizar nuestras aplicaciones gratuitas y permitirnos")
-       print("bombardearlo con anuncios. Si tienes alguna pregunta,")
-       print("pregúntale a alguien más.")
-       print("Atentamente, nosotros.")
+       print("bombardearlo con anuncios. Atentamente, nosotros.")
+       print("----")
     ```
 
     A. Add a new email address, in the second position in the list, to the list of emails.
 
     B. Add the line `print( "Correo electronico numero diez es", correos[10])` at the end of the program. What happens and why?
+
+2. Correct the following program, which is intended to print "Miguel," "Valentina", "Carlos", and the whole list in alphabetical
+order.
+```python
+mi_lista_negra = [[
+    "Alejandro", "maria", "Diego",, "Gabriela",
+    "Carlos", Lucia, "Juan", "Sofia," "Miguel", "Valentina"
+]
+
+print( mi_lista_negra[-1] )
+print( mi_lista_negra[len(mi_lista_negra)]
+print( mi_lista_negra(4) )
+print( mi_lista_negra.sorted )
+```
 
 3. Escriba un juego de adivinación simple en el archivo `conjuntos_2.py` comenzando con el siguiente código.
     ```python
