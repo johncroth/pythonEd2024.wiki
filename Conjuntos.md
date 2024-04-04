@@ -54,24 +54,27 @@ print("Finalmente, tenemos:", numeros)
 ```
 The English word `append` translates to "adjuntar". So, this program adds an random number to the end of the empty list `numeros` 
 10 times in succession.
-```
+
 
 # Ejercicios
 
 1. Correct a program.
 
-2. *Spam.* Save and exeicute the following in the file `conjuntos_1.py` 
-```python
-correos = ["george@aol.com", "nadie@example.com", "wilmer@juno.com", "dolores@hotmail.com"]
+2. *Spam.* Save and exeicute the following in the file `conjuntos_1.py`:
 
-for email in correos:
-    print("Querido(a)", email )
-    print("Gracias por utilizar nuestras aplicaciones gratuitas y permitirnos")
-    print("bombardearlo con anuncios. Si tienes alguna pregunta,")
-    print("pregúntale a alguien más.")
-    print("Atentamente, nosotros.")
-```
+   ```python
+   correos = ["george@aol.com", "nadie@example.com", "wilmer@juno.com", "dolores@hotmail.com"]
+
+   for email in correos:
+       print("Querido(a)", email )
+       print("Gracias por utilizar nuestras aplicaciones gratuitas y permitirnos")
+       print("bombardearlo con anuncios. Si tienes alguna pregunta,")
+       print("pregúntale a alguien más.")
+       print("Atentamente, nosotros.")
+    ```
+
     A. Add a new email address, in the second position in the list, to the list of emails.
+
     B. Add the line `print( "Correo electronico numero diez es", correos[10])` at the end of the program. What happens and why?
 
 3. Escriba un juego de adivinación simple en el archivo `conjuntos_2.py` comenzando con el siguiente código.
