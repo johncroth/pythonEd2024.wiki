@@ -92,6 +92,17 @@ Mas o menos como esto:
 and smallest times. Step 3. Find the median time. Step 4 Add all then numbers in the list, and print out the average time.
 
 
+3. The following program almost puts the list in alphabetical order, but not quite. Fix it so it works better, but 
+what do you think the issue is?
+```python
+mi_lista_negra = [
+    "Alejandro", "maria", "Diego", "Gabriela",
+    "Carlos", "Lucia", "Juan", "Sofia", "Miguel", "Valentina"
+]
+en_orden = sorted( mi_lista_negra )
+print(en_orden)
+```
+
 ***    
 
 > ![punchcardsorter (Phone)](https://github.com/johncroth/pythonEd2024/assets/122372203/4c3087fe-2654-40f6-b1d5-48882650497d)
