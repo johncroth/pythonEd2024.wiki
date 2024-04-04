@@ -75,7 +75,7 @@ The English word `append` translates to "adjuntar". So, this program adds an ran
     B. Add the line `print( "Correo electronico numero diez es", correos[10])` at the end of the program. What happens and why?
 
 2. In `conjuntos_2.py` copy and execute the following code. Step by step, correct the following program, 
-which is intended to print "Miguel," "Valentina", "Carlos", and then the whole list in alphabetical order.
+which is intended to print "Miguel," "Valentina", "Carlos".
 ```python
 mi_lista_negra = [[
     "Alejandro", "maria", "Diego",, "Gabriela",
@@ -85,7 +85,6 @@ mi_lista_negra = [[
 print( mi_lista_negra[-1] )
 print( mi_lista_negra[len(mi_lista_negra)]
 print( mi_lista_negra(4) )
-print( mi_lista_negra.sorted )
 ```
 
 3. Escriba un juego de adivinación simple en el archivo `conjuntos_2.py` comenzando con el siguiente código.
