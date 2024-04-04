@@ -1,17 +1,4 @@
 
-Sorting a list
-lists as a funny way to name variables.
-
-Exercises
-
-Errors: including index out of range.
-sum function
-percentiles of a list
-percentiles of summations of lists of random numbers.
-removing from list.
-
-
-
 Muy a menudo, una lista representará datos recopilados de alguna fuente y querrá analizar estos datos.
 Para hacerlo, a menudo necesitamos ordenar los elementos de la lista.
 
