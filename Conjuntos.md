@@ -1,7 +1,7 @@
 ## Lists
 
 A variable can be assigned a list of values instead of individual values; we just put the items inside square brackets `[]`.
-Copy, paste, and execute the following as `reunion_a.py`:
+Copy, paste, and execute the following as `conjuntos_a.py`:
 
 ```python
 cosas = [ "Comer", "Programar", "Lavar", "Dormir" ]
@@ -17,7 +17,7 @@ and the loop variable `i` takes the value of the items in the list successively.
 
 ### Individual items
 
-If you want to use the third item in a list, you can get it like this. (Add these lines to `reunion_a.py`)
+If you want to use the third item in a list, you can get it like this. (Add these lines to `conjuntos_a.py`)
 
 ```python
 tercera_cosa = cosas[2]
@@ -40,7 +40,7 @@ print( "Hay", numero_de_cosas, "cosas para hacer" )
 
 ### Building lists one item at a time
 
-Save and execute the following program in `reunion_b.py`:
+Save and execute the following program in `conjuntos_b.py`:
 
 ```python
 from random import randint
@@ -58,7 +58,7 @@ The English word `append` translates to "adjuntar". So, this program adds an ran
 
 # Ejercicios
 
-2. *Spam.* Save and execute the following in the file `conjuntos_1.py`:
+1. *Spam.* Save and execute the following in the file `conjuntos_1.py`:
 
    ```python
    correos = ["george@aol.com", "nadie@example.com", "wilmer@juno.com", "dolores@hotmail.com"]
@@ -74,8 +74,8 @@ The English word `append` translates to "adjuntar". So, this program adds an ran
 
     B. Add the line `print( "Correo electronico numero diez es", correos[10])` at the end of the program. What happens and why?
 
-2. Correct the following program, which is intended to print "Miguel," "Valentina", "Carlos", and the whole list in alphabetical
-order.
+2. In `conjuntos_2.py` copy and execute the following code. Step by step, correct the following program, 
+which is intended to print "Miguel," "Valentina", "Carlos", and then the whole list in alphabetical order.
 ```python
 mi_lista_negra = [[
     "Alejandro", "maria", "Diego",, "Gabriela",
@@ -112,4 +112,4 @@ and use `randint(0,7)` to choose a response at random.
 
 4. A. Write a program in `conjuntos_4.py` that prints out list of random numbers between 0 and 100. The length of this list should be a random number between 5 and 10.
 
-   B. Next, modify the program so that it prints out 5 such lists of random length.
+   B. Next, modify the program so that it prints out 5 such lists of random numbers of random lengths.
