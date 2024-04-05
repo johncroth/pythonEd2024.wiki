@@ -1,7 +1,6 @@
-Programs need to alter their behavior based on other conditions: user actions,
-time of day, Internet availability, etc. In Python, at the most basic level, we use
-with the construction `if...else:` ("if...or else:"). Save and run the first example below in
-`si_a.py`. Try it with multiple passwords, including "python".
+Sometimes, we need to do one thing or a different thing depending on certain conditions. In Python, 
+at the most basic level, we use with the construction `if...else:` ("si...o si no:"). Save and execute the first example below in
+`si_a.py`. Try using different passwords, including, of course, "python".
 
 ```python
 entrada = input("Introduce la contraseña: ")
