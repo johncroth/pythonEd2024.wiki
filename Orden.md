@@ -88,9 +88,7 @@ Mas o menos como esto:
     El mas largo era  0.8117647171020508
     ```
 
-    Break into steps. Step 1, append the times to a list and print out the list. Step 2. Sort the list, and print out the longest
-and smallest times. Step 3. Find the median time. Step 4 Add all then numbers in the list, and print out the average time.
-
+    (Here is one way to break this into parts. (1) Review exercise 3 in the "Tiempo" section. (2) Write a program that measure the elapsed time and prints out the time, 3 times instead of 10. (2) If necessary, convert this to use a `for` loop. (3) Instead of printing out the times, append the times to a list, and print the list out at the end. (4) Increase the range in the loop to 10. (5) Compute the statistics by printing out the first and last elements of the sorted list.)
 
 3. The following program almost puts the list in alphabetical order, but not quite. Fix it so it works better, but 
 what do you think the issue is?
