@@ -1,6 +1,6 @@
-Sometimes, we need to do one thing or a different thing depending on certain conditions. In Python, 
-at the most basic level, we use with the construction `if...else:` ("si...o si no:"). Save and execute the first example below in
-`si_a.py`. Try using different passwords, including, of course, "python".
+A veces, necesitamos hacer una cosa u otra diferente dependiendo de ciertas condiciones. En pitón,
+en el nivel más básico, usamos con la construcción `if...else:` ("si...o si no:"). Guarde y ejecute el primer ejemplo a continuación en
+`si_a.py`. Intente utilizar contraseñas diferentes, incluida, por supuesto, "python".
 
 ```python
 entrada = input("Introduce la contraseña: ")
@@ -39,15 +39,8 @@ También puedes usar `==`, aunque eso tiene más sentido. para números enteros.
 
 # Ejercicios
 
-1. Guarde en `si_1.py`, ejecute y corrija los errores
-```python
-contraseña == "foo"
-entrada = input("Introduce la contraseña: ")
-if entrada = contraseña:
-   print( "Correcto, continua.")
-else
-   print( entrada, "is incorrecto, chau." )
-```
+1. In `si_1.py`, write a program that asks the user to enter a new password, and then to re-enter the new password. Print
+an approrpiate message if the two entries match, and a different message if they do not.
 
 2. Escriba un programa en el archivo `si_2.py` que cuente el número de veces entre 1000 que `randint(0,10)` devuelve `2`
 
@@ -59,15 +52,16 @@ else
     edads = 17, 23, 16, 24, 18
     ciudades = [ "Calca", "Lamay", Lamay, "Calca", "Calca" ]
 
-
     num_personas = len(nombres)
     for i in range(0, num_personas):
         if edads[i] >= 18:
             print(nombres[i], "puede votar en", ciudades[i])
+        else:
+            print(nombres[i], "no puede votar")
     ```
 
-    B. El programa contiene los nombres de 5 personas, y sus respectivas edades, ciudades e impresiones.
+    B. El programa contiene los nombres de 5 personas, y sus respectivas edades, ciudades. 
 excluir a aquellos que tienen edad suficiente para votar. Añade dos personas al programa, que vivan en Calca, y dale
-les envejecen para que uno pueda votar y el otro no.
+les edads para que uno pueda votar y el otro no.
 
     C. Cambie el programa para generar solo los nombres de las personas en la lista que pueden votar y tambien viven en Calca.
