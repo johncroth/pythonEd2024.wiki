@@ -1,7 +1,5 @@
-## Lists
-
-A variable can be assigned a list of values instead of individual values; we just put the items inside square brackets `[]`.
-Copy, paste, and execute the following as `conjuntos_a.py`:
+A una variable se le puede asignar una lista de valores en lugar de valores individuales; simplemente ponemos los elementos entre corchetes `[]`.
+Copie, pegue y ejecute lo siguiente como `conjuntos_a.py`:
 
 ```python
 cosas = [ "Comer", "Programar", "Lavar", "Dormir" ]
@@ -12,35 +10,34 @@ print( "Cosas para hacer:" )
 for i in cosas:
     print( "-->", i )
 ```
-Notice something new: the `for i in` loop looks familiar, but here the list is playing the role of the `range` we used before,
-and the loop variable `i` takes the value of the items in the list successively.
+Observe algo nuevo: el bucle `for i in` parece familiar, pero aquí la lista desempeña el papel del `rango` que usamos antes.
+y la variable de bucle `i` toma el valor de los elementos de la lista sucesivamente.
 
-### Individual items
+### Artículos individuales
 
-If you want to use the third item in a list, you can get it like this. (Add these lines to `conjuntos_a.py`)
+Si desea utilizar el tercer elemento de una lista, puede obtenerlo así. (Agrega estas líneas a `conjuntos_a.py`):
 
 ```python
 tercera_cosa = cosas[2]
 print( "La tercera cosa para hacer es", tercera_cosa )
 ```
-Why `2` and not `3`? Because item `0` is the first item in the list. Add the following line and execute the program
-to see this.
+¿Por qué "2" y no "3"? Porque el elemento "0" es el primer elemento de la lista. Agregue la siguiente línea y ejecute el programa.
+para ver esto.
 ```python
 print( "La primera cosa es", cosas[0] )
 ```
 
-### Length
-
-To find the length of a list, use the "built-in function" `len(x)` like this:
+### Longitud
+Para encontrar la longitud de una lista, use la "función incorporada" `len(x)` así:
 
 ```python
 numero_de_cosas = len(cosas)
 print( "Hay", numero_de_cosas, "cosas para hacer" )
 ```
 
-### Building lists one item at a time
+### El edificio enumera un elemento a la vez
 
-Save and execute the following program in `conjuntos_b.py`:
+Guarda y ejecuta el siguiente programa en `conjuntos_b.py`:
 
 ```python
 from random import randint
@@ -52,13 +49,13 @@ for i in range(0,10):
 
 print("Finalmente, tenemos:", numeros)
 ```
-The English word `append` translates to "adjuntar". So, this program adds an random number to the end of the empty list `numeros` 
-10 times in succession.
+La palabra inglesa "append" se traduce como "adjuntar". Entonces, este programa agrega un número aleatorio al final de la lista vacía `numeros`
+10 veces seguidas.
 
 
 # Ejercicios
 
-1. *Spam.* Save and execute the following in the file `conjuntos_1.py`:
+1. *Spam.* Guarda y ejecuta lo siguiente en el archivo `conjuntos_1.py`:
 
    ```python
    correos = ["george@aol.com", "nadie@example.com", "wilmer@juno.com", "dolores@hotmail.com"]
@@ -70,12 +67,12 @@ The English word `append` translates to "adjuntar". So, this program adds an ran
        print("----")
     ```
 
-    A. Add a new email address, in the second position in the list, to the list of emails.
+    A. Agregue una nueva dirección de correo electrónico, en la segunda posición de la lista, a la lista de correos electrónicos.
 
-    B. Add the line `print( "Correo electronico numero diez es", correos[10])` at the end of the program. What happens and why?
+    B. Agregue la linea `print( "Correo electronico numero diez es", correos[10])` al final del programa. ¿Qué pasa y por qué?
 
-2. In `conjuntos_2.py` copy and execute the following code. Step by step, correct the following program, 
-which is intended to print "Miguel," "Valentina", "Carlos".
+2. En `conjuntos_2.py` copia y ejecuta el siguiente código. Paso a paso, corrija el siguiente programa,
+el cual se pretende imprimir "Miguel", "Valentina", "Carlos".
 ```python
 mi_lista_negra = [[
     "Alejandro", "maria", "Diego",, "Gabriela",
@@ -100,15 +97,15 @@ print( mi_lista_negra(4) )
       "No hay posibilidad."l
     ]
     ```
-    A. First, add a line that prints out an item chosen at random the list. Remember to include `from random import randint`
-and use `randint(0,7)` to choose a response at random.
+    A. Primero, agregue una línea que imprima un elemento elegido al azar en la lista. Ejecútelo varias veces para comprobarlo. Recuerde incluir 
+`from random import randint` en la primera linea.
 
-    B. Next, add a line before that point that uses `input()` that invites the use to ask any question about the future. 
+    B. A continuación, agregue una línea antes de ese punto que use `input()` que invite al usuario a hacer cualquier pregunta sobre el futuro.
 
-    C. Modify the program to repeat this 4 times, and then print "Hemos terminado."
+    C. Modifique el programa para repetir esto 4 veces y luego imprima "Hemos terminado".
 
-    D. Finally remove the last 3 responses from the `respuestas` list. Try the program a few times, and identify the problem.
+    D. Finalmente elimine las últimas 3 respuestas de la lista de `respuestas`. Pruebe el programa varias veces e identifique el problema.
 
-4. A. Write a program in `conjuntos_4.py` that prints out list of random numbers between 0 and 100. The length of this list should be a random number between 5 and 10.
+4. A. Escriba un programa en `conjuntos_4.py` que imprima una lista de números aleatorios entre 0 y 100. La longitud de esta lista debe ser un número aleatorio entre 5 y 10.
 
-   B. Next, modify the program so that it prints out 5 such lists of random numbers of random lengths.
+   B. Next, modify the program so that it prints out 8 such lists of random numbers of random lengths.
