@@ -108,4 +108,4 @@ print( mi_lista_negra(4) )
 
 4. A. Escriba un programa en `conjuntos_4.py` que imprima una lista de números aleatorios entre 0 y 100. La longitud de esta lista debe ser un número aleatorio entre 5 y 10.
 
-   B. Next, modify the program so that it prints out 8 such lists of random numbers of random lengths.
+   B. A continuación, modifique el programa para que imprima 8 de estas listas de números aleatorios de longitudes aleatorias.
