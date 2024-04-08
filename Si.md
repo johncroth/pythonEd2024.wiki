@@ -44,7 +44,7 @@ un mensaje apropiado si las dos entradas coinciden, y un mensaje diferente si no
 
 2. Escriba un programa en el archivo `si_2.py` que cuente el número de veces entre 1000 que `randint(0,10)` devuelve `2`
 
-3. Escriba un programa en el archivo `si_3.py` que cuente el número de veces en 1000000 que `randint(0,10) es menor o igual a `3`
+3. Escriba un programa en el archivo `si_3.py` que cuente el número de veces en 1000000 que `randint(0,10)` es mayor o igual a `7`
 
 4. *Listas anidadas* Los elementos de una lista pueden ser cadenas, números o incluso otras listas. 
 Aquí, supongamos que hemos invitado a ciertas familias a una fiesta,
