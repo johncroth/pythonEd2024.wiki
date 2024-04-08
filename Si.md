@@ -39,14 +39,30 @@ También puedes usar `==`, aunque eso tiene más sentido. para números enteros.
 
 # Ejercicios
 
-1. In `si_1.py`, write a program that asks the user to enter a new password, and then to re-enter the new password. Print
-an approrpiate message if the two entries match, and a different message if they do not.
+1. En `si_1.py`, escriba un programa que le solicite al usuario que cree una contraseña y luego la vuelva a ingresar. Imprimir
+un mensaje apropiado si las dos entradas coinciden, y un mensaje diferente si no coinciden.
 
 2. Escriba un programa en el archivo `si_2.py` que cuente el número de veces entre 1000 que `randint(0,10)` devuelve `2`
 
 3. Escriba un programa en el archivo `si_3.py` que cuente el número de veces en 1000000 que `randint(0,10) es menor o igual a `3`
 
-4. A. Guarde el siguiente programa en `si_4.py`, ejecútelo y corrija los errores uno por uno.
+4. *Listas anidadas* Los elementos de una lista pueden ser cadenas, números o incluso otras listas. 
+Aquí, supongamos que hemos invitado a ciertas familias a una fiesta,
+y sus nombres se dan en el programa a continuación, agrupados por familia. Guarde esto en `si_5.py`, 
+luego escriba el código que convierta
+esto a una lista de nombres "plana" (no anidada) ordinaria y luego imprime el número total de invitados.
+    ```python
+    familias = [
+       [ "Alphons", "Barbara" ],
+       [ "Carlos", "Diana", "Elvis", "Fernanda", "Griselda"],
+       [ "Horatio", "Ingrid", "Jocelyn"],
+       [ "Kevin" ],
+       [ "Laura" ],
+       [ "Miguel", "Nena", "Ofelia", "Paul" ]
+    ]
+    ```
+
+5. A. Guarde el siguiente programa en `si_5.py`, ejecútelo y corrija los errores uno por uno.
     ```python
     nombres = [ "Alicia", "Benjamin", "Carlos", "Diana", "Elvis" ]
     edads = 17, 23, 16, 24, 18
@@ -64,4 +80,31 @@ an approrpiate message if the two entries match, and a different message if they
 excluir a aquellos que tienen edad suficiente para votar. Añade dos personas al programa, que vivan en Calca, y dale
 les edads para que uno pueda votar y el otro no.
 
-    C. Cambie el programa para generar solo los nombres de las personas en la lista que pueden votar y tambien viven en Calca.
+    C. Cambie el programa para que solo imprima mensajes indicando aquellos votantes elegibles en calca y ningún mensaje para los demás.
+
+6. A. Save and execute the following program in `si_6.py`
+
+    ```python
+    personas = [
+        ["Alicia", 17, "Calca"],
+        ["Benjamin", 23, "Lamay"],
+        ["Carlos", 16, "Lamay"],
+        ["Diana", 24, "Calca"],
+        ["Elvis", 18, "Calca"],
+   ]
+
+   for persona in personas:
+       if persona[1] >= 18:
+           print(persona[0], "puede votar en", persona[2])
+       else:
+           print(persona[0], "no puede votar")
+   ```
+
+    B. El programa contiene los nombres de 5 personas, y sus respectivas edades, ciudades. 
+excluir a aquellos que tienen edad suficiente para votar. Añade dos personas al programa, que vivan en Calca, y dale
+les edads para que uno pueda votar y el otro no.
+
+    C. Cambie el programa para que solo imprima mensajes indicando aquellos votantes elegibles en calca y ningún mensaje para los demás.
+
+    D. Compara el programa del ejercicio anterior con este. Cada uno representa los mismos datos mediante listas, pero de forma diferente.
+¿Cuáles son las ventajas de la primera forma? ¿Del segundo?
