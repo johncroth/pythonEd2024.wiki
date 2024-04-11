@@ -1,15 +1,98 @@
-Here's a program that draws, from left to right, a blue square, a red triangle, a blue square, a green hexagon, and another blue square, with a jump in between. Save and execute this as `fun_a.py`
+Here's a program that draws, from left to right, a blue square, a red triangle, a blue square, a green hexagon, and another blue square, with a jump in between. Create a new file `fun_a.py`, copy the code below into it, and execute it.
 
 ```python
+from turtle import *
+
+penup()
+goto(-200, 0)
+pendown()
+
+color(0, 0, 1)
+for i in range(0, 4):
+    forward(80)
+    right(90)
+penup()
+forward(100)
+pendown()
+
+color(1, 0, 0)
+for i in range(0, 3):
+    forward(80)
+    right(120)
+penup()
+forward(100)
+pendown()
+
+color(0, 0, 1)
+for i in range(0, 4):
+    forward(80)
+    right(90)
+penup()
+forward(100)
+pendown()
+
+color(0, 1, 0)
+for i in range(0, 6):
+    forward(80)
+    right(60)
+penup()
+forward(100)
+pendown()
+
+color(0, 0, 1)
+for i in range(0, 4):
+    forward(80)
+    right(90)
 
 ```
 As an experienced programmer, I do not like that there are 3 identical parts of this program. It makes it long, hard to read, and hard to
 change something because I have to do it if 3 separate places.
 
 Every programming language has provides away to avoid this kind of copying. In Python, we can "define a *function*" that does the repetitive thing. Here
-is another version that does the same thing. Save and execute the following as `fun_b.py`:
+is another version that does the same thing. Create `fun_b.py`, copy the code below and execute it:
 
 ```python
+from turtle import *
+
+
+def dibujar_cuadrado():
+    color(0, 0, 1)
+    for i in range(0, 4):
+        forward(80)
+        right(90)
+
+penup()
+goto(-200, 0)
+pendown()
+
+dibujar_cuadrado()
+penup()
+forward(100)
+pendown()
+
+
+color(1, 0, 0)
+for i in range(0, 3):
+    forward(80)
+    right(120)
+penup()
+forward(100)
+pendown()
+
+dibujar_cuadrado()
+penup()
+forward(100)
+pendown()
+
+color(0, 1, 0)
+for i in range(0, 6):
+    forward(50)
+    right(60)
+penup()
+forward(100)
+pendown()
+
+dibujar_cuadrado()
 
 ```
 The block under `def dibujar_cuadrado():` is code that draws a square, but it is not executed the first time through, but instead defines 
