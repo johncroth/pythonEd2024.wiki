@@ -71,7 +71,7 @@ uno encima del otro.
     ```python
     from turtle import *
 
-    for i in range(0,20):
+    for i in range(0,10):
         right(25)
         forward(20)
     ```
