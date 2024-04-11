@@ -152,7 +152,8 @@ How do we draw things with `turtle`? We call certain functions with `forward(80)
 Now, using `def` to define functions as above, we can create combinations of these operations that we can use in the same way
 over and over. We did this above with `dibujar_cuadrado()` and `saltar()`. 
 
-
+Functions are a very fundamental topic, and there are other aspects to them we have not mentioned here, so we will visit them again
+in more detail soon.
 
 ## Ejercicios
 
