@@ -94,7 +94,7 @@ valor.
     right(60)
     ```
     A. Ahora, observe que esto consta de los mismos dos comandos repetidos 6 veces. 
-    Vuelva a escribir este programa usando un bucle con `for i in range(0,6):`.
+    Vuelva a escribir este programa en una manera mas corta usando un bucle con `for i in range(0,6):`.
 
     B. Una vez que tengas eso funcionando, cambia el rango de 0 a 8 y el ángulo de giro a 135. ¿Qué dibuja ahora?
 
