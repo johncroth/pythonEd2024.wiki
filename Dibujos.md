@@ -43,13 +43,22 @@ Guarde y ejecute el programa nuevamente. Deberías ver el puntero moverse y gira
 2. En "dibujos_2.py", copia el programa que dibuja un cuadrado. Luego cámbielo el programa para dibujar un rectángulo donde
 la parte superior e inferior son 3 veces más largas que los lados.
 
-3. La "tortuga" incluye funciones `penup()` y `pendown()` ("levanta la pluma" y "baja la pluma") hacen que la tortuga deje de dibujar (por lo que solo cambian las posiciones) y reanude el dibujo.
+3. La "tortuga" incluye funciones `penup()` y `pendown()` ("levanta la pluma" y "baja la pluma") hacen que la tortuga deje de dibujar (por lo que solo cambian las posiciones) y reanude el dibujo. Para illustrar, guarde y ejecute este como `dibujo_3.py`, y ver dos segmentos d linea horizonta, con espacio entre ellos.
 
-    A. En `dibujos_3.py` use estas funciones para dibujar dos segmentos de línea horizontales de longitud 40 con un espacio de 10 unidades entre ellos.
+   ```python
+   from turtle import *
 
-    B. Amplíe este programa para dibujar un solo segmento de línea horizontal de longitud 90 que es 10 puntos directemente debajo de los dos segmentos de línea.
+   forward(40)
+   penup()
+   forward(10)
+   penup()
+   forward(40)
+   input( "Empuja enter para continuar" )
+   ```
 
-    C. Amplíe  este program para dibjar un otro segmento de linea horizontal de longitud 90 y 10 puntos debajo el anterior.
+    A. Amplíe este programa para dibujar un solo segmento de línea horizontal de longitud 90 que es 10 puntos directemente debajo de los dos segmentos de línea.
+
+    B. Amplíe  este program para dibjar un otro segmento de linea horizontal de longitud 90 y 10 puntos debajo el anterior.
 
 4. Escribe un programa `dibujos_4.py` que dibuje un cuadrado de 40 por 40, y luego un segundo cuadrado del mismo tamaño 10 unidades a la derecha de el primer cuadrado. Recuerda que puedes usar `penup()` y `pendown()`. 
 
