@@ -49,8 +49,7 @@ un mensaje apropiado si las dos entradas coinciden, y un mensaje diferente si no
 4. *Listas anidadas* Los elementos de una lista pueden ser cadenas, números o incluso otras listas. 
 Aquí, supongamos que hemos invitado a ciertas familias a una fiesta,
 y sus nombres se dan en el programa a continuación, agrupados por familia. Guarde esto en `si_5.py`, 
-luego escriba el código que convierta
-esto a una lista de nombres "plana" (no anidada) ordinaria y luego imprime el número total de invitados.
+luego escriba el código que puede contar el numero total de invidatdos. 
     ```python
     familias = [
        [ "Alphons", "Barbara" ],
