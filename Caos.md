@@ -13,7 +13,7 @@ Igualmente, `random()` devuelve un número decimal entre 0 y 1. Guarde el progra
 ```python
 from random import *
 
-or i in range(0,7):
+for i in range(0,7):
     print(random())
 ```
 
