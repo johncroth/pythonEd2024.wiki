@@ -129,9 +129,9 @@ basada en el cálculo de la parte A.
         print("Despues", i, "años, el saldo es", saldo)
     ```
 
-5. *Storing the position of the turtle.* Many shapes are very difficult to draw unless we remember the positions of a point or two. Create
-a file `memoria_5.py` and copy and run the following code. It moves the turtle to a random position and direction, then draws a right
-triangle with sides 100 and 30 along the right angle.
+5. *Almacenar la posición de la tortuga.* Muchas formas son muy difíciles de dibujar a menos que recordemos las posiciones de uno o dos puntos. Crear
+un archivo `memoria_5.py` y copie y ejecute el siguiente código. Mueve la tortuga a una posición y dirección aleatorias, luego dibuja un
+triángulo con lados 100 y 30 a lo largo del ángulo recto.
     ```python
     from turtle import *
     from random import *
@@ -154,12 +154,12 @@ triangle with sides 100 and 30 along the right angle.
     goto(x_0, y_0)
        
     ```
-    The functions `xcor()` and `ycor()` return the horizontal and vertical coordinates of the turtles location. We store these
-    in variables called `x_0` and `y_0`, then draw the two perpendicular sides of the triangle, correct the angle to the original
-    direction, and then draw the final side with `goto(x_0, y_0)` using the values we stored.
+    Las funciones `xcor()` y `ycor()` devuelven las coordenadas horizontales y verticales de la ubicación de las tortugas. Guardamos estos
+    en variables llamadas `x_0` e `y_0`, luego dibuja los dos lados perpendiculares del triángulo, corrige el ángulo al original
+    dirección, y luego dibuja el lado final con `goto(x_0, y_0)` usando los valores que almacenamos.
 
-    A. Extend the program to draw, in addition, the "mirror image" of this triangle along the side with length 100. You just have
-to turn left instead of right at the 90 degree angle.
+    A. Extiende el programa para dibujar, además, la "imagen especular" de este triángulo a lo largo del lado de longitud 100. Sólo tienes que
+girar a la izquierda en lugar de a la derecha en un ángulo de 90 grados.
 
-    B. The triangles that you drew in part A point in the opposite direction of the turtle. Change the program so that
-the triangle points in the same direction of the trutle.
+    B. Los triángulos que dibujaste en la parte A apuntan en la dirección opuesta a la tortuga. Cambie el programa para que
+el triángulo apunta en la misma dirección de la tortuga.
