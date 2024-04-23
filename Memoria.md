@@ -129,4 +129,37 @@ basada en el cálculo de la parte A.
         print("Despues", i, "años, el saldo es", saldo)
     ```
 
+5. *Storing the position of the turtle.* Many shapes are very difficult to draw unless we remember the positions of a point or two. Create
+a file `memoria_5.py` and copy and run the following code. It moves the turtle to a random position and direction, then draws a right
+triangle with sides 100 and 30 along the right angle.
+    ```python
+    from turtle import *
+    from random import *
 
+    # ir a lugar al aleatorio
+    penup()
+    goto(randint(-200,200), randint(-200,200))
+    right( randint(0,360))
+    pendown()
+
+    # recordar la posición
+    x_0 = xcor()
+    y_0 = ycor()
+
+    # dibujar el triangulo
+    forward(100)
+    right(90)
+    forward(30)
+    right(-90) 
+    goto(x_0, y_0)
+       
+    ```
+    The functions `xcor()` and `ycor()` return the horizontal and vertical coordinates of the turtles location. We store these
+    in variables called `x_0` and `y_0`, then draw the two perpendicular sides of the triangle, correct the angle to the original
+    direction, and then draw the final side with `goto(x_0, y_0)` using the values we stored.
+
+    A. Extend the program to draw, in addition, the "mirror image" of this triangle along the side with length 100. You just have
+to turn left instead of right at the 90 degree angle.
+
+    B. The triangles that you drew in part A point in the opposite direction of the turtle. Change the program so that
+the triangle points in the same direction of the trutle.
