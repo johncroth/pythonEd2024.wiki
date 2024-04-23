@@ -1,168 +1,79 @@
-Here's a program that draws, from left to right, a blue square, a red triangle, a blue square, a green hexagon, and another blue square, with a jump in between. Create a new file `fun_a.py`, copy the code below into it, and execute it.
+Save and execute the following program in `fun_a.py`, and then read about it below.
 
 ```python
 from turtle import *
-
-penup()
-goto(-200, 0)
-pendown()
-
-color(0, 0, 1)
-for i in range(0, 4):
-    forward(80)
-    right(90)
-penup()
-forward(100)
-pendown()
-
-color(1, 0, 0)
-for i in range(0, 3):
-    forward(80)
-    right(120)
-penup()
-forward(100)
-pendown()
-
-color(0, 0, 1)
-for i in range(0, 4):
-    forward(80)
-    right(90)
-penup()
-forward(100)
-pendown()
-
-color(0, 1, 0)
-for i in range(0, 6):
-    forward(80)
-    right(60)
-penup()
-forward(100)
-pendown()
-
-color(0, 0, 1)
-for i in range(0, 4):
-    forward(80)
-    right(90)
-
-```
-As an experienced programmer, I do not like that there are 3 identical parts of this program. It makes it long, hard to read, and hard to
-change something because I have to do it if 3 separate places.
-
-Every programming language has provides away to avoid this kind of copying. In Python, we can "define a *function*" that does the repetitive thing. Here
-is another version that does the same thing. Create `fun_b.py`, copy the code below and execute it:
-
-```python
-from turtle import *
-
-
-def dibujar_cuadrado():
-    color(0, 0, 1)
-    for i in range(0, 4):
-        forward(80)
-        right(90)
-
-penup()
-goto(-200, 0)
-pendown()
-
-dibujar_cuadrado()
-penup()
-forward(100)
-pendown()
-
-
-color(1, 0, 0)
-for i in range(0, 3):
-    forward(80)
-    right(120)
-penup()
-forward(100)
-pendown()
-
-dibujar_cuadrado()
-penup()
-forward(100)
-pendown()
-
-color(0, 1, 0)
-for i in range(0, 6):
-    forward(50)
-    right(60)
-penup()
-forward(100)
-pendown()
-
-dibujar_cuadrado()
-
-```
-The block under `def dibujar_cuadrado():` is code that draws a square, but it is not executed the first time through, but instead defines 
-things to be done later. After this block, we "call the function" with `dibujar_cuadrado()` to draw the square, then the triangle,
-and then "call" `dibujar_cuadrado()` again to draw the second square, draw the hexagon, and then `dibujar_cuadrado()` once again.
-to draw the final square.
-
-Looking closely at the program again, we see we are repeatedly jumping 100 units to the right between a lifting and placing the pen
-`penup()` and a `pendown()`. Let's put that into a function, too. Save the program below as `fun_c.py` and compare it with `fun_b.py`.
-```python
-from turtle import *
-
-
-def dibujar_cuadrado():
-    color(0, 0, 1)
-    for i in range(0, 4):
-        forward(80)
-        right(90)
-
+from random import *
 
 def saltar():
     penup()
-    forward(100)
+    goto( randint(-200,200), randint(-200,200) )
     pendown()
 
-
-penup()
-goto(-200, 0)
-pendown()
-
-dibujar_cuadrado()
+def dibujar_triangulo():
+    for i in range(0,3):
+        forward(80)
+        right(120)
 
 saltar()
-
-color(1, 0, 0)
-for i in range(0, 3):
-    forward(80)
-    right(120)
+dibujar_triangulo()
 saltar()
-
-dibujar_cuadrado()
-
+dibujar_triangulo()
 saltar()
+dibujar_triangulo()
+```
+Of course, drawing 3 randomly placed triangles is not new for you. But there is something different here.
 
-color(0, 1, 0)
-for i in range(0, 6):
-    forward(50)
-    right(60)
-saltar()
+After importing `turtle` and `random` in the usual way, we have two *function definitions,* which are parts of code that we want to use more that once. 
+They start with the word `def` and then give the *name* of the function, followed by a `:`. Our first function is `saltar()`, and the second
+is `dibujar_triangulo()`. *The code block after the `def` line is not executed immediately,* it is only remembered for later use. 
+As you can read, the block inside `saltar()` lifts the pen with `penup()`, jumps to a random spot, and places the pen down again with `pendown().`  
+The block inside `dibujar_triangulo()` draws a triangle in the familiar way.
 
-dibujar_cuadrado()
+The second part of the program *calls* these functions in a certain order, executing the code in the `def` blocks above. First
+we call `saltar()` and the turtle jumps to a random place, then `dibjar_triangulo()` to draw the triangulo, and then jump
+and draw twice more, with `saltar()` and `dibujar_triangulo()`.
+
+Once we have defined a function, we can use these just like any of the built-in Python function we have learned. For instance, add
+the following lines to draw 4 more triangles.
+```python
+for i in range(0,4):
+    saltar()
+    dibujar_triangulo()
+    print( "He dibujado triangulo", i)
 ```
 
-## Functions are the basic building blocks of programs.
+## Functions are the building blocks of programs.
 
-How do we draw things with `turtle`? We call certain functions with `forward(80)` or `penup()` or `color(1,0,0)`.
-Now, using `def` to define functions as above, we can create combinations of these operations that we can use in the same way
-over and over. We did this above with `dibujar_cuadrado()` and `saltar()`. 
+Let's say we want to draw pentagons as well as triangles. We can just write a function to do that. Carefully add the following lines
+to `fun_a.py`. First, just below the block that defines `dibujar_triangulo()`, we will define a function to draw a pentagon:
+
+```python
+def dibujar_pentagono():
+    for i in range(0,5):
+        forward(60)
+        right(72)
+```
+and then at the bottom add the following.
+```python
+goto(300,300)
+dibujar_triangulo()
+saltar()
+dibujar_pentagono()
+saltar()
+dibujar_pentagono()
+```
+You'll see a triangle drawn in the lower left (with an ugly line) and two randomly placed pentagons. Obviously, it is 
+simple to draw more triangles and pentagons.
 
 Functions are a very fundamental topic, and there are other aspects to them we have not mentioned here, so we will visit them again
 in more detail soon.
 
 ## Ejercicios
 
-1. Create a file `fun_1.py` and copy the code for `fun_a.py` into it. Change the program so that all the squares are yellow `color(0,1,1)` 
-instead of blue, and also so the jump between figures is only 50 units instead of 100. How many lines did you have to change?
+1. Create a file `fun_1.py` and copy the code for `fun_a.py` into it. 
 
-2. Create a file `fun_2.py` and copy the code for `fun_c.py` into it. As in problem 1. above, change the program, so that all the squares are yellow instead of blue, and also so the jump between figures is only 50 units instead of 100. How many lines did you have to change this time?
+   A. Change the program so that all the triangles are yellow with `color(0,1,1)` and all the pentagons are green.
 
-3. Printing song lyrics with verses and chorus; replace chorus with function.
+   B. Add a function that draws a red rectangle, 
 
-
-
+2. 
