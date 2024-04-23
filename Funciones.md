@@ -74,6 +74,19 @@ in more detail soon.
 
    A. Change the program so that all the triangles are yellow with `color(0,1,1)` and all the pentagons are green.
 
-   B. Add a function that draws a red rectangle, 
+   B. Add a function that draws a red filled rectangle, 
 
 2. 
+
+Functions with no parameters.
+square
+isoceles triangle with 30degree angle.
+draw house, using the two.
+write a function to draw a house, and draw 3 houses 
+
+Function to print out a verse of a song.
+
+Using variables within functions. (But not changing them.)
+
+return values as exercise? return a random number between -100 and 100.
+
