@@ -67,3 +67,17 @@ dibujar_polygon( 150, 5 )
 ```
 
 
+# Ejercicios
+
+1. Draw random polygons of random side length between 30 and 60 and random number of sides between 3 and 10
+
+2. In `xxx.py`, write a function `def total(lista):` that takes a list of numbers and prints out their sum. Test it by printing
+out the sums of the following lists:
+```python
+a = [ 6, 5, 4, 3, 2, 1] # total es 21
+b = [ 100, 101, 102] # total es 303
+c = [ 1, 1, 1, 1, 1, 1, 1, 1 ] # total es 8
+```
+
+3. 
+
