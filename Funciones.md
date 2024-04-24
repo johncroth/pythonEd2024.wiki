@@ -90,3 +90,4 @@ Using variables within functions. (But not changing them.)
 
 return values as exercise? return a random number between -100 and 100.
 
+randomly set color
