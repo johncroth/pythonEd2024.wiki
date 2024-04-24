@@ -78,6 +78,8 @@ in more detail soon.
 
 2. 
 
+Function with errors, including indentation. Maybe mention that above.
+
 Functions with no parameters.
 square
 isoceles triangle with 30degree angle.
