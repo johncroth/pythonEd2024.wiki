@@ -1,4 +1,5 @@
-Save and execute the following program in `fun_a.py`, and then read about it below.
+Save and execute the following program in `fun_a.py`. It draws 3 randomly placed triangles,
+which is nothing new, but it is pretty different than what we have seen up to this point.
 
 ```python
 from turtle import *
@@ -20,26 +21,30 @@ saltar()
 dibujar_triangulo()
 saltar()
 dibujar_triangulo()
-```
-Of course, drawing 3 randomly placed triangles is not new for you. But there is something different here.
 
-After importing `turtle` and `random` in the usual way, we have two *function definitions,* which are parts of code that we want to use more that once. 
-They start with the word `def` and then give the *name* of the function, followed by a `:`. Our first function is `saltar()`, and the second
-is `dibujar_triangulo()`. *The code block after the `def` line is not executed immediately,* it is only remembered for later use. 
-As you can read, the block inside `saltar()` lifts the pen with `penup()`, jumps to a random spot, and places the pen down again with `pendown().`  
-The block inside `dibujar_triangulo()` draws a triangle in the familiar way.
+input( "Empujar <Enter> para continuar")
+```
+In particular, it is better organized. 
+
+After importing `turtle` and `random` in the usual way, we have two *function definitions,* which define new operations in terms
+of other previously defined operations.  Theses definitions start with the word `def` and then give the *name* of the function, 
+followed by a `:`. Our first function is `saltar()`, and the second is `dibujar_triangulo()`. *The code block after the `def` 
+line is not executed immediately,* it is only remembered for later use. As you can read, the block inside `saltar()` lifts 
+the pen with `penup()`, jumps to a random spot, and places the pen down again with `pendown().` The block inside `dibujar_triangulo()` 
+draws a triangle in the familiar way.
 
 The second part of the program *calls* these functions in a certain order, executing the code in the `def` blocks above. First
 we call `saltar()` and the turtle jumps to a random place, then `dibjar_triangulo()` to draw the triangulo, and then jump
 and draw twice more, with `saltar()` and `dibujar_triangulo()`.
 
 Once we have defined a function, we can use these just like any of the built-in Python function we have learned. For instance, add
-the following lines to draw 4 more triangles.
+the following lines just about the line with `input` to draw some triangles with a shared point:
 ```python
 for i in range(0,4):
     saltar()
     dibujar_triangulo()
-    print( "He dibujado triangulo", i)
+    right(180)
+    dibujar_triangulo()
 ```
 
 ## Functions are the building blocks of programs.
@@ -53,20 +58,20 @@ def dibujar_pentagono():
         forward(60)
         right(72)
 ```
-and then at the bottom add the following.
+(It is common to group all the definitions of functions togther at the top, creating a "language" for the work below.) Then just about
+the `input` at the bottom add the following.
 ```python
-goto(300,300)
+goto(0,0)
+dibujar_pentagono()
+right(144)
+dibujar_pentagono()
+saltar()
 dibujar_triangulo()
-saltar()
-dibujar_pentagono()
-saltar()
-dibujar_pentagono()
 ```
-You'll see a triangle drawn in the lower left (with an ugly line) and two randomly placed pentagons. Obviously, it is 
-simple to draw more triangles and pentagons.
+You'll see two pentagons which share a side, and and then a randomly placed pentagon. The point is, now we only need a single line to draw 
+a triangle, a pentagon, or jump to a random location.
 
-Functions are a very fundamental topic, and there are other aspects to them we have not mentioned here, so we will visit them again
-in more detail soon.
+Functions are a very fundamental topic, and we have more to learn about them, but first let's practice a little.
 
 ## Ejercicios
 
