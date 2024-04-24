@@ -67,7 +67,10 @@ dibujar_polygon( 150, 5 )
 
 # Ejercicios
 
-1. Draw random polygons of random side length between 30 and 60 and random number of sides between 3 and 10
+With a function with two parameters `def saltarXy(x,y)` lift the pen, jump to a given point on the screen, and replace it. Use
+it to draw triangles at 4 points.
+
+1. Draw random regular polygons of random side length between 30 and 60 and random number of sides between 3 and 10
 
 2. In `xxx.py`, write a function `def total(lista):` that takes a list of numbers and prints out their sum. Test it by printing
 out the sums of the following lists:
@@ -77,5 +80,8 @@ b = [ 100, 101, 102] # total es 303
 c = [ 1, 1, 1, 1, 1, 1, 1, 1 ] # total es 8
 ```
 
-3. 
+3. Median of a list of numbers
 
+4. sqrt and hypotenuse.
+
+5. improve the "dibujar_casa" function by letting the user supply the height and width of the box.  
