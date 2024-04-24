@@ -1,14 +1,12 @@
-We can declare functions that depend on a parameter that can vary. This makes life much easier.
-
-For example, last lesson we had:
+Last lesson we saw a function like this:
 ```python
 def dibujar_triangulo():
     for i in range(0,3):
         forward(80)
         right(120)
 ```
-which drew an equilateral triangle with sides of length `80`. I guess if we want a different size triangle, we'd have to write another 
-function. But there is a better way. Save and execute the following program in `param_a.py`:
+It drew an equilateral triangle with sides of length `80`. If we want a different size triangle, we'd have to write another 
+function. But no, there is a better way. Save and execute the following program in `param_a.py`:
 ```python
 from turtle import *
 
