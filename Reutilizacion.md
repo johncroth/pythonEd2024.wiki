@@ -40,3 +40,32 @@ forward(40)
 right(180)
 dibujar_triangulo( 40 )
 ```
+
+
+## Ejercicios
+
+1. Our goal here is to write a module that translates the functions of the `turtle` package to Spanish. 
+
+A. To begin, create the file `esp_turtle.py` and copy the following code to start:
+```python
+from turtle import *
+
+def adelante( dist ):
+    forward( dist )
+
+def derecha( grados ):
+    right( grados )
+```
+Then, in `reutil_1.py` copy and execute the following.
+```python
+from esp_turtle import *
+
+for i in range(0,5):
+    adelante( 80 )
+    derecha( 72 )
+```
+
+B. Extend `esp_turtle`, add functions `izquierda( grados )`, `levanta_boligrafo()`, and `baja_boligrafo()` that wrap the respective
+function is `turtle`. Then add, code to `reutil_1.py` that calls these functions to see they work as expected. 
+
+
