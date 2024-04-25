@@ -41,10 +41,15 @@ right(180)
 dibujar_triangulo( 40 )
 ```
 
+The file "formas.py" is not really a python program, because if you try to run it, nothing will happen. Instead we call it
+a "module" or a "library." These modules effectively extend python
+
+The modules we have used before, like `turtle` and `random` are not fundamentally different than `formas`, except they
+do different things. And are much longer and more complicated. 
 
 ## Ejercicios
 
-1. Our goal here is to write a module that translates the functions of the `turtle` package to Spanish. 
+1. Our goal here is to write a module that "renames" the functions of the `turtle` package to be more like Spanish than English.
 
 A. To begin, create the file `esp_turtle.py` and copy the following code to start:
 ```python
@@ -68,4 +73,5 @@ for i in range(0,5):
 B. Extend `esp_turtle`, add functions `izquierda( grados )`, `levanta_boligrafo()`, and `baja_boligrafo()` that wrap the respective
 function is `turtle`. Then add, code to `reutil_1.py` that calls these functions to see they work as expected. 
 
+C. Adding "backward" "begin_fill" and "end_fill." Maybe those with and without parameters should be separate.
 
