@@ -19,7 +19,7 @@ def saltar( x, y ):
     goto( x, y )
     pendown()
 ```
-And now, create and execute `reutil_a.py` with the following code:
+And now, create and execute `constru.py` with the following code:
 ```python
 from formas import *
 from random import *
@@ -31,7 +31,7 @@ for i in range(0,10):
     dibujar_polygono( randint(10,100), randint(3,8))
 ```
 
-Finally, create and execute `reutil_b.py` as follows:
+Finally, create and execute `constru_b.py` as follows:
 ```python
 from formas import *
 
