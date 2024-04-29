@@ -92,14 +92,14 @@ Mas o menos como esto:
 
 3. The following program almost puts the list in alphabetical order, but not quite. Fix it so it works better, but 
 what do you think the issue is?
-```python
-mi_lista_negra = [
-    "Alejandro", "maria", "Diego", "Gabriela",
-    "Carlos", "Lucia", "Juan", "Sofia", "Miguel", "Valentina"
-]
-en_orden = sorted( mi_lista_negra )
-print(en_orden)
-```
+    ```python
+    mi_lista_negra = [
+        "Alejandro", "maria", "Diego", "Gabriela",
+        "Carlos", "Lucia", "Juan", "Sofia", "Miguel", "Valentina"
+    ]
+    en_orden = sorted( mi_lista_negra )
+    print(en_orden)
+    ```
 
 ***    
 
