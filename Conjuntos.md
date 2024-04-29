@@ -73,18 +73,18 @@ La palabra inglesa "append" se traduce como "adjuntar". Entonces, este programa 
 
 2. En `conjuntos_2.py` copia y ejecuta el siguiente código. Paso a paso, corrija el siguiente programa,
 el cual se pretende imprimir "Miguel", "Valentina", "Carlos".
-```python
-mi_lista_negra = [[
-    "Alejandro", "maria", "Diego",, "Gabriela",
-    "Carlos", Lucia, "Juan", "Sofia," "Miguel", "Valentina"
-]
+    ```python
+    mi_lista_negra = [
+        "Alejandro", "maria", "Diego",, "Gabriela",
+        "Carlos", Lucia, "Juan", "Sofia," "Miguel", "Valentina"
+    ]
 
-print( mi_lista_negra[-1] )
-print( mi_lista_negra[len(mi_lista_negra)]
-print( mi_lista_negra(4) )
-```
+    print( mi_lista_negra[-1] )
+    print( mi_lista_negra[len(mi_lista_negra)]
+    print( mi_lista_negra(4) )
+    ```
 
-3. Escriba un juego de adivinación simple en el archivo `conjuntos_2.py` comenzando con el siguiente código.
+3. Escriba un juego de adivinación simple en el archivo `conjuntos_3.py` comenzando con el siguiente código.
     ```python
     respuestas = [
       "Sí, definitivamente.",
@@ -94,7 +94,7 @@ print( mi_lista_negra(4) )
       "No cuentes con ello.",
       "No lo veo bien.",
       "No hay duda al respecto.",
-      "No hay posibilidad."l
+      "No hay posibilidad."
     ]
     ```
     A. Primero, agregue una línea que imprima un elemento elegido al azar en la lista. Ejecútelo varias veces para comprobarlo. Recuerde incluir 
@@ -106,6 +106,7 @@ print( mi_lista_negra(4) )
 
     D. Finalmente elimine las últimas 3 respuestas de la lista de `respuestas`. Pruebe el programa varias veces e identifique el problema.
 
-4. A. Escriba un programa en `conjuntos_4.py` que imprima una lista de números aleatorios entre 0 y 100. La longitud de esta lista debe ser un número aleatorio entre 5 y 10.
+4. A. Escriba un programa en `conjuntos_4.py` que imprima una lista de números aleatorios entre 0 y 100. 
+La longitud de esta lista debe ser un número aleatorio entre 5 y 10.
 
    B. A continuación, modifique el programa para que imprima 8 de estas listas de números aleatorios de longitudes aleatorias.
