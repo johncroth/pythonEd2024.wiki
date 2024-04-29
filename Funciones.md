@@ -96,8 +96,8 @@ Functions are a very fundamental topic, and we have more to learn about them, bu
     Nunca, pero nunca me abandones, cariñito
     ```
 
-    Complete the program below to make it print out these lyrics. 
-    Use all the function provided at least once.
+    Copy the code below into the file `func_2.py`, and complete the program below to make it print out these lyrics
+    to the console. Use all the function provided at least once.
 
     ```python
     def linea_lloro():
@@ -110,12 +110,12 @@ Functions are a very fundamental topic, and we have more to learn about them, bu
         print( "Nunca, pero nunca me abandones, cariñito" )
 
     def imprimir_uno_corus():
-        # Escribe aqui
+        # Escribe esta funcion
 
     imprimir_corus()
     print()
     imprimir_corus()
-```
+    ```
 
 
 Function with errors, including indentation. Maybe mention that above.
