@@ -56,9 +56,10 @@ Seguro que crees en los resultados. En 10000 lanzamientos, deberíamos obtener u
 
     B. Modifica el programa para tirar los dados 100 veces en lugar de 1000 o 10000.
 
-    C. You have noticed that you have to change the indexes to compute the maximum and median when
-you change the number of trials. Improve the program by defining a constant for the number of throws,
-like `nombre_de_trias = 100,` and use this name whereever possible.
+    C. Ha notado que debe cambiar los índices para calcular el máximo y la mediana cuando
+cambias el número de ensayos. Mejorar el programa definiendo una constante para el número de lanzamientos,
+como `nombre_de_tiras = 100,` y usa este nombre siempre que sea posible. Comprueba tus resultados con 100, 1000 y
+10000 ensayos.
 
     D. Tenemos 3 estadísticas interesantes aquí: valor mínimo, valor mediano (o central), valor máximo. Otro
 Una estadística interesante, a veces, es el "percentil 10": el 10 por ciento de los valores en un ensayo son más pequeños que
