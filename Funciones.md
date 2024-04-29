@@ -81,7 +81,42 @@ Functions are a very fundamental topic, and we have more to learn about them, bu
 
    B. Add a function that draws a red filled rectangle, 
 
-2. 
+2. The lyrics to the first part of the song `Carañito` are as follows.
+    ```
+    Lloro por quererte, por amarte, por desearte
+    Lloro por quererte, por amarte, por desearte
+    Ay cariño, ay mi vida
+    Nunca, pero nunca me abandones, cariñito
+    Nunca, pero nunca me abandones, cariñito
+
+    Lloro por quererte, por amarte, por desearte
+    Lloro por quererte, por amarte, por desearte
+    Ay cariño, ay mi vida
+    Nunca, pero nunca me abandones, cariñito
+    Nunca, pero nunca me abandones, cariñito
+    ```
+
+    Complete the program below to make it print out these lyrics. 
+    Use all the function provided at least once.
+
+    ```python
+    def linea_lloro():
+    print( "Lloro por quererte, por amarte, por desearte" )
+    
+    def linea_ay():
+        print( "Ay cariño, ay mi vida" )
+    
+    def linea_nunca():
+        print( "Nunca, pero nunca me abandones, cariñito" )
+
+    def imprimir_uno_corus():
+        # Escribe aqui
+
+    imprimir_corus()
+    print()
+    imprimir_corus()
+```
+
 
 Function with errors, including indentation. Maybe mention that above.
 
