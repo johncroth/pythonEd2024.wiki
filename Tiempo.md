@@ -47,8 +47,9 @@ Por eso, el programa llama a la función `time()` dos veces, (en la líneas 3 y 
 2. El siguiente programa le pide al usuario que presione "Entrar" y luego presione "Entrar" nuevamente 3 segundos después, e imprime averiguar el tiempo real transcurrido. Cópialo y guárdalo en `tiempo_2.py`, corrige cualquier error y ejecútalo varias veces.  
    ```python
    from time import time
-   antes = time()
+  
    input( "Presione Enter y presiónelo nuevamente 3 segundos después." )
+   antes = time()
    input( "Esperando..." )
    despues = time()
    differencia = despues - antes
@@ -56,7 +57,8 @@ Por eso, el programa llama a la función `time()` dos veces, (en la líneas 3 y 
    ```
 
 3. Escribe un juego realmente simple, en el archivo `tiempo_3.py`. Pídele al usuario que presione enter 3 veces en un tempo constante, usando 3 instrucciones `input()`. Mantener seguimiento del tiempo transcurrido. 
-Después de la tercera pulsación, y muestre cuánto tiempo tardó el usuario entre cada par de pulsaciones. Vea el resultado a continuación para ver un ejemplo.
+Después de la tercera pulsación, muestre cuánto tiempo tardó el usuario entre cada par de pulsaciones. 
+Vea el resultado a continuación para ver un ejemplo.
     ```
     Toca Enter 3 veces en tiempo constanta
     Otra vez
