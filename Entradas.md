@@ -33,8 +33,7 @@ print( "He escuchado que", nombre_del_amigo, "es un amigo de", tu_nombre )
 2. Guarde el siguiente programa en el archivo `entrada_2.py`, ejecútelo y corrija todos los errores. (Uno de los errores, que Python no detectará, es que deberíamos usar el color favorito del usuario, pero el programa siempre imprime "moradas").
     ```python
     color_favorito = input( "¿Cuál es tu color favorito?" )
-    vegetal_favorito = input()
-    print( Cual es tu vegetal favorito )
+    vegetal_favorito = input( Cual es tu vegetal favorito )
     print "Supongo que prefieres que tus", vegetal_favorito, "sean moradas."
     ```
 
