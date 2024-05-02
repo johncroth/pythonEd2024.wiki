@@ -27,6 +27,46 @@ You can see that the program adds `"carlos"` to `amigos` and `"zina"` to `otras`
 in `amigos`, and `otras.append` only affects the list in `otras.` We say the function `append` acts to a particular list, the list
 named to the left of the `.append`.
 
+### There are lots of functions on lists
+
+There are many ways that we might want to change a list, and there are a lot of functions belonging to lists that we can use
+
+```python
+amigos = [ "angela", "dolores", "beto" ]
+amigos.insert( 1, "miguel" )
+print( amigos )
+amigos.sort()
+print( amigos )
+amigos.reverse()
+print( amigos )
+
+```
+
+
+
 ### Two turtles
 
 This 
+
+
+### But Why? (Optional)
+
+Why do this thing with the dot `.` as in `amigos.append("carlos")` above? Well, what's the alternative? We could define a function:
+```python
+def append( lista, cosa ):
+    # adjuntar cosa a lista en alguna manera
+```
+However, there are actually other things besides list we would like to append to (strings of characters, files,
+dictionaries, and more.) So it would have to be more like
+```python
+def append_a_lista( lista, cosa):
+    # ajuntar cosa a lista en alguna manera
+
+def append_a_cadena( cadena, cosa):
+    # algo asi
+```
+And so on. But, it is obvious from `amigos.append("carlos")` that we are appending to a certain list, and from "letras".append( "x")
+
+### The big question
+
+Is how can you write a function in this style? The answer is a bit complicated.
