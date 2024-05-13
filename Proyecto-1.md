@@ -1,4 +1,3 @@
-Proyect 1
 
 A. Create a new file called `proyecto_1.py`. Make sure the name of the file matches exactly.
 
